@@ -1,0 +1,290 @@
+{
+ "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+ "days": [
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "pools": {
+  "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:12:15 GMT",
+   "sha256": "4267f9ac5a37a9d2bad7ec89886146809fac2d05b3eb850d706f153e0349506e",
+   "volume": {
+    "2026-12-11": 11256080,
+    "2026-12-10": 12174115,
+    "2026-12-09": 14395431,
+    "2026-12-08": 9051991,
+    "2026-12-07": 10571155,
+    "2026-12-06": 18409731,
+    "2026-12-05": 42683944
+   }
+  },
+  "9qKxzRejsV6Bp2zkefXWCbGvg61c3hHei7ShXJ4FythA": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/9qKxzRejsV6Bp2zkefXWCbGvg61c3hHei7ShXJ4FythA/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:12:24 GMT",
+   "sha256": "ddfdf878a48c40018ffb6f52940dff856f747c16bbba43729933c1e257004142",
+   "volume": {
+    "2026-12-11": 3225945,
+    "2026-12-10": 3960140,
+    "2026-12-09": 3825592,
+    "2026-12-08": 2444478,
+    "2026-12-07": 2886411,
+    "2026-12-06": 4464982,
+    "2026-12-05": 7343847
+   }
+  },
+  "2866MvCKPGz9LdnPcmPueoV3mA2Ac1ceEQ8Xqb9VNefu": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2866MvCKPGz9LdnPcmPueoV3mA2Ac1ceEQ8Xqb9VNefu/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:12:33 GMT",
+   "sha256": "2f059f5551c91ee11ce329e647f747a95676ccd05eca6c4cab82d360c48a9c64",
+   "volume": {
+    "2026-12-11": 14071581,
+    "2026-12-10": 26010303,
+    "2026-12-09": 14313061,
+    "2026-12-08": 28474191,
+    "2026-12-07": 22150782,
+    "2026-12-06": 33387205,
+    "2026-12-05": 126418512
+   }
+  },
+  "D4J77RpC5k8Nkh6h8bUw2CJBJrykSRqMuNz49f2Fbx3a": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/D4J77RpC5k8Nkh6h8bUw2CJBJrykSRqMuNz49f2Fbx3a/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:12:42 GMT",
+   "sha256": "5b2c9f2dd14bc99dd1d73c06f92798dafdbfb460c1993150956105e08ea59050",
+   "volume": {
+    "2026-12-11": 20307351,
+    "2026-12-10": 12363990,
+    "2026-12-07": 17850447,
+    "2026-12-06": 30067643,
+    "2026-12-05": 44602260
+   }
+  },
+  "DdMA1cHcHEqYfttc1z1sJEY978CcU1pyjNuTWTNmdvzU": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/DdMA1cHcHEqYfttc1z1sJEY978CcU1pyjNuTWTNmdvzU/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:12:51 GMT",
+   "sha256": "02df7e8690580508b76f9fc8787cda5a8a76fc06a94b9b1c17ebf9e6895aaa68",
+   "volume": {
+    "2026-12-11": 92599,
+    "2026-12-10": 128583,
+    "2026-12-09": 185168,
+    "2026-12-08": 98823,
+    "2026-12-07": 139184,
+    "2026-12-06": 153291,
+    "2026-12-05": 480366
+   }
+  },
+  "A3N64gxHQL8b2cQ75JM3nVqoRFYWmntaEUFfDmhYe1Nv": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/A3N64gxHQL8b2cQ75JM3nVqoRFYWmntaEUFfDmhYe1Nv/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:13:20 GMT",
+   "sha256": "33e0e09d245a5a1fed3f773ad794d55d0bedf4741aab7b8ff05a518167481a53",
+   "volume": {
+    "2026-12-11": 514592,
+    "2026-12-10": 720173,
+    "2026-12-09": 524382,
+    "2026-12-08": 605115,
+    "2026-12-07": 717857,
+    "2026-12-06": 853493,
+    "2026-12-05": 1362997
+   }
+  },
+  "ByKfqBGyHQj1hmEUouXfueLJEU1SHdJz3uMtd1yXGunS": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/ByKfqBGyHQj1hmEUouXfueLJEU1SHdJz3uMtd1yXGunS/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:13:29 GMT",
+   "sha256": "5c08f772f53654ee5ee5063ba34b2956a9f902566f9728fce55283beb9aa358d",
+   "volume": {
+    "2026-12-11": 117639,
+    "2026-12-10": 40951,
+    "2026-12-09": 171892,
+    "2026-12-08": 576284,
+    "2026-12-07": 231971,
+    "2026-12-06": 70253,
+    "2026-12-05": 484392
+   }
+  },
+  "B4Vwozy1FGtp8SELXSXydWSzavPUGnJ77DURV2k4MhUV": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/B4Vwozy1FGtp8SELXSXydWSzavPUGnJ77DURV2k4MhUV/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:13:38 GMT",
+   "sha256": "2a8c2b72e29ec801c447bd85effad72e95eddae7ac3b98212606de83bd6275e3",
+   "volume": {
+    "2026-12-11": 147191,
+    "2026-12-10": 160410,
+    "2026-12-09": 613278,
+    "2026-12-08": 183531,
+    "2026-12-07": 256606,
+    "2026-12-06": 411703,
+    "2026-12-05": 538238
+   }
+  },
+  "C3bBWcHHWpfpmevH8MAnKTRED1tVcAwDGC9TY89UZEtd": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/C3bBWcHHWpfpmevH8MAnKTRED1tVcAwDGC9TY89UZEtd/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:13:46 GMT",
+   "sha256": "df180901fc9fd4ddbf563f7624634106e03db7f39a0befdab0401ffca51c85fe",
+   "volume": {
+    "2026-12-11": 41235,
+    "2026-12-10": 27296,
+    "2026-12-09": 33564,
+    "2026-12-08": 18266,
+    "2026-12-07": 10663,
+    "2026-12-06": 35314,
+    "2026-12-05": 57333
+   }
+  },
+  "9uX6G8ZaRVxGSVybyYwqjHdgA1hgQqsospqD4m1sG3u2": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/9uX6G8ZaRVxGSVybyYwqjHdgA1hgQqsospqD4m1sG3u2/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:13:56 GMT",
+   "sha256": "e7b95eb8fda84cce1388385df877e12cb82397af98489e4d7d34b38de9350361",
+   "volume": {
+    "2026-12-11": 47642,
+    "2026-12-10": 37084,
+    "2026-12-09": 58102,
+    "2026-12-08": 27609,
+    "2026-12-07": 44202,
+    "2026-12-06": 35227,
+    "2026-12-05": 189592
+   }
+  },
+  "6pLFuygN2yLg6fAJ4JRtdDfKaugcY51ZYK5PTjFZMa5s": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/6pLFuygN2yLg6fAJ4JRtdDfKaugcY51ZYK5PTjFZMa5s/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:14:04 GMT",
+   "sha256": "cd8fdb78b3cd0047a9d4e792250ee0608ed23105d37c4bd36200b09513fe6a93",
+   "volume": {
+    "2026-12-11": 103422,
+    "2026-12-10": 45598,
+    "2026-12-09": 70775,
+    "2026-12-08": 27127,
+    "2026-12-07": 48590,
+    "2026-12-06": 51968,
+    "2026-12-05": 229571
+   }
+  },
+  "Ha4SGpJP9mBNcmvYDFCJD7bGbmHTx6mpzcC9XuqsikHJ": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Ha4SGpJP9mBNcmvYDFCJD7bGbmHTx6mpzcC9XuqsikHJ/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:14:13 GMT",
+   "sha256": "451b3e03e940af71b38b58ee98299f2ca3ab1360aa532c2e8ab777c5175911f3",
+   "volume": {
+    "2026-12-11": 13381,
+    "2026-12-10": 16690,
+    "2026-12-09": 17384,
+    "2026-12-08": 6286,
+    "2026-12-07": 125523,
+    "2026-12-06": 15052,
+    "2026-12-05": 20164
+   }
+  },
+  "4r2AGQRjuLpGL9o1vuW1mkcVHvE4DTi7YZJhqGHj2qeR": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/4r2AGQRjuLpGL9o1vuW1mkcVHvE4DTi7YZJhqGHj2qeR/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:14:42 GMT",
+   "sha256": "965476bb9471f6d779af3525d22c2c17bcd75f0c6f7414019f7db118ecb7e52c",
+   "volume": {
+    "2026-12-11": 3336,
+    "2026-12-09": 2636,
+    "2026-12-08": 947,
+    "2026-12-07": 5165,
+    "2026-12-06": 6542,
+    "2026-12-05": 1425
+   }
+  },
+  "4DRwovSL7X4gWN94CrZQrDvgY2ytdMveWDHQU6LEGWg3": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/4DRwovSL7X4gWN94CrZQrDvgY2ytdMveWDHQU6LEGWg3/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:14:51 GMT",
+   "sha256": "1c4c28b1222d3cfb0ea6a36bf982f4a6fe0cd3781af898fa09f347d5439c6aae",
+   "volume": {
+    "2026-12-11": 68473,
+    "2026-12-10": 85888,
+    "2026-12-09": 37382,
+    "2026-12-08": 55142,
+    "2026-12-07": 67664,
+    "2026-12-06": 100811,
+    "2026-12-05": 49402
+   }
+  },
+  "RJxrKPwHNNUvuFpvXjnC8WKuWvg1dBeAF7bFjfwAU1Y": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/RJxrKPwHNNUvuFpvXjnC8WKuWvg1dBeAF7bFjfwAU1Y/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:15:00 GMT",
+   "sha256": "eccff39e6c2ce2f479ed89d8ac4d0d55d3a080c0d547199c4f8bd09025e8b051",
+   "volume": {
+    "2026-12-11": 46142,
+    "2026-12-10": 44343,
+    "2026-12-09": 52681,
+    "2026-12-08": 15659,
+    "2026-12-07": 17166,
+    "2026-12-06": 8819,
+    "2026-12-05": 33311
+   }
+  },
+  "EVoLf6P7pz7b6oRK5xBsAMtwrNZePQw68Skri1eyVqUr": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/EVoLf6P7pz7b6oRK5xBsAMtwrNZePQw68Skri1eyVqUr/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:15:09 GMT",
+   "sha256": "3be402f44953d5b443728f0acea687008220e5ce10f32abc2f581b52356c64d5",
+   "volume": {
+    "2026-12-11": 59306,
+    "2026-12-10": 21480,
+    "2026-12-09": 3843,
+    "2026-12-08": 14,
+    "2026-12-06": 799,
+    "2026-12-05": 222
+   }
+  },
+  "H8S3Xm93y6ufMjHJue7XQHh6sAQ8SzQvJGwwNYdRpeCq": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/H8S3Xm93y6ufMjHJue7XQHh6sAQ8SzQvJGwwNYdRpeCq/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:15:18 GMT",
+   "sha256": "9967335c1b3ae9cd1516141ddb7c5b17cc4d7f565279e3fe339628289a40ae7b",
+   "volume": {
+    "2026-12-11": 2511,
+    "2026-12-10": 2353,
+    "2026-12-09": 2493,
+    "2026-12-08": 2398,
+    "2026-12-07": 2838,
+    "2026-12-06": 7485,
+    "2026-12-05": 11388
+   }
+  },
+  "CcmCmQuMgbkd8baiXeGDX4Q3QqPXXrC9Q8Ld5h2QGpab": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/CcmCmQuMgbkd8baiXeGDX4Q3QqPXXrC9Q8Ld5h2QGpab/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:15:47 GMT",
+   "sha256": "8cb3780dd2123fed65e5057e21691e15e63116fe8068aa705a227220394043f3",
+   "volume": {
+    "2026-12-11": 25513,
+    "2026-12-10": 27277,
+    "2026-12-09": 32309,
+    "2026-12-08": 29222,
+    "2026-12-07": 25931,
+    "2026-12-06": 31890,
+    "2026-12-05": 52924
+   }
+  },
+  "B7vo5GWKdSxeASDsSshwiN2G4AMwmsMcMZ3wUwSCRR1": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/B7vo5GWKdSxeASDsSshwiN2G4AMwmsMcMZ3wUwSCRR1/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:15:56 GMT",
+   "sha256": "4449776c431e394c6fa98af4a0e36b982b6b72318733cfb13129e138237daa65",
+   "volume": {
+    "2026-12-11": 1986,
+    "2026-12-10": 4949,
+    "2026-12-09": 5469,
+    "2026-12-08": 856,
+    "2026-12-07": 879,
+    "2026-12-06": 2892,
+    "2026-12-05": 1876
+   }
+  },
+  "HNfMDhNLU6tGL8ke5BuL5HsziPbDAb9ZVfgXFqDnWpeW": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/HNfMDhNLU6tGL8ke5BuL5HsziPbDAb9ZVfgXFqDnWpeW/ohlcv/day?aggregate=1&currency=usd&limit=8&before_timestamp=1797033600",
+   "date": "Sat, 12 Dec 2026 10:16:05 GMT",
+   "sha256": "a6bfe129824e79fedfb558ec193327a730c78ff446908d352a2bc20623ee5456",
+   "volume": {
+    "2026-12-11": 4793,
+    "2026-12-10": 5913,
+    "2026-12-09": 5550,
+    "2026-12-08": 2930,
+    "2026-12-07": 2308,
+    "2026-12-06": 8371,
+    "2026-12-05": 5719
+   }
+  }
+ }
+}

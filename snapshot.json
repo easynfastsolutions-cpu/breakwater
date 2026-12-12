@@ -1,0 +1,3746 @@
+{
+ "sources": {
+  "coins": {
+   "url": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+   "date": "2026-12-12T09:13:26+00:00",
+   "sha256": "71750bca737053b00ba243a74358654e463305c205d53f320b1eab7de93d9bdd"
+  },
+  "markets": {
+   "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem",
+   "date": "2026-12-12T09:13:26+00:00",
+   "sha256": "c3e65edf7130d694ad37a6d4f1ef96cad811e0577131bbd5596814669592e279"
+  },
+  "jupiter-exchange-solana": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools",
+   "date": "2026-12-12T09:14:10+00:00",
+   "sha256": "0806d48f824ed946bcc0953dddc7e48299329ca90de516c76883ddc0d13577a6"
+  },
+  "raydium": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools",
+   "date": "2026-12-12T09:14:17+00:00",
+   "sha256": "56bfbaaa48900b0ec126caf8f6d467df042a709a4820adf83d506e04a1f53677"
+  },
+  "bonk": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+   "date": "2026-12-12T09:14:25+00:00",
+   "sha256": "95319cecb2616442d34d8939d7028d1e3697d6a32e4d861f98d8a5255f906f72"
+  },
+  "jito-staked-sol": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn/pools",
+   "date": "2026-12-12T09:17:09+00:00",
+   "sha256": "f83acdf78bcc95240fc2e474237a54b67f3bc62ba99711445077322faf9e44a9"
+  },
+  "jupiter-staked-sol": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v/pools",
+   "date": "2026-12-12T09:14:39+00:00",
+   "sha256": "07c7428fb6384bd507c0715353d5623cfd9ecf85dbe0c0faf61c7c467958429f"
+  },
+  "msol": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So/pools",
+   "date": "2026-12-12T09:17:20+00:00",
+   "sha256": "e3450d3209a05a532326a38f8926f774793d9e48d0e3d51d9baa410fe6d97ee3"
+  },
+  "jito-governance-token": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools",
+   "date": "2026-12-12T09:14:55+00:00",
+   "sha256": "f8edc101edc41d0faf5c4b811f92e660ed6fc7dfdb7b9e921a53a27f7d917696"
+  },
+  "pump-fun": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn/pools",
+   "date": "2026-12-12T09:15:02+00:00",
+   "sha256": "e81757a2464db8bf98506af46043547d9a18670e5a2db5eb2d5a68bc04bb8399"
+  },
+  "dogwifcoin": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools",
+   "date": "2026-12-12T09:17:30+00:00",
+   "sha256": "9b0827206d4182aa3e071b41c92cfe36d9373bc1e177566581947a3e89c905d9"
+  },
+  "official-trump": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN/pools",
+   "date": "2026-12-12T09:15:17+00:00",
+   "sha256": "bb74bca778202d12c92bcb22daa976c0bec3823f9dc66a92dfa1085f6adfae14"
+  },
+  "pudgy-penguins": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv/pools",
+   "date": "2026-12-12T09:16:02+00:00",
+   "sha256": "b95460556c8e82839f0bbbfcbada7d0a3871c3f9fdc9e146ddaa2eea97227126"
+  },
+  "pyth-network": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools",
+   "date": "2026-12-12T09:15:30+00:00",
+   "sha256": "b43cd037b5e65a6e71e4cda6cbb00995c3affe00bfd84bc27326a806814300d7"
+  },
+  "kamino": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS/pools",
+   "date": "2026-12-12T09:15:37+00:00",
+   "sha256": "89837a1792c0469092a22597f36115f174dc3fc359717a2b5a85dfbf9c307181"
+  },
+  "meteora": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL/pools",
+   "date": "2026-12-12T09:17:41+00:00",
+   "sha256": "e8108b46d9c6cf33cac5e50c5237075257b88dcc70a1bb6308cf56747957b196"
+  },
+  "render-token": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof/pools",
+   "date": "2026-12-12T09:15:52+00:00",
+   "sha256": "2e1ab17f7fccffbc9daded5939b64803dd4febc86d5eb269d0085d47d3edbeca"
+  },
+  "grass": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs/pools",
+   "date": "2026-12-12T09:17:52+00:00",
+   "sha256": "55e4c4c8c836db62e498b0952329b0d44450c552f43ba537e902f8dbd7aa658f"
+  },
+  "jupiter-perpetuals-liquidity-provider-token": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4/pools",
+   "date": "2026-12-12T09:18:04+00:00",
+   "sha256": "fa0aea518132405bc599b2b97b3384dd4d490da254f6b4e1a12440dc20869c5b"
+  },
+  "spx6900": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr/pools",
+   "date": "2026-12-12T09:16:14+00:00",
+   "sha256": "cf2ec0582b94ecef72b94eeb36d482a7c5b311453fa9517572766e9f9fe0905d"
+  },
+  "debridge": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5/pools",
+   "date": "2026-12-12T09:18:16+00:00",
+   "sha256": "9faaeb5543a67316309c2435700a4b9a062cdebb0070369b93a0f21efffb2560"
+  },
+  "geodnet": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu/pools",
+   "date": "2026-12-12T09:16:30+00:00",
+   "sha256": "34711f445735623a5903c215f29230354d8ca29bee68720a9cfc7e651aa45398"
+  },
+  "global-dollar": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH/pools",
+   "date": "2026-12-12T09:16:37+00:00",
+   "sha256": "c94452ad70bc3297729cffb39396ba303678ea5acdf0bbac922143d1881a790b"
+  },
+  "paypal-usd": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo/pools",
+   "date": "2026-12-12T09:18:28+00:00",
+   "sha256": "36f2ffbd366028bfd436ede7d657d07883a2b68e1717d05d7fe0d7cb57e78d30"
+  },
+  "tether": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/pools",
+   "date": "2026-12-12T09:16:51+00:00",
+   "sha256": "201380a233dfe607ec649c3e3b9d1bb91b518f59f5c2a869a48cdcffc90c1609"
+  },
+  "euro-coin": {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr/pools",
+   "date": "2026-12-12T09:18:39+00:00",
+   "sha256": "b6e50f2d169d096750788b0f12de61a5312c57c5b7bd5fbb352e4c53b0356bfd"
+  }
+ },
+ "assets": [
+  {
+   "id": "jupiter-exchange-solana",
+   "s": "JUP",
+   "name": "Jupiter",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "cap": 648183914,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 135952284
+    },
+    {
+     "id": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 41438355
+    },
+    {
+     "id": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 5711455
+    },
+    {
+     "id": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+     "dex": "meteora",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 29265899
+    },
+    {
+     "id": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 17749987
+    },
+    {
+     "id": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 15873316
+    },
+    {
+     "id": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3828291
+    },
+    {
+     "id": "3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+     "dex": "meteora",
+     "q": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+     "label": "MET",
+     "w": 11296675
+    },
+    {
+     "id": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 3322122
+    },
+    {
+     "id": "Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1709876
+    },
+    {
+     "id": "6cDtJkcJKFEsGDhptmgvy3XtbwyRqnW3GoGcmnwVzJ7U",
+     "dex": "meteora",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "w": 15367012
+    },
+    {
+     "id": "EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+     "dex": "meteora",
+     "q": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+     "label": "MET",
+     "w": 2434264
+    },
+    {
+     "id": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+     "dex": "raydium-clmm",
+     "q": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "label": "RAY",
+     "w": 1343179
+    },
+    {
+     "id": "4hptCQyCk84r9S56WiB8SdPY3kvne7oU4CsQf4pAF6AE",
+     "dex": "raydium",
+     "q": "H4Fx7kqZcxbyNnF7qKBZsiJ1VGeTTSQMWjCXFp9maugQ",
+     "label": "H4Fx7\u2026",
+     "w": 2833032
+    },
+    {
+     "id": "6sT1fW2omQZxvUVnfrqSULdrauZ7tGDgdBcZcZF3Fu73",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 780605
+    },
+    {
+     "id": "3v2am7LrJD3Vc3XN6b6gH8whQqXbR3u2La3N4BdCzxu3",
+     "dex": "raydium-clmm",
+     "q": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+     "label": "PYTH",
+     "w": 3033724
+    },
+    {
+     "id": "AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 7702566
+    },
+    {
+     "id": "7qt1qBnQ5CNNpMH1no6jYAzuyazP5QWXsUZB7dot5kga",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 923767
+    },
+    {
+     "id": "BdFK8v9bVSe9pSXSdGZfL4pzjRpeSyfrkePGiM1cZEdt",
+     "dex": "raydium",
+     "q": "AaEhFTX4naHSWSXz9TVe5QgLbtSLT8ZqYJGZzDDcoroh",
+     "label": "JUPCAT",
+     "w": 2568918
+    },
+    {
+     "id": "C4LZGUwKFKKpt41H2qEERGyLv1DCe43bPrtz8auWGYsE",
+     "dex": "meteora-dbc",
+     "q": "BxWdcV86UprPD5bpE98YGYuMf1d9XdAEfNFudanUjupx",
+     "label": "BxWdc\u2026",
+     "w": 598938
+    }
+   ]
+  },
+  {
+   "id": "raydium",
+   "s": "RAY",
+   "name": "Raydium",
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "cap": 306014779,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+     "dex": "raydium",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 521706926
+    },
+    {
+     "id": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 112276089
+    },
+    {
+     "id": "AVs9TA4nWDzfPJE9gGVNJMVhcQy3V9PGazuz33BfG2RA",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 293341218
+    },
+    {
+     "id": "DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
+     "dex": "raydium",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 128103966
+    },
+    {
+     "id": "Enfoa5Xdtirwa46xxa5LUVcQWe7EUb2pGzTjfvU7EBS1",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 31162742
+    },
+    {
+     "id": "8iQFhWyceGREsWnLM8NkG9GC8DvZunGZyMzuyUScgkMK",
+     "dex": "raydium",
+     "q": "2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+     "label": "SOETH",
+     "w": 26027327
+    },
+    {
+     "id": "61R1ndXxvsWXXkWSyNkCxnzwd3zUNB8Q2ibmkiLPC8ht",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 14343338
+    },
+    {
+     "id": "D3C5H4YU7rjhK7ePrGtK1Bhde4tfeiTr98axdZnA7tet",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 5584716
+    },
+    {
+     "id": "987VwvJZ5FRjWCY9ZwC2tRUGL8FbMT1aF4pUrT7XjPjD",
+     "dex": "raydium-clmm",
+     "q": "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL",
+     "label": "RAYCAT",
+     "w": 5705727
+    },
+    {
+     "id": "6gpZ9JkLoYvpA5cwdyPZFsDw6tkbPyyXM5FqRqHxMCny",
+     "dex": "raydium",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "w": 10586021
+    },
+    {
+     "id": "7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1099629
+    },
+    {
+     "id": "5tho4By9RsqTF1rbm9Akiepik3kZBT7ffUzGg8bL1mD",
+     "dex": "raydium",
+     "q": "poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk",
+     "label": "POLIS",
+     "w": 5728548
+    },
+    {
+     "id": "F73euqPynBwrgcZn3fNSEneSnYasDQohPM5aZazW9hp2",
+     "dex": "raydium",
+     "q": "ATLASXmbPQxBUYbxPsV97usA3fPQYEqzQBUHgiFCUsXx",
+     "label": "ATLAS",
+     "w": 8277458
+    },
+    {
+     "id": "EyDgEU9BdG7m6ZK4bYERxbN4NCJ129WzPtv23dBkfsLg",
+     "dex": "raydium",
+     "q": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "label": "SAMO",
+     "w": 3275418
+    },
+    {
+     "id": "4iUfim7a3ByE9tK3kBbsv14X1Mn26RHqedb2wXURHsj5",
+     "dex": "raydium-clmm",
+     "q": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+     "label": "ORCA",
+     "w": 2565325
+    },
+    {
+     "id": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+     "dex": "raydium-clmm",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "w": 1343179
+    },
+    {
+     "id": "HS245zT4sjkzrhzqiNDr1WWpqbd9FDisiU61sUsf8MnV",
+     "dex": "raydium-clmm",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 3631819
+    },
+    {
+     "id": "GaqgfieVmnmY4ZsZHHA6L5RSVzCGL3sKx4UgHBaYNy8m",
+     "dex": "raydium",
+     "q": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+     "label": "SRM",
+     "w": 4341932
+    },
+    {
+     "id": "2ntusSb3dL7LBuTys6wG9pAyB3hWvaei1oa2MucX3Pct",
+     "dex": "orca",
+     "q": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+     "label": "ORCA",
+     "w": 1028886
+    },
+    {
+     "id": "6kmMMacvoCKBkBrqssLEdFuEZu2wqtLdNQxh9VjtzfwT",
+     "dex": "raydium",
+     "q": "kinXdEcpDQeHPEuQnqmUgtYykqKGVFq6CeVX5iAHJq6",
+     "label": "KIN",
+     "w": 2188223
+    }
+   ]
+  },
+  {
+   "id": "bonk",
+   "s": "BONK",
+   "name": "Bonk",
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "cap": 167131511,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 18275118
+    },
+    {
+     "id": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 19124246
+    },
+    {
+     "id": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 5737840
+    },
+    {
+     "id": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 4552451
+    },
+    {
+     "id": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3031400
+    },
+    {
+     "id": "GtKKKs3yaPdHbQd2aZS4SfWhy8zQ988BJGnKNndLxYsN",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1885539
+    },
+    {
+     "id": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 7884523
+    },
+    {
+     "id": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 3017846
+    },
+    {
+     "id": "6oFWm7KPLfxnwMb3z5xwBoXNSPP3JJyirAPqPSiVcnsp",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 393840
+    },
+    {
+     "id": "G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+     "dex": "raydium",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1910849
+    },
+    {
+     "id": "9ucgk73G6sxrLv1eRZ6AwDSzxhb9FMXSdecihFzDfZ8W",
+     "dex": "letsbonk-fun",
+     "q": "FZmgtaNqWdkYmv77RPzSFjS1MPvnLGrULkaQUtZfbonk",
+     "label": "FZmgt\u2026",
+     "w": 209349
+    },
+    {
+     "id": "J5oeFQS11fWvZiqYPmx5oZGhcwMThe5dgcZ5GTM7kY9m",
+     "dex": "letsbonk-fun",
+     "q": "F8YZYjWyU5wRHJaBqCwupKECV7hv85q5LbxsHJYjbonk",
+     "label": "F8YZY\u2026",
+     "w": 207773
+    },
+    {
+     "id": "278P6iwdEeX5tUFMGxmi2tii3EAho4iHzfiroKLKCQKj",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1231750
+    },
+    {
+     "id": "7eexH14UjhNxJe6zTT3f1Vb1E8iACsBMVaWheDEmxdT2",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 497885
+    },
+    {
+     "id": "HVNwzt7Pxfu76KHCMQPTLuTCLTm6WnQ1esLv4eizseSv",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1063607
+    },
+    {
+     "id": "FLjduG53HF2T9WuJLsZuwJKAVm8Gs91h3NqkGb1dy6gi",
+     "dex": "raydium",
+     "q": "8T2nkC9HQkgd2yjxc7Yn1LAietmXyZKbv1vR4FXDbonk",
+     "label": "8T2nk\u2026",
+     "w": 787998
+    },
+    {
+     "id": "EzvKzLZdquFeFYV6vQovKpaDnQAubwaFCh58QuYvwYnH",
+     "dex": "letsbonk-fun",
+     "q": "Ejkk47nsEXWPumUDjSFkTz6hz6cxavAtKqk6Tvazbonk",
+     "label": "Ejkk4\u2026",
+     "w": 215763
+    },
+    {
+     "id": "N4xy6PT672fPyA969nQy7jTQ17AsMZ1jrbgm8ZvRKYK",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 599140
+    },
+    {
+     "id": "9gmjKZ6cmMyBVa7ZfzGNEgf62K1B9G46yTY8ysBbuAHw",
+     "dex": "letsbonk-fun",
+     "q": "LzJnLXsE5p56Q6CeQkBEUFuo6EQhKDGH6jbXZy4bonk",
+     "label": "LzJnL\u2026",
+     "w": 162084
+    },
+    {
+     "id": "GXL9Ttw9jnq5GJhojqmT2W56k8mAtQqDiV3fuhtny1bQ",
+     "dex": "meteora",
+     "q": "6W8FHYE6jnw1dktabRRiZpQRQFPSFhTeLczdvBNPzVeo",
+     "label": "6W8FH\u2026",
+     "w": 329000
+    }
+   ]
+  },
+  {
+   "id": "jito-staked-sol",
+   "s": "JITOSOL",
+   "name": "Jito Staked SOL",
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "cap": 577618692,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 280827731
+    },
+    {
+     "id": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 93058418
+    },
+    {
+     "id": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 146358895
+    },
+    {
+     "id": "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 60350453
+    },
+    {
+     "id": "BM4rn7ES2JEo2BXLh62etYRHCk137NhLVsZ8Uhr91d9p",
+     "dex": "orca",
+     "q": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
+     "label": "HYUSD",
+     "w": 8559121
+    },
+    {
+     "id": "5hWJUNTtEtKmKgDXpthJXXRRmJrz5vJ7uJzrUNVdrwLg",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 19070401
+    },
+    {
+     "id": "Etb72AHGeCAcD72s3PVtzdQGnkYNd2ny4ULb6YgKi58",
+     "dex": "jup-lend-amm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 38017407
+    },
+    {
+     "id": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+     "dex": "orca",
+     "q": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+     "label": "JTO",
+     "w": 45105513
+    },
+    {
+     "id": "5cvcHrD2uh2CXhmZnMHsTVWJW1qtyikVaN3MCJNaCKMh",
+     "dex": "meteora",
+     "q": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "label": "JUPSOL",
+     "w": 22482402
+    },
+    {
+     "id": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+     "dex": "meteora",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "w": 29265899
+    },
+    {
+     "id": "3eDLxhhkW95xpaBMdGuNTCaP8T1QCPYT3jbM9zZgV5qZ",
+     "dex": "meteora",
+     "q": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+     "label": "JLP",
+     "w": 10761415
+    },
+    {
+     "id": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+     "dex": "orca",
+     "q": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+     "label": "KMNO",
+     "w": 10500346
+    },
+    {
+     "id": "8dxebMPEZjYJvE5JfC9iicZt9pkATBLW1PFgRHi5wGGv",
+     "dex": "orca",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "w": 6656711
+    },
+    {
+     "id": "D2G7dVp1tSsxKx9hs4PLvG5nECszWLg5A1YzahmFx8Pp",
+     "dex": "orca",
+     "q": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "label": "JUPSOL",
+     "w": 4296028
+    },
+    {
+     "id": "HZsTF6VHdQy2W6cfEEqqpoTFKocx7Ch5c4TnWucXkAYv",
+     "dex": "orca",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "w": 4138291
+    },
+    {
+     "id": "9K1R4DVYZjSH3JiegPfpWndp7RNjFzbtReQPHERoZar8",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3829602
+    },
+    {
+     "id": "4MKCGZ9X9VYcFqkTTJhWBEVScw1EVPcW1SUrHx5TrPzK",
+     "dex": "orca",
+     "q": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+     "label": "ONYC",
+     "w": 1756330
+    },
+    {
+     "id": "6Qa4N6dvQYAh6oZk7dMhPqMaGHBaFP3XTVpVQQLVX4Lx",
+     "dex": "orca",
+     "q": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+     "label": "ETH",
+     "w": 2404242
+    },
+    {
+     "id": "4UVvSVdeth9mxpPe4nwwZseXPd2bqqDm4xVaJSve3DXw",
+     "dex": "orca",
+     "q": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+     "label": "JTO",
+     "w": 4343472
+    },
+    {
+     "id": "Fst56e9WtMH8ZDZpj5boWqrHrHZuJ2gmknNtsBSB39tK",
+     "dex": "meteora",
+     "q": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+     "label": "ORE",
+     "w": 5178475
+    }
+   ]
+  },
+  {
+   "id": "jupiter-staked-sol",
+   "s": "JUPSOL",
+   "name": "Jupiter Staked SOL",
+   "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+   "cap": 276863732,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 16590842
+    },
+    {
+     "id": "H1tk6dsTZniLopJPnHnNQ4L2PDSp7he1vS7sTLeNLZMo",
+     "dex": "meteora",
+     "q": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+     "label": "INF",
+     "w": 17317531
+    },
+    {
+     "id": "5cvcHrD2uh2CXhmZnMHsTVWJW1qtyikVaN3MCJNaCKMh",
+     "dex": "meteora",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 22482402
+    },
+    {
+     "id": "2NjYrAWmiNE4dRRB8am4p8mWcvBDg22aGB9AfQoU9RRJ",
+     "dex": "orca",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "w": 13377375
+    },
+    {
+     "id": "D2G7dVp1tSsxKx9hs4PLvG5nECszWLg5A1YzahmFx8Pp",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 4296028
+    },
+    {
+     "id": "7E2VdM6xYRYsUxMsTcofCcwT3JMMfCnBoHaRnZ8z3mZW",
+     "dex": "meteora",
+     "q": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+     "label": "KMNO",
+     "w": 6756368
+    },
+    {
+     "id": "bNcdL9Hy85c9qb4hRavAUFtJUiyRPh3u96jerFqZQq6",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 2499670
+    },
+    {
+     "id": "HNEiXeGESQuBU3yGPBnpv4RoDoGWWAHJEq7zZvBi8z7G",
+     "dex": "meteora",
+     "q": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+     "label": "HSOL",
+     "w": 980109
+    },
+    {
+     "id": "7MAxiaoWkpsvJkKueMC4zCTVt7p5osMDtGxfCDZS488k",
+     "dex": "meteora",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "w": 210210
+    },
+    {
+     "id": "6sPVHSargYzXmzfFnpVdcqGBa4fthpqrLC4Zdh3jaF5w",
+     "dex": "orca",
+     "q": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+     "label": "INF",
+     "w": 27322
+    },
+    {
+     "id": "ERSStBTkAtDb6joZUuBtzcByHjePzXCAWmwotvjmsbhU",
+     "dex": "raydium",
+     "q": "HZNnmhAY6xfq2iKRyBTEvTVeoTYJzpkK8mfnfG8Ppump",
+     "label": "JMONEY",
+     "w": 241118
+    },
+    {
+     "id": "2c8t845Piebguzo4BoeAdhKc536L7QPDHy5UMf8MYcn1",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 179451
+    },
+    {
+     "id": "4wrfNtVoVk9mEEzrkcB1kURn3pweatUEHFqGSF8rLoV5",
+     "dex": "raydium-clmm",
+     "q": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+     "label": "SPX",
+     "w": 114061
+    },
+    {
+     "id": "CNcWraWt9rRo8CfTTKz8y1qywHBU1wtqo7A7snpap6s2",
+     "dex": "raydium",
+     "q": "3f7wfg9yHLtGKvy75MmqsVT1ueTFoqyySQbusrX1YAQ4",
+     "label": "3f7wf\u2026",
+     "w": 75243
+    },
+    {
+     "id": "DrvVCM3xDXRsNj2zbeASywZgjztSZL3HNGzGbTs8UDBv",
+     "dex": "meteora",
+     "q": "6gx6Ph2ek73kF6EWDrG4GQ54pcLJB6CYpATuRyxKXumo",
+     "label": "6gx6P\u2026",
+     "w": 63662
+    },
+    {
+     "id": "BHekyLQE6gsGAKAwahoQf4ZuH6K3nMragjKUEFKjzhHy",
+     "dex": "meteora-damm-v2",
+     "q": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+     "label": "CBBTC",
+     "w": 94204
+    },
+    {
+     "id": "bTnKHSTSDY49nKZpBfMuYpMDziodqvRQCNBMzKjJGhe",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 53892
+    },
+    {
+     "id": "7RVbwb3TFwB4cZt5iuj6p4egAcp7XnhqETFyUCYMEgWF",
+     "dex": "raydium",
+     "q": "ACRLrCNdjoqcdfMWQTJefsjexEMWypKnHKeJCc7FeaLy",
+     "label": "ACRLr\u2026",
+     "w": 34910
+    },
+    {
+     "id": "42mxZPtddXXxbDzZ4FCEGztJQn6v3fm7oi85aYVHwXpt",
+     "dex": "orca",
+     "q": "DR2xcguUikbdtL1bxAvqr2KPi3ZWmv6zcUPaHxZH7Dih",
+     "label": "DR2xc\u2026",
+     "w": 15643
+    },
+    {
+     "id": "C8zD4ySX3vyEGkS9tHB6LjuohMiwVfpnDdMDDvAxhkkB",
+     "dex": "orca",
+     "q": "3JUj6ZdRreqNH5gkdL2dZWn477kB97NxdkqSv2GeXWG9",
+     "label": "3JUj6\u2026",
+     "w": 5433
+    }
+   ]
+  },
+  {
+   "id": "msol",
+   "s": "MSOL",
+   "name": "Marinade Staked SOL",
+   "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+   "cap": 126692028,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "8EzbUfvcRT1Q6RL462ekGkgqbxsPmwC5FMLQZhSPMjJ3",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 45185326
+    },
+    {
+     "id": "HcjZvfeSNJbNkfLD4eEcRBr96AD3w1GpmMppaeRZf7ur",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 96625869
+    },
+    {
+     "id": "AqJ5JYNb7ApkJwvbuXxPnTtKeuizjvC1s2fkp382y9LC",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 11263970
+    },
+    {
+     "id": "2NjYrAWmiNE4dRRB8am4p8mWcvBDg22aGB9AfQoU9RRJ",
+     "dex": "orca",
+     "q": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "label": "JUPSOL",
+     "w": 13377375
+    },
+    {
+     "id": "8dxebMPEZjYJvE5JfC9iicZt9pkATBLW1PFgRHi5wGGv",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 6656711
+    },
+    {
+     "id": "HZsTF6VHdQy2W6cfEEqqpoTFKocx7Ch5c4TnWucXkAYv",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 4138291
+    },
+    {
+     "id": "6gpZ9JkLoYvpA5cwdyPZFsDw6tkbPyyXM5FqRqHxMCny",
+     "dex": "raydium",
+     "q": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "label": "RAY",
+     "w": 10587172
+    },
+    {
+     "id": "ZfvDXXUhZDzDVsapffUyXHj9ByCoPjP4thL6YXcZ9ix",
+     "dex": "raydium",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 6814418
+    },
+    {
+     "id": "Hme4Jnqhdz2jAPUMnS7jGE5zv6Y1ynqrUEhmUAWkXmzn",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 6653714
+    },
+    {
+     "id": "BhuMVCzwFVZMSuc1kBbdcAnXwFg9p4HJp7A9ddwYjsaF",
+     "dex": "raydium",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 4142333
+    },
+    {
+     "id": "49tTgthTYLMPEqozZNyEQifqkGYxHqqDie9YxVczS3iB",
+     "dex": "orca",
+     "q": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+     "label": "ORCA",
+     "w": 4465655
+    },
+    {
+     "id": "AiMZS5U3JMvpdvsr1KeaMiS354Z1DeSg5XjA4yYRxtFf",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 4383872
+    },
+    {
+     "id": "HQcY5n2zP6rW74fyFEhWeBd3LnJpBcZechkvJpmdb8cx",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 11878323
+    },
+    {
+     "id": "Afofkb7JTc32rdpqiyc3RDmGF5s9N6W1ujcdYVfGZ5Je",
+     "dex": "orca",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 2356156
+    },
+    {
+     "id": "vjHagYsgZwG9icyFLHu2xWHWdtiS5gfeNzRhDcPt5xq",
+     "dex": "orca",
+     "q": "MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey",
+     "label": "MNDE",
+     "w": 3542893
+    },
+    {
+     "id": "A71DQffTzgxBSzXjPL3tmf8XXTNtS5mR2D78Y8rmV2hk",
+     "dex": "orca",
+     "q": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+     "label": "ETH",
+     "w": 2916215
+    },
+    {
+     "id": "2dBPJGLgNDZnzA32452zV2u6vensbo28dveBvecDg6X1",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 581986
+    },
+    {
+     "id": "BdrMFJ9QsyP9ESjXbsntqDK73tCFH5tn3sc2u46QYskU",
+     "dex": "raydium-clmm",
+     "q": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+     "label": "FARTCOIN",
+     "w": 794032
+    },
+    {
+     "id": "8DRw5wQE1pyg6RB1UwypGNFgb2Pzp2hpyDDNwo76Lcc8",
+     "dex": "orca",
+     "q": "9n4nbM75f5Ui33ZbPYXn59EwSgE8CGsHtAeTH5YFeJ9E",
+     "label": "SOBTC",
+     "w": 382777
+    },
+    {
+     "id": "7A1R3L7AxcxuZHMJjFgskKGeBR5Rwst3Ai5bv5uAWZFG",
+     "dex": "orca",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 414976
+    }
+   ]
+  },
+  {
+   "id": "jito-governance-token",
+   "s": "JTO",
+   "name": "Jito",
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "cap": 84165266,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 45105513
+    },
+    {
+     "id": "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 10596787
+    },
+    {
+     "id": "4UVvSVdeth9mxpPe4nwwZseXPd2bqqDm4xVaJSve3DXw",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 4343472
+    },
+    {
+     "id": "93MjUKNKxazKmgS3GBX2Gj2BttEjJUyi7NYeyDHdHSc2",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1462738
+    },
+    {
+     "id": "JVoPtWWDsRcLvQosu5fWc2CaNF6jEtJzbxdPtcEuvZo",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1139806
+    },
+    {
+     "id": "J8a3ZKcDZA8HSinuCyjJggU8hnDgwkZKmwH8qDZ9nUcY",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 499230
+    },
+    {
+     "id": "GZcP3ANuTD15ZrYaF1RacomBKXVCCKvXYyWVDaEDqkKi",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 406748
+    },
+    {
+     "id": "2yj97NjjM49WtbVy9fcExm3KQwa3JgAmrzew3Yg2xtHA",
+     "dex": "orca",
+     "q": "5AYico85btxsizXgoYVKeWSubCEKKhKRiP4Ugmxcu1jm",
+     "label": "5AYic\u2026",
+     "w": 710045
+    },
+    {
+     "id": "HaQvS9tCTJoSc9Tp3TbgwM183TMKYjq8obxNNdeB6UD2",
+     "dex": "raydium",
+     "q": "Fhxcx7cHmhDkfwziHyCwN8vQRvEFRK3zezokaE8gL5q7",
+     "label": "Fhxcx\u2026",
+     "w": 399318
+    },
+    {
+     "id": "Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+     "dex": "orca",
+     "q": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+     "label": "PYTH",
+     "w": 936968
+    },
+    {
+     "id": "G3rceWMaDfkaekf2VL7BtKEY4YiujjiM5J1nKCMzMEBG",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 120828
+    },
+    {
+     "id": "AwBhvNXf5X5hNbC1jAqrJ7Stx5xLuG97xDjJ9PNy1h65",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 140788
+    },
+    {
+     "id": "J9mZ7bACwmutrVq5DgcAjMVFiq4AyMDq5DjwGBgNFtai",
+     "dex": "meteora",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 1265096
+    },
+    {
+     "id": "DbiXsoQKk3JpY5QHrWzWuJr1BfFiFZYZBp97KutEm6sM",
+     "dex": "orca",
+     "q": "FKU35pM9FujrBMkMDXM7QpZ1Xxcfodw64S1rcvY92mCq",
+     "label": "FKU35\u2026",
+     "w": 79360
+    },
+    {
+     "id": "GK7Tpdb3q36qG42zsXFur7Me2GeghGPUzmK2bzpywZLT",
+     "dex": "orca",
+     "q": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+     "label": "PYTH",
+     "w": 145665
+    },
+    {
+     "id": "7ojPW1fd2ta84A6twN16c2H4EVaJ9NEBgzXxnqWPYjby",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 70512
+    },
+    {
+     "id": "7Skeh8LqY9pEzi5FTHG4dK2isLYw94Jge5AMLnpNEx8D",
+     "dex": "orca",
+     "q": "B712zUtuvAq9UkQ4uPeXsXQKRQfQ6M5G1X9c18ZQJgEe",
+     "label": "B712z\u2026",
+     "w": 43787
+    },
+    {
+     "id": "Fo7fFrgRfWGmKZpTaXBZt1K5rr93ZRMAon1TYTox3itG",
+     "dex": "orca",
+     "q": "8ZZanFyAvTnHu7tarkmpSQ7koAjf5XWfhKs49FjZCSNm",
+     "label": "8ZZan\u2026",
+     "w": 56284
+    },
+    {
+     "id": "BjdtEjiPvvcWyBGE2RhHyTkF9qgPnGDZVBhkmvyWoiMM",
+     "dex": "raydium",
+     "q": "G4PZQ4tTMjeNQfrSyMUMXN919NTeKA8hXUEzjRmr9btr",
+     "label": "G4PZQ\u2026",
+     "w": 179621
+    },
+    {
+     "id": "2x6oDcyFpWqogTMxbbTAHHMqAsefFdApDdpiTJbgzPHQ",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 78127
+    }
+   ]
+  },
+  {
+   "id": "pump-fun",
+   "s": "PUMP",
+   "name": "Pump.fun",
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "cap": 812866846,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+     "dex": "pumpswap",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1745349612
+    },
+    {
+     "id": "BofA2ViUSudPBTUms2KRuG6AHNeMawjNfwqTJDgx5BKW",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 186302375
+    },
+    {
+     "id": "45ssPkUQs1ssbeDqxD2mZrMdJYAXF7GyQyhS5xDXuWC5",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 35848812
+    },
+    {
+     "id": "HbjYfcWZBjCBYTJpZkLGxqArVmZVu3mQcRudb6Wg1sVh",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 96525957
+    },
+    {
+     "id": "HyKbc1vUxNL9xJC2Q44qdGiuKC1Ey95KNdokfHivrFnZ",
+     "dex": "humidifi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 4137352
+    },
+    {
+     "id": "2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 24544359
+    },
+    {
+     "id": "HmgoG6HhVen7T9YkeTWGjSFgSC5UjR9gfyVMUzSTstGh",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 5297200
+    },
+    {
+     "id": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
+     "dex": "pumpswap",
+     "q": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+     "label": "BATON",
+     "w": 27439983
+    },
+    {
+     "id": "9SMp4yLKGtW9TnLimfVPkDARsyNSfJw43WMke4r7KoZj",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 75713877
+    },
+    {
+     "id": "4AFAkCSkSNmra64irggEFd8ZtF4WCtFe51qVaFFNBL2D",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 12565995
+    },
+    {
+     "id": "5YPxToTobawvkbn5rkWKYDhZqHf5v6LAtRLNPGiq6U2A",
+     "dex": "pancakeswap-v3-solana",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 2226511
+    },
+    {
+     "id": "CZteCfBNqcGfiv5QWtJSnMPr5eqvp85ZMML93UkMTXaN",
+     "dex": "pumpswap",
+     "q": "2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump",
+     "label": "2uin5\u2026",
+     "w": 2533428
+    },
+    {
+     "id": "88LoXa6pK8RjStugRxTwz3scTHMc986y7xE1DLNbwfPy",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 17667974
+    },
+    {
+     "id": "CdVz2LaiaoYm6SyDWs6yHfX7XhTF98qPYJmJESUhRSk9",
+     "dex": "pumpswap",
+     "q": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD",
+     "label": "3mrGG\u2026",
+     "w": 829725
+    },
+    {
+     "id": "2Jm4k7P8v9jaxAmyubgukqmnHuytQm9VAVV8bnVEmzg2",
+     "dex": "pump-fun",
+     "q": "FiRev3PGspbbTnSXbcZx2bkuYcQkVUoW7LTbTiWbwPL7",
+     "label": "FiRev\u2026",
+     "w": 653114
+    },
+    {
+     "id": "BNutVUT5nywxJAFM14H9TcJgfXw7kWpQoybURtAwrAcK",
+     "dex": "meteora-dlmm-pro",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 123358
+    },
+    {
+     "id": "EtPcWELeHvrwaUwESUJTtvSAtmJS4DRbqtzMcY82s58J",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3752974
+    },
+    {
+     "id": "H8T2KS1EmNS5HUgPgqyjo4Fi3HQcWBdXpgF9xVWpiCGY",
+     "dex": "pumpswap",
+     "q": "6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump",
+     "label": "6F1V9\u2026",
+     "w": 317115
+    },
+    {
+     "id": "Bof2XL9zAbLZ15kzAXcXy39wDeZFgKwyvb3UVkv3FhsX",
+     "dex": "pumpswap",
+     "q": "DvdmEnztCmXwBnAbedD48XVGZJSxq31zNvnyftXdpump",
+     "label": "DvdmE\u2026",
+     "w": 5224155
+    },
+    {
+     "id": "Dwgaka8QiSkFQ3bGXhZpmncM63DwhjK5zzQRiqt9WA8K",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 44576730
+    }
+   ]
+  },
+  {
+   "id": "dogwifcoin",
+   "s": "WIF",
+   "name": "dogwifhat",
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "cap": 112705335,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 323758945
+    },
+    {
+     "id": "D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 8147210
+    },
+    {
+     "id": "6YxMPqMWHVq6NNdfH2cgJFWjK6fwa5KUbixgszauenbP",
+     "dex": "raydium",
+     "q": "6JrR1iqPdinYTNvNPWTR2P7e2wSJ1rwdsrKGyhnzjUVr",
+     "label": "WIFOUT",
+     "w": 1843872
+    },
+    {
+     "id": "CN8M75cH57DuZNzW5wSUpTXtMrSfXBFScJoQxVCgAXes",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 674342
+    },
+    {
+     "id": "6qgyDW4fHvpTAmfNZvPAuETEbVwRKFVAuuHfNzvEmPkY",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1056333
+    },
+    {
+     "id": "9DiWkYmtqEpMD6JwpZDuhoNCnaSZKY4vycmYCZCfbZJ9",
+     "dex": "pump-fun",
+     "q": "A2KtQMVV85BxuBDQvCuNqMCmaiYYzrDft2K4P23vyoG7",
+     "label": "A2KtQ\u2026",
+     "w": 269388
+    },
+    {
+     "id": "A6cVoMU1Z7oRi9R774QarVxHUmHPQkxQfYVFGNQuAx2b",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 241684
+    },
+    {
+     "id": "5rxahS44QWDXbCvUvTvNyvSdS3NMTi6XEGnULEfQ1Xd4",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1048471
+    },
+    {
+     "id": "AishPhdJXUHpo3zg2gt5AVfdUg3MPmf8DV8FButvbRJ6",
+     "dex": "orca",
+     "q": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+     "label": "POPCAT",
+     "w": 193161
+    },
+    {
+     "id": "2os1rZFfN3qkr9WyGNXjCKLZ3i4RDGeqjMbRsp72gyia",
+     "dex": "pump-fun",
+     "q": "5R1TyMiXyjh6vMq3f246RC3Qc5p4hT86znJHkzB7pump",
+     "label": "5R1Ty\u2026",
+     "w": 232665
+    },
+    {
+     "id": "2h4mDzFMMsniycsTiPuTfif1FjPwXrjYVcDEpKmoGEMV",
+     "dex": "pump-fun",
+     "q": "7vjVnrPnCtjCsswF5CLPJAPychgR4pvGxKnu7Vj7pump",
+     "label": "7vjVn\u2026",
+     "w": 245841
+    },
+    {
+     "id": "56Ekyu6uBpTna3LR2qkjHjNbDNkCLWK2Lt3uWh7J2R8Z",
+     "dex": "orca",
+     "q": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+     "label": "BONK",
+     "w": 156385
+    },
+    {
+     "id": "4mMDQ5kG9fFrBSQeedErsUoTBhY5KKnsKWGvenXRTwSy",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 183861
+    },
+    {
+     "id": "D8mqR699iGyKicBWj68bL8D3CX6dNR7Qtah3yGkyPnGz",
+     "dex": "pump-fun",
+     "q": "FtdvWp5p3NAb8NaizDsbkvVmmhoYBvVWXjsj8KaWpump",
+     "label": "FtdvW\u2026",
+     "w": 242740
+    },
+    {
+     "id": "8Ve9KtGNtLRxCQNAVfkHEP5GRZHjdj6BjB1RQFZewG6V",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 369093
+    },
+    {
+     "id": "58oVxJHmvQoxL2GTCP9JrAYQt3PLJ8ApQwkZcjgmmSco",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 289304
+    },
+    {
+     "id": "AHHyKvih6HEwSXyp4955CKKfcxd2kCS2dZSJyRPUbMQL",
+     "dex": "raydium-clmm",
+     "q": "9NcUwy9JVekfsY4UA62ZaTprn4TDnJZwp5B6vMAAtkzt",
+     "label": "9NcUw\u2026",
+     "w": 99524
+    },
+    {
+     "id": "FiPv5JSMvzYHWVtShPcUj9C9oAN4BFrBy1yFzHo2f1M",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM\u2026",
+     "w": 264019
+    },
+    {
+     "id": "BWB9XA6Gic4iAsaQjX8ssszHLBX8CGurVm4sGWZa2nwb",
+     "dex": "orca",
+     "q": "6D7NaB2xsLd7cauWu1wKk6KBsJohJmP2qZH9GEfVi5Ui",
+     "label": "SC",
+     "w": 207172
+    },
+    {
+     "id": "39deGQ4Ucue7tGXRDRHvRLz8zZQ6tu7QFkKq5UYiDQ9N",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 122194
+    }
+   ]
+  },
+  {
+   "id": "official-trump",
+   "s": "TRUMP",
+   "name": "Official Trump",
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "cap": 241346240,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 314278141
+    },
+    {
+     "id": "CRoTdDUM3NJGbuvB7Vr9rhmRxnSswMjnTLC1ANjhwsdq",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 45147257
+    },
+    {
+     "id": "5WrgXzWiz93g4L5XBmr3ggMybW5gfL7drNAKoQMgpDHc",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 57844032
+    },
+    {
+     "id": "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 9627960
+    },
+    {
+     "id": "AQN7UkKYSnaZns61dVW2Q6hQmm7WiFSAyjBon6FVwhGf",
+     "dex": "pumpswap",
+     "q": "2bCCHQadi4QeHWPKG3w13siCyWWQPgkFtniouTqVpump",
+     "label": "2bCCH\u2026",
+     "w": 2533229
+    },
+    {
+     "id": "AkM2Ua4ZJwkcjQ3dKiV2wMeiK1b1a9TaUXoWjf3c94Wr",
+     "dex": "raydium",
+     "q": "TVvnJTedD3WgAPede2xUmRjweJqNdhCEgyjtKv3rCq4",
+     "label": "SHEEPLE",
+     "w": 2110783
+    },
+    {
+     "id": "A27fJK6bRc3mRMohDfCSiinQP14btBoCy7vyFLSAQjcg",
+     "dex": "pump-fun",
+     "q": "5qZLc7sA5GXFGc1VY3apQmFPAnZj8iRagviUph9mpump",
+     "label": "5qZLc\u2026",
+     "w": 248024
+    },
+    {
+     "id": "5NMwmvKzocaN974Xsnb6CF2phkkiSNpMqEjconkjPj6i",
+     "dex": "pump-fun",
+     "q": "CXHwAnaqG4gSP6DQ51k9ug77i7NkxXjWrooVtqEHpump",
+     "label": "CXHwA\u2026",
+     "w": 255319
+    },
+    {
+     "id": "5uDWYDkFRsp4vXNHW4AgnftwCDA6Bs4d19hoEMxA1Z1A",
+     "dex": "pump-fun",
+     "q": "Fy46Zf58PsUiZ8VonaA945nUhum6EdVuMjmLZCDbpump",
+     "label": "Fy46Z\u2026",
+     "w": 247358
+    },
+    {
+     "id": "B2vCEWgsyWVJjt2kQ7MTCXX3q8BkLe4dMhQEAvyoKG8Z",
+     "dex": "pump-fun",
+     "q": "97JumbJDuQ6X2yrZTyjXwYj5Z1x9uW7xNHhReUNupump",
+     "label": "97Jum\u2026",
+     "w": 244591
+    },
+    {
+     "id": "6nD6d8gG17wakW6Wu5URktBZQp3uxp5orgPa576QXigJ",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 756152
+    },
+    {
+     "id": "4CTUHtiHrPHFT4Zc1qNScrposmM7xfupU7EVDWCR7PZw",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1494433
+    },
+    {
+     "id": "FEpyM7rgvTWRBvCvWL9K5qe4rEvonrwe3qrz6nB1BSeD",
+     "dex": "pump-fun",
+     "q": "36cShhibiG1DvizhnezPCzavmo1SvXLkjbLiy27Xpump",
+     "label": "36cSh\u2026",
+     "w": 250460
+    },
+    {
+     "id": "6cZThkjuZ7xGRHfzFADqS9hTuDEDmoKpCTXUZA2C9Rwb",
+     "dex": "meteora-dbc",
+     "q": "DqfJUDuTtJ77F53trcgaxUE3cCuakCoaPweuhRriGtrd",
+     "label": "DqfJU\u2026",
+     "w": 193969
+    },
+    {
+     "id": "FRaoiiheCJuSjQmu6yYStZS2AUqZgWwgmrYcNYLst3CQ",
+     "dex": "pump-fun",
+     "q": "FJm38btXsi9TmeT7TNhZK12i4mgZfi61JDfcgdnPpump",
+     "label": "FJm38\u2026",
+     "w": 232347
+    },
+    {
+     "id": "2AqCHmNjmni2kMbrwc3FUY6aakEdsBitHtPsr42XaBbz",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM\u2026",
+     "w": 573624
+    },
+    {
+     "id": "2XpHThozZLMtfGkvumvrrWXwGXzrwu6zqfPsDvahBgnf",
+     "dex": "pumpswap",
+     "q": "FS8ZSohYyG5tNm1ZAHzpvRgK2tJsCLSCDYX4xigNpump",
+     "label": "FS8ZS\u2026",
+     "w": 355033
+    },
+    {
+     "id": "6KX9iiLFBcwfjq3uMqeeMukaMZt5rQYTsbZZTnxbzsz6",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 237717
+    },
+    {
+     "id": "FvFNaU5c8GKJ4fwacNspTk5AvV2GHtw7V1hy53PUSasP",
+     "dex": "pump-fun",
+     "q": "ESeC28d2Cp4zEmHwQD4Ac1p7csampmM9HNAWsRGHpump",
+     "label": "ESeC2\u2026",
+     "w": 223458
+    },
+    {
+     "id": "CsVe97sDiaXkVfVjiwyYp4zKZXD7TckaRcLVgqbFuUay",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 614787
+    }
+   ]
+  },
+  {
+   "id": "pudgy-penguins",
+   "s": "PENGU",
+   "name": "Pudgy Penguins",
+   "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "cap": 202409680,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 178029403
+    },
+    {
+     "id": "9qKxzRejsV6Bp2zkefXWCbGvg61c3hHei7ShXJ4FythA",
+     "dex": "pumpswap",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 70113423
+    },
+    {
+     "id": "2866MvCKPGz9LdnPcmPueoV3mA2Ac1ceEQ8Xqb9VNefu",
+     "dex": "humidifi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 21002616
+    },
+    {
+     "id": "D4J77RpC5k8Nkh6h8bUw2CJBJrykSRqMuNz49f2Fbx3a",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1332340
+    },
+    {
+     "id": "DdMA1cHcHEqYfttc1z1sJEY978CcU1pyjNuTWTNmdvzU",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 131297744
+    },
+    {
+     "id": "A3N64gxHQL8b2cQ75JM3nVqoRFYWmntaEUFfDmhYe1Nv",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3393571
+    },
+    {
+     "id": "ByKfqBGyHQj1hmEUouXfueLJEU1SHdJz3uMtd1yXGunS",
+     "dex": "raydium",
+     "q": "7MCgYMzq3fov6oERdtTMAYbN2U9LZrrSYS1MBhjixZFr",
+     "label": "7MCgY\u2026",
+     "w": 2738804
+    },
+    {
+     "id": "B4Vwozy1FGtp8SELXSXydWSzavPUGnJ77DURV2k4MhUV",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1086077
+    },
+    {
+     "id": "C3bBWcHHWpfpmevH8MAnKTRED1tVcAwDGC9TY89UZEtd",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM\u2026",
+     "w": 2073569
+    },
+    {
+     "id": "9uX6G8ZaRVxGSVybyYwqjHdgA1hgQqsospqD4m1sG3u2",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1543073
+    },
+    {
+     "id": "6pLFuygN2yLg6fAJ4JRtdDfKaugcY51ZYK5PTjFZMa5s",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 283736
+    },
+    {
+     "id": "Ha4SGpJP9mBNcmvYDFCJD7bGbmHTx6mpzcC9XuqsikHJ",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 860048
+    },
+    {
+     "id": "4r2AGQRjuLpGL9o1vuW1mkcVHvE4DTi7YZJhqGHj2qeR",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1570084
+    },
+    {
+     "id": "4DRwovSL7X4gWN94CrZQrDvgY2ytdMveWDHQU6LEGWg3",
+     "dex": "pancakeswap-v3-solana",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 193767
+    },
+    {
+     "id": "RJxrKPwHNNUvuFpvXjnC8WKuWvg1dBeAF7bFjfwAU1Y",
+     "dex": "meteora",
+     "q": "6W8FHYE6jnw1dktabRRiZpQRQFPSFhTeLczdvBNPzVeo",
+     "label": "6W8FH\u2026",
+     "w": 241931
+    },
+    {
+     "id": "EVoLf6P7pz7b6oRK5xBsAMtwrNZePQw68Skri1eyVqUr",
+     "dex": "raydium",
+     "q": "qJVGvTUE6vETn9Fng3yb8uvg6mUXVrJpX1ym9qH5ryS",
+     "label": "qJVGv\u2026",
+     "w": 698007
+    },
+    {
+     "id": "CcmCmQuMgbkd8baiXeGDX4Q3QqPXXrC9Q8Ld5h2QGpab",
+     "dex": "orca",
+     "q": "BhmPSRoEYPT7epsM87xWKcSoLkgaf7b5SqTzZpufApMQ",
+     "label": "BhmPS\u2026",
+     "w": 94671
+    },
+    {
+     "id": "H8S3Xm93y6ufMjHJue7XQHh6sAQ8SzQvJGwwNYdRpeCq",
+     "dex": "raydium",
+     "q": "49VZNZqvkcsGajJ8k9xrEzDZTLRDV5rZn9YYthg53czn",
+     "label": "EGGU",
+     "w": 963447
+    },
+    {
+     "id": "B7vo5GWKdSxeASDsSshwiN2G4AMwmsMcMZ3wUwSCRR1",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 839706
+    },
+    {
+     "id": "HNfMDhNLU6tGL8ke5BuL5HsziPbDAb9ZVfgXFqDnWpeW",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 198537
+    }
+   ]
+  },
+  {
+   "id": "pyth-network",
+   "s": "PYTH",
+   "name": "Pyth Network",
+   "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "cap": 326763250,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 25204309
+    },
+    {
+     "id": "8erNF5u3CHrqZJXtkfY8CjSxFYF1yqHmN8uDbAhk6tWM",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 4697985
+    },
+    {
+     "id": "3v2am7LrJD3Vc3XN6b6gH8whQqXbR3u2La3N4BdCzxu3",
+     "dex": "raydium-clmm",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "w": 3033724
+    },
+    {
+     "id": "Fra9rBL1F5eAgtoqjXsBzZocD1UKbxXoERKVs6e23ixn",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 689130
+    },
+    {
+     "id": "6UJJapjaWALGfDckjxPk6SgMtv4fuvPsmx3WPxc9VTEx",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 478724
+    },
+    {
+     "id": "36Rk6HH9j1jAqGbWTvPs6gbVYDgRjpex4RDv9689KfZA",
+     "dex": "orca",
+     "q": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+     "label": "HNT",
+     "w": 358043
+    },
+    {
+     "id": "6fp6TYrQTTbUwZm7acJFzY6bhNWAZvui2wgaDxA8UPSQ",
+     "dex": "meteora",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "w": 516734
+    },
+    {
+     "id": "bWpDAyJ8UidQoYU2rDemfoLE8pWP1p8GYKrxFrCtPbN",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 176814
+    },
+    {
+     "id": "HghWoQH9YjB2prLqMgrVSCwhzvarSQrzjwHwqVYzyq2M",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 278651
+    },
+    {
+     "id": "GRKz3eiSdFEzpMED5sdw77CJgPSg1X6eCZsKGM6GgNKu",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 235353
+    },
+    {
+     "id": "3gYLU5tdbvXw4yFW6HjaXHNwPX2VDKNRXJtcgAz1qFsJ",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 163872
+    },
+    {
+     "id": "EAFMNQMH4eV3r1g1PWeAb6vcDZJLaGrFGjnm5uriwR88",
+     "dex": "raydium",
+     "q": "EzN9fPvGhVrY6gso9Tn6ERTscTCJNdAcPy2Nvz4nsrS4",
+     "label": "EzN9f\u2026",
+     "w": 651306
+    },
+    {
+     "id": "9zX5VYaxxBwmSJYbHKGzmZqzzY9V3A1RHFaeZpzKMmm8",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 46234
+    },
+    {
+     "id": "Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+     "dex": "orca",
+     "q": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+     "label": "JTO",
+     "w": 936968
+    },
+    {
+     "id": "DgVsrQKX5JpwjLyXXUyvw5GweT6sKvYgPzsN5JYt6Ny",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 375999
+    },
+    {
+     "id": "G6eDqTPqNJ332ub1zJo5e6HY3t4N1Qd8CQ7jpvme1fPQ",
+     "dex": "raydium-clmm",
+     "q": "poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk",
+     "label": "POLIS",
+     "w": 204108
+    },
+    {
+     "id": "E2Z2vqwGRZfJWAFw9DPHWSnCd8dPt9BkhfQ6JyXjthm1",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 255079
+    },
+    {
+     "id": "59VtDHQrcDKswbaStjTsjNiqLngjX72UHFqChnpAb93p",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 209413
+    },
+    {
+     "id": "7mPTnzjLgDUPuNU6cx61EaB4bhjexqPLEAf4ng8PpKkq",
+     "dex": "orca",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "w": 277423
+    },
+    {
+     "id": "9ffGX6gyZVHqZgCoPfxytUbuPC9aXyZLV2Cgx34KagMV",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 117592
+    }
+   ]
+  },
+  {
+   "id": "kamino",
+   "s": "KMNO",
+   "name": "Kamino",
+   "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+   "cap": 113682761,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 115585373
+    },
+    {
+     "id": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 10507768
+    },
+    {
+     "id": "7E2VdM6xYRYsUxMsTcofCcwT3JMMfCnBoHaRnZ8z3mZW",
+     "dex": "meteora",
+     "q": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "label": "JUPSOL",
+     "w": 6756368
+    },
+    {
+     "id": "4UopaeYzxPyHtSYcvb1Cj9U3Z8uUf3yngsrTExqi2JAh",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 2081557
+    },
+    {
+     "id": "5E2cHo3DQnRjB3zWHKUs86RPqCeLboMgKV9WjxFwUjhV",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 4548015
+    },
+    {
+     "id": "5LziHU8Z1iKadAmPFWQi2Rn2MvTvXYKVFt1ZDevbvKFx",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 2430513
+    },
+    {
+     "id": "6tpEjdVoV7spGbE4RdXNxmRXbw4wb5ouLupDWpLYZyNH",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1365155
+    },
+    {
+     "id": "C6CPvrwyhsN5MR5931r4cuoNhnsfV3mVqQT9as1vNcRX",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 184081
+    },
+    {
+     "id": "3JAM9qgRCcAmECiXGekojjBgkZfTQFi9eRUtUf5GyH5f",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 119668
+    },
+    {
+     "id": "JDELdNKDVFQqAodu79QcgnYbZJA8H3HXKxLQ7MzxByZb",
+     "dex": "orca",
+     "q": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+     "label": "PYUSD",
+     "w": 201667
+    },
+    {
+     "id": "5PrJd7DPErSe395DT2DYLo3bewWeE29iBADZNMfQYY29",
+     "dex": "orca",
+     "q": "B712zUtuvAq9UkQ4uPeXsXQKRQfQ6M5G1X9c18ZQJgEe",
+     "label": "B712z\u2026",
+     "w": 51096
+    },
+    {
+     "id": "EwjCEwdri8DyiMD3QbsKRawko5SGXwfKUDTpDVwfP7NX",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 19660
+    },
+    {
+     "id": "8gKtaxGxQrMna1rAyVD979V7cVB7tasZnsjr2tCq6dXu",
+     "dex": "raydium-clmm",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "w": 21119
+    },
+    {
+     "id": "7CUi2ga6LC89U4xmVF1jM55Jfzxef2ZJRf3WAd1HMHnp",
+     "dex": "orca",
+     "q": "4z2JP8ovzXPnuBMz17FfLNWoCgMx6G3yZx7osEUxc5uw",
+     "label": "4z2JP\u2026",
+     "w": 29799
+    },
+    {
+     "id": "HQPkM2D8nnh1Gk1ppxtEkUme3aCfsCVFY3zqaH2jAmwe",
+     "dex": "orca",
+     "q": "BLZEEuZUBVqFhj8adcCFPJvPVCiCyVmh3hkJMrU8KuJA",
+     "label": "BLZE",
+     "w": 24152
+    },
+    {
+     "id": "AmnWESGwmSmfXcdCdyZvJ2WBVattFgCgyab9zu5TEC4q",
+     "dex": "orca",
+     "q": "gCMY7ydkBAfAdG3FQsMacdXFU3e5UPBuchxRm4JAVEN",
+     "label": "gCMY7\u2026",
+     "w": 15138
+    },
+    {
+     "id": "GKK3zHjbWkyzCbXRQTK4Jyujx3AFEcPUa3zogcAibFXz",
+     "dex": "orca",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "w": 23757
+    },
+    {
+     "id": "AkybmedkWE9Srsy1sYKTaih5dza3zvqYCdqthsEYELLD",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 36693
+    },
+    {
+     "id": "Fhg6hCCJQuWw8BW6THWVveP2rGueQpLkEVVfbAywPWm4",
+     "dex": "meteora-damm-v2",
+     "q": "4ytizhz37BwwzSDgvRLrwaEUPbpA1Vmv1eAsFR3WCray",
+     "label": "4ytiz\u2026",
+     "w": 15024
+    },
+    {
+     "id": "e2veMhFE3THTNVHRJRupzbiL1f5W2qoL3Me1viz2cRr",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 39608
+    }
+   ]
+  },
+  {
+   "id": "meteora",
+   "s": "MET",
+   "name": "Meteora",
+   "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "cap": 93459763,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 40792034
+    },
+    {
+     "id": "BnztueWcXv93mgW7yJe8WYpnCxpz34nujPhfjQT6SLu1",
+     "dex": "meteora-damm-v2",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 207372384
+    },
+    {
+     "id": "5hbf9JP8k5zdrZp9pokPypFQoBse5mGCmW6nqodurGcd",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 25324682
+    },
+    {
+     "id": "FzA8Fji7xdr9jfN7Y2YCUGLYwBzqP1eicKA4dX4m8BJg",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 7778779
+    },
+    {
+     "id": "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 5406282
+    },
+    {
+     "id": "2y6PCqa4fEp3jLiFdan9jVMw7LSK8F3gwsTfy8p7traE",
+     "dex": "meteora-damm-v2",
+     "q": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+     "label": "EMBER",
+     "w": 7081189
+    },
+    {
+     "id": "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 3341420
+    },
+    {
+     "id": "AvpjYo2akRt8xCSWHVgcnXD6JwjiSdMK3gBFwCERWEyB",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 16176382
+    },
+    {
+     "id": "3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+     "dex": "meteora",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "w": 11296675
+    },
+    {
+     "id": "HuPRxaBcjQYrHj6scpQxUa6QqJsS2iA1TXMEEuVWPhog",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 15257830
+    },
+    {
+     "id": "C1zivnXDg1fZDz6s3YtJwG4GxncgrZb4cmZNoBFibiD",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 4039616
+    },
+    {
+     "id": "EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+     "dex": "meteora",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "w": 2432857
+    },
+    {
+     "id": "67wVmkpahAtHTiV5QhYNSfhDSznBfP6UN3QjRswuZn4p",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 21648625
+    },
+    {
+     "id": "H4M4V8Hc5p5rspTLs1VACRNUaU1vmgVEqoYfekbbVFqc",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3253786
+    },
+    {
+     "id": "4C8KctYZtMTZwV83Y5AcTPVT2aXYYu2t9ZhHdotFGnno",
+     "dex": "meteora",
+     "q": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+     "label": "PUMP",
+     "w": 1688285
+    },
+    {
+     "id": "9Jhn8FhQo1h4XHqrzzb7iJhU1K8xuM81TtppixJscUp1",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1311496
+    },
+    {
+     "id": "Hk25q7zys179Awoyaa15DVT8DmLECwyha1F8Drp3r9Bj",
+     "dex": "meteora",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "w": 1588087
+    },
+    {
+     "id": "HAnfNeJmMBXgjycbJ1ouLjvuBxUx4aNXKEbDC721VMYG",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 783970
+    },
+    {
+     "id": "Dn7MWE4mLonvKi4wm4cbT412rJsRPFNn19b3f8G4z65A",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 520902
+    },
+    {
+     "id": "JCbspLjLSmrjzz5sHKGFxXnSy2V889yTZXSWwjeT8ozt",
+     "dex": "meteora-damm-v2",
+     "q": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+     "label": "QST",
+     "w": 796234
+    }
+   ]
+  },
+  {
+   "id": "render-token",
+   "s": "RENDER",
+   "name": "Render",
+   "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+   "cap": 589368871,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "FZ8MJvdTPbp8juhtFCCzb7LsKunhexgzShGQ59SUJkNL",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 24603556
+    },
+    {
+     "id": "AmXR6YeshKfnx23gQpJkktUXoGb7cAXi5hWk3w2pw1a3",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 16647196
+    },
+    {
+     "id": "B5dL1cPzmzhz3F4ucoUzKnTNSnpybEoHrC4McTYMHkef",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 2450849
+    },
+    {
+     "id": "HAWNPF6UZ8YgWisd2gsECNSchdn3hQTEujsZtGxKM1MW",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1856923
+    },
+    {
+     "id": "82RPEfyp6Xa7bBwUDC4HEQsDDt5777m6uPGLExiQxHyX",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1254260
+    },
+    {
+     "id": "CLYniVN83ZnFL6EAmwwtVViCsvjqdZGfqst8fQPT3fpz",
+     "dex": "pancakeswap-v3-solana",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 368675
+    },
+    {
+     "id": "2bFaUWTDfXPmq5bqPKKvFZjvg6o1MMSmPQ1r7pxswz79",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 96487
+    },
+    {
+     "id": "8YFtxacTrJvMazL6sNLcz5AS2GSQT9mbRcybMoDhUKnH",
+     "dex": "orca",
+     "q": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+     "label": "PYTH",
+     "w": 57021
+    },
+    {
+     "id": "3bxQoXqzvP6swy3T1fcPmtadG6BVVkq7f1zxPoGDp3W8",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 547319
+    },
+    {
+     "id": "42Pf6rWFzNXp3mNnTdqvLDh25CTxaoYuqmW9Hvknc7kb",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 26929
+    },
+    {
+     "id": "GtnXutZjJ5wGzpMTpFxTBijdn6ZCBwMRnooN19UwkpCx",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 112410
+    },
+    {
+     "id": "CdoWPZ3F3qP2UyZsJriSfU5ZmjZ7HkWrskLCiedLzVf4",
+     "dex": "orca",
+     "q": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+     "label": "ORCA",
+     "w": 42144
+    },
+    {
+     "id": "J2QLtmY1XJbCwyReGvELMQomAAJfSAMw9d1RqDrr4P17",
+     "dex": "raydium-clmm",
+     "q": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+     "label": "IO",
+     "w": 19916
+    },
+    {
+     "id": "BUwgt8sU1wXVqidrRgFLpPvBbtjPDh5RjXxiLerKu25Y",
+     "dex": "meteora-damm-v2",
+     "q": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+     "label": "ASTYq\u2026",
+     "w": 50788
+    },
+    {
+     "id": "9VKxLUbRD5Ww5xUHmMMJv6jT4mcA9ghmVfk2x1gyaXv9",
+     "dex": "orca",
+     "q": "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz",
+     "label": "BAT",
+     "w": 4726
+    },
+    {
+     "id": "5mEPh4k37AMjwtZqG3nWQjt4kC9StUMcVxucLAxepnaw",
+     "dex": "raydium-clmm",
+     "q": "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u",
+     "label": "ME",
+     "w": 11540
+    },
+    {
+     "id": "AmJjgt9ccLooiNpyVtB5NRNHX32vwa7rxvV7Jti57354",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 18134
+    },
+    {
+     "id": "CnidUSavCRrAd6x2tuWw5eSdvW7xEdrDejwkTBzywjeH",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 10905
+    },
+    {
+     "id": "9yZSFZaXkkEzmmaRwND9ZS4JSewWCWgE2fD9v75ek3EN",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 55464
+    },
+    {
+     "id": "6ypQxpaCb5USc3tngoDNqGgP32WHWBT3ZqS17Yzto141",
+     "dex": "meteora",
+     "q": "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+     "label": "NOS",
+     "w": 2851
+    }
+   ]
+  },
+  {
+   "id": "grass",
+   "s": "GRASS",
+   "name": "Grass",
+   "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+   "cap": 242445895,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "6ScK5vYV7tbe8rR6Sc8gJwDzKkotNjRFzCe6YCw8Nfkg",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 7935451
+    },
+    {
+     "id": "GTJ2S27UL7yZ3TdTwpKjfNcxeEZRkRPHjpj5Fubwb8Mk",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 25500941
+    },
+    {
+     "id": "HJyJPvnxUaK4iV6XWdHvTmrmaoD458Z4CmyNKLyKcRDc",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 2314668
+    },
+    {
+     "id": "5BEYpX8vFT9FZx7doc8cdhzUXZh7Tbr3GR27tHYcZQjB",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1049156
+    },
+    {
+     "id": "Bi6Z2gutkfnqx2z5dtv2UGMTruf4qLKeSQQyzfZJ85Vh",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 2032855
+    },
+    {
+     "id": "2FChrCNqxVR9Wiv9XJepwivGVTPS9x6EUDnBnerfSuc1",
+     "dex": "raydium",
+     "q": "Qb7fGETNkskcgJPNVqfbYz8H8SpNrNKnH1B6faomXJG",
+     "label": "Qb7fG\u2026",
+     "w": 446710
+    },
+    {
+     "id": "9hteERxDkPKRSq11GUPjxRm1VUR1ep4BSPWU6YRBpxxX",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 597691
+    },
+    {
+     "id": "DvfKmzPu5VWFeq3VVxH8eCnCpwb8Z2V5mt5xv7ERKsMY",
+     "dex": "raydium",
+     "q": "2q5g2nx9gJdpxCK6JtnKvq9rPAa6fQLkRCQMFvm1STNK",
+     "label": "2q5g2\u2026",
+     "w": 439185
+    },
+    {
+     "id": "6XDUav9p3XiGRRZMQZcQmYvinCrax26EdqVCMHR9x43M",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 199719
+    },
+    {
+     "id": "3GsB3iPBGkbPedYJmAkV6E8ywZeuMBzBEqwKsYbYZhtG",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 84991
+    },
+    {
+     "id": "6C7whv6YXP7fcbvq7uJgq5qL69KTDYAdZyjfj87CQJ5X",
+     "dex": "orca",
+     "q": "B712zUtuvAq9UkQ4uPeXsXQKRQfQ6M5G1X9c18ZQJgEe",
+     "label": "B712z\u2026",
+     "w": 53194
+    },
+    {
+     "id": "Eq3cFGAkquVzPKSY96xrKvodDwvTXGXJbpQfXYYZgYUY",
+     "dex": "raydium",
+     "q": "GaSqnZJnuwFfxhTHJnLDCevHKMfgo5KuqzxuFqSWqoYN",
+     "label": "GaSqn\u2026",
+     "w": 334061
+    },
+    {
+     "id": "9K2aoMsMd9mKs5U5n5VRAv4aMttwrkx1XUSznXMnxZgY",
+     "dex": "meteora-damm-v2",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 42626
+    },
+    {
+     "id": "FnCGqZrYvfKBSpvEyJvVcbBrh4ztCiH26rkenujTV653",
+     "dex": "meteora-damm-v2",
+     "q": "4ytizhz37BwwzSDgvRLrwaEUPbpA1Vmv1eAsFR3WCray",
+     "label": "4ytiz\u2026",
+     "w": 15059
+    },
+    {
+     "id": "7p8pctLczZTCaNfKp4ACzottuXySEvgy18ccDrNR89jX",
+     "dex": "meteora-damm-v2",
+     "q": "HygNWegGFjQqNMCsQmXbFgr3ViybkEN6fQtmvLXVXJmd",
+     "label": "HygNW\u2026",
+     "w": 35975
+    },
+    {
+     "id": "B9x6v1g9qQBjr6DVVK4HTzuvjHPa7QxUtLiQmyUW44qn",
+     "dex": "meteora",
+     "q": "6gx6Ph2ek73kF6EWDrG4GQ54pcLJB6CYpATuRyxKXumo",
+     "label": "6gx6P\u2026",
+     "w": 14644
+    },
+    {
+     "id": "EA7tSZc6F5c2Kvi47GnUKdxYVrDe7BwY7zu6HLoiSJWC",
+     "dex": "raydium",
+     "q": "2MW9ZkZpqhDFAe6KwzBMn8UYbonU1DuRhZVFy1na8c5C",
+     "label": "2MW9Z\u2026",
+     "w": 347093
+    },
+    {
+     "id": "BVArdk9cmPfbXS5Wdsg9vaSBbEKwaXC6yXxtLRgXZrZH",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 15186
+    },
+    {
+     "id": "3LtpZSGZjeoE8W4foYwo8B6Rm4aVixF97MLwkwpGuaDR",
+     "dex": "meteora",
+     "q": "9xbgwwXdzJYv8sLmVCFsRSNKwzCCNQWiEhWVGNhWCNGE",
+     "label": "9xbgw\u2026",
+     "w": 11333
+    },
+    {
+     "id": "4SDPvYAecf73ZzmLWLF7TDsph8cJLsphokzaqwWeo8jd",
+     "dex": "raydium",
+     "q": "9qTAXcBDDCnt2rf2acub8SCbWcPZmie3BYGMwdz6z8ej",
+     "label": "9qTAX\u2026",
+     "w": 331528
+    }
+   ]
+  },
+  {
+   "id": "jupiter-perpetuals-liquidity-provider-token",
+   "s": "JLP",
+   "name": "Jupiter Perpetuals Liquidity Provider Token",
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "cap": 576082938,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 41668687
+    },
+    {
+     "id": "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 98459557
+    },
+    {
+     "id": "8e8EiakqpXzeJoZ1h5ZrTSN6SsXXukP2JN2E9N6cFwKm",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 26868681
+    },
+    {
+     "id": "8KbrpeSRYXYjWSSdG7gE1tR7Go8MmKKxKaei1gGc4U7Q",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 9367641
+    },
+    {
+     "id": "3eDLxhhkW95xpaBMdGuNTCaP8T1QCPYT3jbM9zZgV5qZ",
+     "dex": "meteora",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 10761415
+    },
+    {
+     "id": "HD8i7qr1hd9ida6sN71RbkLxbWcbvZS4NA5CY6vfcDpj",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 13628778
+    },
+    {
+     "id": "7XFiNgEcwiUUKw4GadjHv87kGSef3RKqh4TYmnkErtmB",
+     "dex": "orca",
+     "q": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+     "label": "CBBTC",
+     "w": 5725430
+    },
+    {
+     "id": "EMDHqv889ESMezFJGrSzT2jZQZJzYZynsdrxZ1af1iCT",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3658286
+    },
+    {
+     "id": "J2Gsg3xTDjM8UZjKdEqzBeDwitHb2Ux6TSBX5RzsE42r",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 5994973
+    },
+    {
+     "id": "8qs7oJiYXzNWEN4KxS1HfthVA1SkyfWzk1WTxb8Qv2Y6",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 12910474
+    },
+    {
+     "id": "j3EiVtvSwuaQowNdEec1HtLkDBHeVvr2TzHtrGkyhRe",
+     "dex": "meteora-dlmm-pro",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 105557
+    },
+    {
+     "id": "8g3PDfTfaek9qmNt5V2knvJoYzgEbPxeM4YgUWQcVAdd",
+     "dex": "meteora-dlmm-pro",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 107722
+    },
+    {
+     "id": "HDQqC3z3kncjdeyrCBM6v8VE1mbPcn2xbDmWNXzBBKJC",
+     "dex": "byreal",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 2328421
+    },
+    {
+     "id": "J27e5izvX4nbaaRDjMKv7DogQzcPidCAECxzE6rK4bF7",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 2133085
+    },
+    {
+     "id": "5cuy7pMhTPhVZN9xuhgSbykRb986siGJb6vnEtkuBrSU",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1234142
+    },
+    {
+     "id": "5aSYdvaQQSriLDM8JnpqaiiVkynPcQxBc2qQfsLyUycL",
+     "dex": "meteora",
+     "q": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+     "label": "cbLTC\u2026",
+     "w": 346441
+    },
+    {
+     "id": "7rCWunLK7a2uLYog5e79Nxz5gfXptJaotjBuqv29JKz",
+     "dex": "orca",
+     "q": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+     "label": "WBTC",
+     "w": 1505833
+    },
+    {
+     "id": "Cxgh8N6SZgcJkdgWf1VWLn7VqDGEhqNKqxY9mmyBTbVN",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 12513
+    },
+    {
+     "id": "5SHjDACvwtox5nY8kpWNYyaceWjtTG8C6L821D9Gtpjf",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 906742
+    },
+    {
+     "id": "53RSBX3tsax8KLnEhm8ahScK1khySNPhHFSTPoZpZq2J",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 396762
+    }
+   ]
+  },
+  {
+   "id": "spx6900",
+   "s": "SPX",
+   "name": "SPX6900",
+   "mint": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+   "cap": 220765901,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 127493828
+    },
+    {
+     "id": "AgeSxtVWWMojFWYNrXKnVp9cFuC5CQ7M4rzmrseLxfUj",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 19455058
+    },
+    {
+     "id": "5gwmcjXMy6jmWHAXS4rTcPSRbgkm92RnyYBRtMQJsREw",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 5234712
+    },
+    {
+     "id": "D1CbqwFX75ho4jdiU158qYJwjKGxeMiEGC5fExSNmYpH",
+     "dex": "raydium",
+     "q": "6kNNgyrdvjkRC8eRGQqx5sLfZG2jTmg3NCFmkX2hYP4j",
+     "label": "SOMETHING",
+     "w": 3334825
+    },
+    {
+     "id": "6gXVkyVxEJmNHB9QZvZZ2apBNMik3BRmHmFxdb5cax94",
+     "dex": "pump-fun",
+     "q": "C6MPY9weEF3MJXv2qDozU9gj122UUWx7jPJgu1NQkys3",
+     "label": "C6MPY\u2026",
+     "w": 252316
+    },
+    {
+     "id": "62KR7tk1KWARJ9PdCgoK9tTcTJBvDjB1aEcdr8myxKXN",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 896456
+    },
+    {
+     "id": "A1uVyDDizhuj6xL2AFfuUipZd3BpDRnWXABdtXvUx9Ev",
+     "dex": "raydium-clmm",
+     "q": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+     "label": "MOODENG",
+     "w": 3957273
+    },
+    {
+     "id": "842HudVhmVYGeSJs6cgFoTV8K2jrWhGYVCFeJ5dchLiw",
+     "dex": "pump-fun",
+     "q": "495X2T6ChmBGM2MgbS8iGEYkKnMuKjU6XV7bzCf4pump",
+     "label": "495X2\u2026",
+     "w": 251084
+    },
+    {
+     "id": "2YFvmubwFbp66RtEGP2opqwS4181tFpem2dXewY9MLNG",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM\u2026",
+     "w": 1883496
+    },
+    {
+     "id": "J9sWboRomRpUwirBHGfsniZJJztoxw8pze7G75uBWfLn",
+     "dex": "meteora",
+     "q": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+     "label": "GIGA",
+     "w": 518975
+    },
+    {
+     "id": "7ZiHoyy1nuke3SziWxfXgWtJNHxSkNsFSSuRZsVdmwwh",
+     "dex": "raydium-clmm",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 858486
+    },
+    {
+     "id": "AbvXiajUxDBxvrayn9Fcx5aGdZuHEbKTUNEnWzPNwanv",
+     "dex": "raydium",
+     "q": "4y9E3tJpGNzRr1592oWTPECgyp2VDSc1Bf3DqAm5FZsK",
+     "label": "FATGF",
+     "w": 1427930
+    },
+    {
+     "id": "9YyNqgM3Wcjnzb4DXiyNBbcLEkGAyaiB4PSeQyZsFtr8",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 386388
+    },
+    {
+     "id": "5vNGkfrRf74x5t8ghKMuYWaFYC98F6e6WC2K1yjkmuVM",
+     "dex": "raydium",
+     "q": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+     "label": "POPCAT",
+     "w": 277271
+    },
+    {
+     "id": "6P1z6zj72J3qgDUcS2LyfRG9UkxSr1MrHTjwLUawuR7K",
+     "dex": "raydium-clmm",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "w": 336238
+    },
+    {
+     "id": "DxKJpYmcL6vgnNv12NeBcRA8tSK7ZVDYFWk4bUgTAyDh",
+     "dex": "raydium-clmm",
+     "q": "7dHbWXmci3dT8UFYWYZweBLXgycu7Y3iL6trKn1Y7ARj",
+     "label": "STSOL",
+     "w": 299358
+    },
+    {
+     "id": "6XQ4rvkeRS4sjU3wmZYozJDjtaKDFe4D789hDSMPvcBg",
+     "dex": "raydium",
+     "q": "Mv4pw2VCf9EXmPUvqMXCW2q6BMMW7c34fjFK9iGCha5",
+     "label": "Mv4pw\u2026",
+     "w": 333997
+    },
+    {
+     "id": "Hed9vKNLh8RtssdT5terwSvBg6nCwvYrFCNScoUFKZqX",
+     "dex": "meteora-damm-v2",
+     "q": "7YoAymCyauHAXus3snMEKcLgRx546MrHuBW3EuUNKKQs",
+     "label": "7YoAy\u2026",
+     "w": 347914
+    },
+    {
+     "id": "ECod6BDYQ5YmjXGPTr3uRXWRtvdPhC9kctwJavywbEMP",
+     "dex": "raydium-clmm",
+     "q": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+     "label": "PYUSD",
+     "w": 338911
+    },
+    {
+     "id": "jwemcuZpUhfTCdGSWwmpBN2qYiKXSRAW7VGCz1YcJJV",
+     "dex": "meteora-damm-v2",
+     "q": "8opwitz1u9ArvM5k8o6PTximNeNk8yMzqWyjJfCotRtd",
+     "label": "RUSK",
+     "w": 109329
+    }
+   ]
+  },
+  {
+   "id": "debridge",
+   "s": "DBR",
+   "name": "deBridge",
+   "mint": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+   "cap": 87587175,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "E5H5BXLranyJFHEzvR3R2j6kGDQ3Fnx8sPKSsgYqyya8",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 463303490
+    },
+    {
+     "id": "A5Ax9Ct3Y6Wzp8KkkcbBu8bzioqh64CqxwF7EoZ4ZMHj",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 3600863
+    },
+    {
+     "id": "8Hx8oqmLJnJryZ5JWSvMhMGRVV5dDR3dBtT7PwwrHaBU",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 354119
+    },
+    {
+     "id": "ApcCsiNL6janz3Pt4BCc6CmBxekxEgPsmQyUvdc12FB7",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 427386
+    },
+    {
+     "id": "39C9bsaYTd7VwXS3rFi7hVUnRELHUaWmWHjJuU39wucK",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 430341
+    },
+    {
+     "id": "3PcKog7ocZhaHQ7brkdUUV3hRPRRujKgNtjGnNTWmKQb",
+     "dex": "meteora",
+     "q": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+     "label": "JLP",
+     "w": 98934
+    },
+    {
+     "id": "3WKm6bWJAsJCG7K9Qtkp5TKCwtSc7rj1NPzkNtR2jC4e",
+     "dex": "pancakeswap-v3-solana",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 21828
+    },
+    {
+     "id": "9j3JVSmY8BNSyuvUkZ5c42nwTUVnfnMsa5dz6Jxae6cn",
+     "dex": "meteora",
+     "q": "4ynyx6BzY2XGFgjjun9Cruj1bSRo8FLsAqNnPsW6jDsu",
+     "label": "EGG",
+     "w": 18219
+    },
+    {
+     "id": "9execVNeNi9oDsgehe2jGD5a8FMkMDfaAKygjUQGa7Ks",
+     "dex": "meteora-damm-v2",
+     "q": "GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy",
+     "label": "GAV5a\u2026",
+     "w": 6922
+    },
+    {
+     "id": "55pywgyyMAnM2dSWjjxbQycAfdd8dtvtsSKiFcShHFM6",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 18463
+    },
+    {
+     "id": "2HP12esZ8Ei39SnKAyhj1u66NTf8kNYUeVHxzz5WeGUv",
+     "dex": "meteora",
+     "q": "9xbgwwXdzJYv8sLmVCFsRSNKwzCCNQWiEhWVGNhWCNGE",
+     "label": "9xbgw\u2026",
+     "w": 17445
+    },
+    {
+     "id": "FcyFN5vUR1JjvKbzsirXbd38d6XR42Gk1vnbohZhNsdn",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 13606
+    },
+    {
+     "id": "2Fej8CmHsfY557sGgb8q789VLMZLgKphkMntbjbshYFM",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 10545
+    },
+    {
+     "id": "8idFpQjX9rLMTyYbexwtn4raSjEUKecXvB3jYMLCUQZU",
+     "dex": "orca",
+     "q": "ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq",
+     "label": "ZEUS",
+     "w": 7060
+    },
+    {
+     "id": "8J1mB3mD2JRLB6M6bHCQXdc9KdEuFgXTznKTRsNvtrS5",
+     "dex": "meteora-damm-v2",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3837
+    },
+    {
+     "id": "2h9Lvf1du1rAXmPg2vyVAc3AZSLusd8YZekAyi1FbzjF",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 5236
+    },
+    {
+     "id": "9xWTUSFyFHuUwZKVRbjWpAKWdfTRB7YD187pkjmmdzTK",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1071
+    },
+    {
+     "id": "3Tz1hb9FfnVQZH8uRWdQ8Y8PE6z8c7hH1F8eJXHus3ra",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 418661461
+    },
+    {
+     "id": "GD5eJhDmVcosRoU2H27LoFCuYERMTe4Mf1ooban6ba9T",
+     "dex": "humidifi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 25530600
+    },
+    {
+     "id": "EphNQCpMGGixqmkYHy9cpdz2NhpvqRkfE878gVKUeNsj",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 12673809
+    }
+   ]
+  },
+  {
+   "id": "geodnet",
+   "s": "GEOD",
+   "name": "Geodnet",
+   "mint": "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu",
+   "cap": 141637162,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "BkX9RSHoDJGkU7pbHiksv3DprdLM3KWGoDSfGN9cGJ5d",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 28773762
+    },
+    {
+     "id": "ig9EkJ63zrSRg7BKMGdyfPfNRCRwxGNVV1FByz26QkC",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 25797158
+    },
+    {
+     "id": "3RA4PDZAZ49nm6hdDCnCTrnECqQD93ny8oHP4T1CSTcR",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 12299390
+    },
+    {
+     "id": "FsPFkRRTyCJrwK3S8x8JvU8Vmruk5EGKKQsLqywfvF5E",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 5848467
+    },
+    {
+     "id": "A8CzrRmeUXSwgyNWAnCVkVw5THMnRozu2PHTvqCVVYo1",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1119815
+    },
+    {
+     "id": "H8DngreUXv2JxanK9xGfbeQbZh87KPPixAHynod6YHX4",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 939215
+    },
+    {
+     "id": "4CucfhTMenJKLhqbTRt5XBcfww37USkTE89TaErquAjF",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM\u2026",
+     "w": 2975544
+    },
+    {
+     "id": "6ZW1D8hvushJSDZfm5VJUdixYC3jBe5QYws2ywyP4KtD",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 689574
+    },
+    {
+     "id": "Hub98pQ1s3tn31QiJeM4SH62pBWPCsyB2s2a3GyeYdhH",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 809345
+    },
+    {
+     "id": "5qBPnovhrrRerMrFNvYfX3vkC1YDjdFrCtrmNvXwG1q2",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 64116
+    },
+    {
+     "id": "5KDZxoFMVspfTS7EyxvjYYb6F5oEzMkJ3jizg8F4oASR",
+     "dex": "orca",
+     "q": "FKU35pM9FujrBMkMDXM7QpZ1Xxcfodw64S1rcvY92mCq",
+     "label": "FKU35\u2026",
+     "w": 79942
+    },
+    {
+     "id": "FsadHtSUwxuv38xfLLoz4uu4F79S3nZU1hyyA6J4EjmN",
+     "dex": "raydium-clmm",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 104128
+    },
+    {
+     "id": "H58uPDqkyS8toSgxYSQkXiHUBPincAgVYUp7AQL8YueQ",
+     "dex": "raydium-clmm",
+     "q": "FtrH7NCrPDkhDmKCCdTnsDBFxiibc1X5aJPHqKQnpump",
+     "label": "IMERA",
+     "w": 76506
+    },
+    {
+     "id": "D54AkMTksPNhphUAZJTB7sJWDyGjP7iRH9cDu7iSsaT2",
+     "dex": "orca",
+     "q": "9jxs9w5YRnPfchbW8f8hwhBSTvedSSvntfxvpqbL1jVH",
+     "label": "9jxs9\u2026",
+     "w": 123900
+    },
+    {
+     "id": "3fpGK8zeHfGyDjJ8FwXahnaHL4A2RaZ2ECYLQUf81LtR",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 66137
+    },
+    {
+     "id": "HxyTURgcEwwNLz9MdSeMMMrBJcvtZrLWyk978gFhFNYr",
+     "dex": "raydium-clmm",
+     "q": "CrMwppXm5kQEbXPGNH45ASkQyRbd7uonD8heVQsEbgSA",
+     "label": "ACC",
+     "w": 46008
+    },
+    {
+     "id": "HcBPvZdV5totSUGv4dJJ3mDtmsNTwZ2VhoLWJXBQxh8N",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 43129
+    },
+    {
+     "id": "AysNR39xoqUzpEH8x6S5Atz56VgMeLzBBwJi4DDJTyAr",
+     "dex": "meteora-damm-v2",
+     "q": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+     "label": "ASTYq\u2026",
+     "w": 49039
+    },
+    {
+     "id": "8aXv2DDRG3k5N3ADTw37Di4ytHGJ3ZaS2tPp1f2EW5ZD",
+     "dex": "meteora-damm-v2",
+     "q": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+     "label": "ASTYq\u2026",
+     "w": 48532
+    },
+    {
+     "id": "6RTdQtP8Vu3bFEkuey3TzKWozwzevBQNT5v6j2LpqfB2",
+     "dex": "raydium-clmm",
+     "q": "FgQ3sxj54SmVzttkxuK4bdiEnUNi6kF9Hyx3ezKW72hn",
+     "label": "ROVR",
+     "w": 130716
+    }
+   ]
+  },
+  {
+   "id": "global-dollar",
+   "s": "USDG",
+   "name": "Global Dollar",
+   "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+   "cap": 2538148559,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "9RqDTfwCx2SgxsvKpspQHc38HUo3B6hRd3oR9JR966Ps",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1849320538
+    },
+    {
+     "id": "5KqohoeGjTjyHAFJJywK4J7fkFuK82PfMyuseGgLKZu2",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 306190253
+    },
+    {
+     "id": "A9RdNEf4T9x1eNPnEHFX1ABHS7J4e9kxBm43S3o5r9Kw",
+     "dex": "raydium-clmm",
+     "q": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+     "label": "ONYC",
+     "w": 223051178
+    },
+    {
+     "id": "5p58XYzEUuvceAb4momaQ943rTPLgigdBXtJNdnZTDJ9",
+     "dex": "orca",
+     "q": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+     "label": "USDE",
+     "w": 137812758
+    },
+    {
+     "id": "7nMHv438MtcpATUgHeMEDgTxJFyAaDZSopHZBDdsgXq8",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 14930908
+    },
+    {
+     "id": "2QE3DepmF4kye9Y9Yh6AXEYUarRsoUFGzdoJhAa9BBQ6",
+     "dex": "meteora",
+     "q": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+     "label": "USDE",
+     "w": 153703563
+    },
+    {
+     "id": "J6h5bf3iohBXtsRNRFAqFc5FeBCh3yAjxXGuiE1sTc5Q",
+     "dex": "orca",
+     "q": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
+     "label": "USX",
+     "w": 299235011
+    },
+    {
+     "id": "EbGwM46wxy7EYuwhYrLN1UQPpG15FoEamQvzdMPJLwP6",
+     "dex": "orca",
+     "q": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn",
+     "label": "XBTC",
+     "w": 78779323
+    },
+    {
+     "id": "ExwyJ1D3F4RwaRvpGhmendPFK7Jfiqjh7a1TcQzt4Sq",
+     "dex": "raydium-clmm",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 3832747
+    },
+    {
+     "id": "AWwk9TQTpp45Zpjr13PxeFsbgATJHYhb1UpGuw7QVKAV",
+     "dex": "orca",
+     "q": "GvEMgNT6GKiYTvg7TskDio6RKzQdCuhwmH55tVCLaJTe",
+     "label": "SUSD.INFRA",
+     "w": 44404922
+    },
+    {
+     "id": "3z7YnVKDwouRXLbU8Uc3vJkw49Jr41J4gLtQ1E8an2bo",
+     "dex": "hadron",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 397457
+    },
+    {
+     "id": "AH9SPk4p2BJJA4WdgJsagpd1D4sAnwL2Tj2gUSM5rYqy",
+     "dex": "jup-lend-amm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1170732
+    },
+    {
+     "id": "7ktmvkDBNwp7vnM6pjtHCemGykDjgH1G4XG6uf83HDqT",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 51794
+    },
+    {
+     "id": "9goWMLg5ZxayhTinjtfNQLCZg2VBzdwERqHqP5tYSP9Z",
+     "dex": "orca",
+     "q": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
+     "label": "SYRUPUSDC",
+     "w": 199977
+    },
+    {
+     "id": "64Q42AhhKDCiwV7zwaNQ7fGpQRChKyvJQgpGjVWM7C5u",
+     "dex": "meteora",
+     "q": "BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i",
+     "label": "BXBLR\u2026",
+     "w": 15594
+    },
+    {
+     "id": "9Si6qovPuukBv2avNTtvnAjwJzkbRyRwsY3GhBAfvxxE",
+     "dex": "orca",
+     "q": "71S9cppWipeUEQDFngYwxjoxB6Sz1MUqX72byLsVYJqy",
+     "label": "XSGD",
+     "w": 5008
+    },
+    {
+     "id": "6NeeDjTyviFSN8Vw5FYkdiapX2ooQX4Ckp2FcMDJ5NqF",
+     "dex": "orca",
+     "q": "4qXyK58HtBYq4z7w7BrZjWky5Ge7KUWukF585nMWbnUC",
+     "label": "4qXyK\u2026",
+     "w": 2142
+    },
+    {
+     "id": "HuvYzneq5vzmsaX5Ln1XbatRaDoLVG8yJK3zewoov1nu",
+     "dex": "orca",
+     "q": "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b",
+     "label": "PEAQ",
+     "w": 1730
+    },
+    {
+     "id": "DxYSRruhCysPHqKzbHKJymPFgtnUDBuUQjfTpx8ycBB3",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 1340
+    }
+   ]
+  },
+  {
+   "id": "paypal-usd",
+   "s": "PYUSD",
+   "name": "PayPal USD",
+   "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+   "cap": 2488004576,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1589889986
+    },
+    {
+     "id": "9R9nmGDRdLLwWjc9raRjaRoZZNXiXQBEPGFRj6SfSkPQ",
+     "dex": "orca",
+     "q": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+     "label": "PRIME",
+     "w": 963072542
+    },
+    {
+     "id": "FXPopoKVLHeXonysHMEonZZJ4nsUdFqr4RpFuAvLUvFB",
+     "dex": "orca",
+     "q": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+     "label": "USDE",
+     "w": 220131585
+    },
+    {
+     "id": "E1m2emUUjz3AQEVKfwzohFqyxyJeXDG2ybimsuhNQnmx",
+     "dex": "raydium-clmm",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 2878947
+    },
+    {
+     "id": "9Vh6fqJjDkqSTZ8bDXseVxGb2yQEMkEhhtte2anQCHSf",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 2416038
+    },
+    {
+     "id": "H6fxtvWLFYSJ66mPJqoz7cg6tk32Pcgc9vXrywu4LEWk",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 982889
+    },
+    {
+     "id": "AJZFPpLZRXAFHDRUy6nPHnFom6RxhW3jJ797femR6mS8",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 762764
+    },
+    {
+     "id": "4wRT4yYS3k5yysMuABGvNp3Kg5R43c3dxLPv8fvEn29N",
+     "dex": "raydium-clmm",
+     "q": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+     "label": "FARTCOIN",
+     "w": 840661
+    },
+    {
+     "id": "B3ojKKgbKpY6FVwCU37JWP21HJdZ67m9AmBqXST5VUs9",
+     "dex": "orca",
+     "q": "DaiZqErCJGz4Faic55zWHHWAd6L3KS3zkMe6ifiQ24Je",
+     "label": "DaiZq\u2026",
+     "w": 46443849
+    },
+    {
+     "id": "39GrsozbzM9Sg1U7EDnEtQ69fsVF3pmVtmV2DGDAQQJ5",
+     "dex": "orca",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "w": 62004
+    },
+    {
+     "id": "ECod6BDYQ5YmjXGPTr3uRXWRtvdPhC9kctwJavywbEMP",
+     "dex": "raydium-clmm",
+     "q": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+     "label": "SPX",
+     "w": 338911
+    },
+    {
+     "id": "6Wfzz7Xczn4pciH4LnvF79r34htiWpTXNPCFz4jWZpi3",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 112811
+    },
+    {
+     "id": "JDELdNKDVFQqAodu79QcgnYbZJA8H3HXKxLQ7MzxByZb",
+     "dex": "orca",
+     "q": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+     "label": "KMNO",
+     "w": 201667
+    },
+    {
+     "id": "6dxiAg9cfJvvY8NWhzZwaqHJDyjj5TFsCN9AZgawkzzi",
+     "dex": "raydium",
+     "q": "6gx6Ph2ek73kF6EWDrG4GQ54pcLJB6CYpATuRyxKXumo",
+     "label": "6gx6P\u2026",
+     "w": 87008
+    },
+    {
+     "id": "DKxWaBAJw6rD2NZjYSzG3f4S5wBRm1rbPPNDxPiP2R8P",
+     "dex": "raydium",
+     "q": "3f7wfg9yHLtGKvy75MmqsVT1ueTFoqyySQbusrX1YAQ4",
+     "label": "3f7wf\u2026",
+     "w": 51689
+    },
+    {
+     "id": "HCQfBPfMhczUcaVjWcawmfpsiGaLbqcqp797y88BuK3b",
+     "dex": "orca",
+     "q": "71S9cppWipeUEQDFngYwxjoxB6Sz1MUqX72byLsVYJqy",
+     "label": "XSGD",
+     "w": 4942
+    },
+    {
+     "id": "EYMwW3Y7k37G9e3Hfks7KCFv8r5Sict7fBCYLz3vvusQ",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "w": 343117
+    },
+    {
+     "id": "75UU1q9ou5F9ur668ZivAq5XqzXETsodsqKQty1PtcU5",
+     "dex": "orca",
+     "q": "5rSP1W2Jkir4Qy1M6rEYXFFi5HgbhrkVTajimrVgpump",
+     "label": "LEGIT",
+     "w": 23037
+    },
+    {
+     "id": "DP1xrkTqpyKQPT6Wy3rcoiRcyjdh99t5jq1owKqksXLC",
+     "dex": "orca",
+     "q": "susdabGDNbhrnCa6ncrYo81u4s9GM8ecK2UwMyZiq4X",
+     "label": "SUSD",
+     "w": 6771
+    }
+   ]
+  },
+  {
+   "id": "tether",
+   "s": "USDT",
+   "name": "Tether",
+   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "cap": 171827243867,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "D2wPjZvu6pMa4zww8E8VaAKh9XrxTS5CddPrzbpLPLLs",
+     "dex": "orca",
+     "q": "7jzSFP4kp6mKmVVSf8tXwLJKr8P9xftYtvuESVTWycLL",
+     "label": "7jzSF\u2026",
+     "w": 184730417108
+    },
+    {
+     "id": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+     "dex": "byreal",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 108696189
+    },
+    {
+     "id": "6osoDhRmPbE27EN6fS63QVpfyiXJew1KCzpt3ZmTXJ2R",
+     "dex": "raydium-clmm",
+     "q": "CUosE9MZm3DHffsoLrC3rBLcfRGfFbz6WLfMn8UVSa4u",
+     "label": "CUosE\u2026",
+     "w": 90511788034
+    },
+    {
+     "id": "2a22SAbsT9Scvzzb5fJ2DG8eQEaKtmknbrvJiaK8GzWr",
+     "dex": "raydium-clmm",
+     "q": "5W1Jrr6YqLJfWyGaQ5V4jpSR1ZsVLVEotPBkkKMnehTv",
+     "label": "5W1Jr\u2026",
+     "w": 18696130617
+    },
+    {
+     "id": "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 169754479
+    },
+    {
+     "id": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+     "dex": "meteora",
+     "q": "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt",
+     "label": "ANTFUN",
+     "w": 799302552
+    },
+    {
+     "id": "FfEJYz4hLLFe4KyNyKYCjvfhMfbtpLH3CXpcPe8nhmfy",
+     "dex": "jup-lend-amm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 308015038
+    },
+    {
+     "id": "TJUB4LVTubCpHhccmWZ44vWvchKYYt134mYrwGDgfoW",
+     "dex": "raydium-clmm",
+     "q": "BefQV7QZVhmo8RxsjHj5dsFdxmjgqjHuGepnbdGxwyqV",
+     "label": "BefQV\u2026",
+     "w": 4493456499
+    },
+    {
+     "id": "FpPP9PDMPSTEwpX1ykS5QEkA5MSrEuWzV55hoWG3pKoN",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 20285312
+    },
+    {
+     "id": "4fuUiYxTQ6QCrdSq9ouBYcTM7bqSwYTSyLueGZLTy4T4",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 61828565
+    },
+    {
+     "id": "4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
+     "dex": "pancakeswap-v3-solana",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 221619396
+    },
+    {
+     "id": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 46803207
+    },
+    {
+     "id": "CeyxydaLMWN4y5QuqH7eMJ955SNu3XiSGw7MWEC29fj8",
+     "dex": "orca",
+     "q": "7AR6ATxnnbDkiogMTKEjiNEMBPgb6q6BroFFQTzwEJEn",
+     "label": "7AR6A\u2026",
+     "w": 182863810357
+    },
+    {
+     "id": "7XawhbbxtsRcQA8KTkHT9f9nc6d69UwqCDh6U5EEbEmX",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 72945944
+    },
+    {
+     "id": "9C6HKxDVFfDp5D2QoM9mNDbANYTRhHCVJrYAouG6koQD",
+     "dex": "raydium-clmm",
+     "q": "GZDh9WxrV99o8JjUR3X66ruuC2y6FGu8WHrZLHoY3rgq",
+     "label": "GZDh9\u2026",
+     "w": 35142749792
+    },
+    {
+     "id": "4jB6gtBFRH6hXwktStzeoa8WVSUPdZZy2GFoPX6Gn49u",
+     "dex": "raydium-clmm",
+     "q": "3na62iQViLkj52y8GRqb4agaPP2JyoGtEgDLzKry3A7y",
+     "label": "3na62\u2026",
+     "w": 5306982949
+    },
+    {
+     "id": "DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
+     "dex": "raydium",
+     "q": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "label": "RAY",
+     "w": 127618164
+    },
+    {
+     "id": "dBBA2forPsZZwDdjFWFAxGDYccCH7i6snbRFuE68aZJ",
+     "dex": "raydium-clmm",
+     "q": "BL3ckhW6kRsPo4cVr8H3nzg2Z57UhX4sCNwezfGQNJCp",
+     "label": "BL3ck\u2026",
+     "w": 186996264
+    },
+    {
+     "id": "Hym3ErqPjbsvCRRAV2BAggnfxfnxRGdj8ZrRAmrDFenb",
+     "dex": "raydium-clmm",
+     "q": "8r5mco9UCh6Ub8dZQSvbPSmRiD6KRTcCR3ofYQeMKfxF",
+     "label": "8r5mc\u2026",
+     "w": 96223936574
+    },
+    {
+     "id": "6QMHKtrN8f6aqDphoFFcbYWAm7m2KwXyfFFRDUiA9bum",
+     "dex": "meteora",
+     "q": "AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P",
+     "label": "XAUT0",
+     "w": 15743603
+    }
+   ]
+  },
+  {
+   "id": "euro-coin",
+   "s": "EURC",
+   "name": "EURC",
+   "mint": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+   "cap": 520885170,
+   "marketTime": "2026-12-12T09:11:55.000Z",
+   "rows": 20,
+   "p": [
+    {
+     "id": "ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 45041161
+    },
+    {
+     "id": "2zVV22uNWdJNmkXpj5vCrMzwHGBoJdsyV7qACh29sK1w",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 1775933
+    },
+    {
+     "id": "3HFYxX2r2DGRLDHfTD99Fty3Y8XhE7zBosFoyvRsvrx5",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 266906
+    },
+    {
+     "id": "94DwTKqjjF46GBrPx6kE8SRKbjugaWCkZeDMoku5fTKj",
+     "dex": "orca",
+     "q": "euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA",
+     "label": "EUROP",
+     "w": 275594
+    },
+    {
+     "id": "FgH1dEvyRQoAqJjbUzzKVoM1HYdxTqPwjEF82kDH1kVe",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 3110436
+    },
+    {
+     "id": "EbvHdZkL8n5R9qQipCzPzYybWXQZATMnyfSkqJHXw9gU",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "w": 126812
+    },
+    {
+     "id": "J5BwKjUTKLdYQf9sexskHgHLyVWHtmG7gPxf3sGUfJLJ",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 643842
+    },
+    {
+     "id": "6ywSqV32KtzpxwnE5gDAzgymQ9SBN4wbzJwqAgHfwZtW",
+     "dex": "raydium-launchlab",
+     "q": "CVHwcuUJFkea7YMDchdJLAjVswb1cFPmHno8oYg3KuDW",
+     "label": "CVHwc\u2026",
+     "w": 424323
+    },
+    {
+     "id": "7odbQ91unF5gpuqXPd5U5xEW6s9hjDjpionUbiRkfTuZ",
+     "dex": "raydium",
+     "q": "HFAqiWFZBdqHgtJvYgCwn5dzYgNrVHwmLDMC6EjYGZVw",
+     "label": "HFAqi\u2026",
+     "w": 354395
+    },
+    {
+     "id": "BC43CMEVn7hCJEy5kZKc6Q1NkQ64pSZ1jeKgYCK9TKMD",
+     "dex": "meteora-damm-v2",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 196101
+    },
+    {
+     "id": "FDk5fqMwTzuiYZdKa2ZsNqsJHqCSQk73GaxUi4PMQdsi",
+     "dex": "raydium-launchlab",
+     "q": "GnG61GVKm9pv4XjBcpQgyuufq33CGgswKpkXXuSd3psd",
+     "label": "GnG61\u2026",
+     "w": 1981874
+    },
+    {
+     "id": "eiNfEkfyqs7AKHMfvGrk6wJLbvedENjAxe2nS2KU6ks",
+     "dex": "meteora-dbc",
+     "q": "87t6xBjJpdh1kKN47JK6E1a85q2JFUejk96rws1MGLMA",
+     "label": "87t6x\u2026",
+     "w": 1046348
+    },
+    {
+     "id": "9Z9W39PeFtds3w21mA6QCrJ52TvUo1pt4GSLmGhnPr7G",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 67531
+    },
+    {
+     "id": "J71hFW2JPHa4Zh8xVaxhnqEjTHQUyR3kB6DtKsmKxJdD",
+     "dex": "raydium",
+     "q": "3T4ZBX6amaLpSWe8MpVpgUhaniVq93ATNXcPeNzVTxJV",
+     "label": "3T4ZB\u2026",
+     "w": 652095
+    },
+    {
+     "id": "8yRMp4sDbcveTQRZUc3hewkEhbYcej1NCJBeLRmiSxr3",
+     "dex": "orca",
+     "q": "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz",
+     "label": "BAT",
+     "w": 44552
+    },
+    {
+     "id": "GPah53U8YNAMmvfUrZ7gECCfc1mEkJ8PphxhNb7hjeSg",
+     "dex": "defituna",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "w": 437787
+    },
+    {
+     "id": "CUXRBc9iztiqQRiWAVs5DFtdarxVFoM1ZrZEX2kwGAGz",
+     "dex": "orca",
+     "q": "APmLv2VarkC5yEjjutYkeK3byr9L2KwCgrVMWHWsgaG7",
+     "label": "GUANO",
+     "w": 47561
+    },
+    {
+     "id": "5rwjSdyZxwcGe2kXrW2e2R3Nrhw3uRhLTmrmzdFnd89S",
+     "dex": "stonkfun",
+     "q": "5r1pePRGEj7tSF3neHX3p7ycF1Ghxb6BiQrgKghzfncT",
+     "label": "5r1pe\u2026",
+     "w": 172108
+    },
+    {
+     "id": "5SCKBEyHLtSJ9km2UNaVki8dqx1hkh7GeLQ781hKLUAp",
+     "dex": "meteora-damm-v2",
+     "q": "GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy",
+     "label": "GAV5a\u2026",
+     "w": 15753
+    },
+    {
+     "id": "9FNFfrCwYhCsmV81ZQ9amKRotUaJVq1Na6P3ZWJuJp9t",
+     "dex": "orca",
+     "q": "onoyC1ZjHNtT2tShqvVSg5WEcQDbu5zht6sdU9Nwjrc",
+     "label": "ONO",
+     "w": 36581
+    }
+   ]
+  }
+ ]
+}

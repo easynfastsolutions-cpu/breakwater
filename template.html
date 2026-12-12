@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breakwater • Solana reserve stress test</title>
+<style>
+:root{
+ --paper:#f9f9f5;--ink:#162b3b;--line:#d3d9d9;--dim:#526475;--sea:#19579b;
+ --bg:#102e47;--mint:#b5e4ff;--coral:#e98a60;
+ --serif:Georgia,"Times New Roman",serif;--num:Consolas,"Courier New",monospace
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit;accent-color:var(--sea)}
+button,select,summary{cursor:pointer}
+button{padding:0;background:none;border:0}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #5296eb;outline-offset:2px}
+button:not(:disabled):hover,a:hover{text-decoration:underline;text-underline-offset:4px}
+a,.link,.scan .line button{color:var(--sea);text-underline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:-.035em}
+h1{font-size:clamp(36px,4.15vw,58px);margin:3px 0 8px}
+h2{font-size:28px}
+h3,summary{font-size:16px;font-weight:600}
+.shell{max-width:1272px;padding:0 44px;margin:auto}
+.top,.brand,.nav,.line,.row,.legend,.scan form,.scan label,.result,.tabs{display:flex;align-items:center;gap:14px}
+.line,.top{justify-content:space-between}
+.line,.legend,.scan form,.result{flex-wrap:wrap}
+header{border-bottom:1px solid var(--line)}
+.top{min-height:68px}
+.brand{font:bold 28px var(--serif);letter-spacing:-1.3px;gap:9px}
+.brand svg{color:var(--sea);width:38px}
+.nav{gap:32px}
+.nav button{font-size:14px;padding:23px 0 21px;border-bottom:2px solid transparent;color:var(--dim);font-weight:500}
+.nav button.on{color:var(--ink);border-color:var(--sea);font-weight:650}
+.btn,select,input[type=search],#address{border:1px solid #bac5ca;border-radius:4px;font-size:14px;background:white;padding:9px 13px;min-width:0}
+.btn,select{font-weight:600}
+.btn:hover:not(:disabled){background:#eef4f9;text-decoration:none}
+.top .btn{display:flex;align-items:center;gap:9px;background:transparent;font-size:13px}
+.btn.primary{background:var(--sea);color:#fff;border-color:var(--sea);padding-inline:20px}
+.btn.primary:hover:not(:disabled){background:#143e6b}
+.intro{padding:30px 0 21px}
+.titlepick{font-size:16px;max-width:330px;padding:11px 15px}
+.kicker,th,.tag{font:12px/1.4 var(--num);letter-spacing:.065em;text-transform:uppercase}
+.kicker{color:var(--sea)}
+.muted,.note,.tag,.thin,footer,th,.src{color:var(--dim)}
+.thin{font-weight:400}
+.note,footer{font-size:13px}
+.src{margin:10px 0 0;font-size:12px}
+.scan{margin-bottom:18px}
+.scan form{gap:0}
+.scan form>label:first-child{position:absolute;clip-path:inset(100%)}
+#address{flex:1;border-radius:4px 0 0 4px;border-right:none;padding-left:40px;background:white url("data:image/svg+xml,%3Csvg width='18' height='18' viewBox='0 0 24 24' stroke='%23526475' stroke-width='1.8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15l6 6'/%3E%3C/svg%3E") 13px center no-repeat}
+#run{border-radius:0 4px 4px 0}
+.scan label.note{margin-left:20px;gap:6px;cursor:pointer}
+.scan .line{margin-top:10px;gap:5px;font-size:12px}
+#feedback:not(:empty){padding-top:8px;font-size:13px}
+.grid,.two{display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);gap:36px}
+.grid{background:white;border:1px solid var(--line);border-radius:6px;overflow:hidden;gap:0}
+.card,.scroll,.controls label{min-width:0}
+.grid>.card{padding:25px 30px}
+.dark{position:relative;isolation:isolate;overflow:hidden;background:var(--bg);color:white;padding:26px 30px;border-radius:5px}
+.grid .dark{border-radius:0}
+.dark .note,.dark .tag,.dark .kicker,.dark button{color:#c5dce9}
+.dark .note b{color:white;font-size:15px}
+.dark button{font-size:13px}
+.waves{position:absolute;top:38px;right:-8px;width:42%;height:99px;mask-image:linear-gradient(90deg,transparent,#000 63%);color:#75bced;opacity:.56;z-index:-1;pointer-events:none}
+.result{align-items:baseline;gap:15px;margin:10px 0 0}
+.big{font:400 clamp(60px,6.1vw,88px)/1.1 var(--serif);letter-spacing:-.065em}
+.caption{font-size:17px;font-weight:500}
+.result .caption{font:italic 21px var(--serif)}
+.meter{display:flex;height:7px;margin:21px 0 8px;background:#3b536b}
+.meter i{height:100%;background:var(--mint)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.controls select{display:block;width:100%;margin-top:5px;background:#1c3a54;color:white;border-color:#567084;padding:8px 10px}
+.controls .tag{font:13px "Segoe UI",Arial,sans-serif;letter-spacing:0;text-transform:none}
+.comp{display:grid;grid-template-columns:1fr auto;gap:8px 16px;text-align:left;width:100%;margin-top:17px;font-weight:600;font-size:14px}
+.comp b{font:600 15px var(--num)}
+.comp i{height:8px;background:#eef1f3;grid-column:1/-1}
+.comp em{display:block;height:100%;background:#93aabd}
+.comp[aria-pressed=true],.comp:hover{color:var(--sea)}
+.comp[aria-pressed=true] em,.comp:hover em{background:var(--sea)}
+.callout{border-top:1px solid var(--line);margin-top:21px;padding-top:14px;color:var(--dim);font-size:14px}
+.callout b{color:var(--ink)}
+.section{border-top:1px solid #b9c4c9;margin-top:30px;padding-top:24px}
+.sp{margin-top:14px}
+#heat .muted{margin-top:6px;font-size:14px}
+.tabs{gap:0;border:1px solid #bdc8d0;border-radius:4px;overflow:hidden}
+.tabs button{padding:7px 13px;font-size:13px;white-space:nowrap;background:white;flex:1}
+.tabs button+button{border-left:1px solid #bdc8d0}
+.tabs .on{color:white;background:var(--bg)}
+.legend{font-size:12px}
+.legend i{display:inline-block;width:11px;height:11px;margin-right:6px}
+.scroll{overflow:auto;scrollbar-width:thin}
+table{width:100%;text-align:right;white-space:nowrap;border-collapse:collapse;font:14px var(--num)}
+td,th{border-bottom:1px solid var(--line);padding:13px 10px}
+th{font-size:11px}
+td:first-child,th:first-child{text-align:left}
+.matrix{margin-top:10px;border-collapse:separate;border-spacing:3px}
+.matrix td,.matrix th{padding:0;border:none}
+.matrix td:first-child,.matrix th:first-child{position:sticky;left:0;background:var(--paper);z-index:1;min-width:95px}
+.matrix button{padding:11px 7px;width:100%;min-width:87px;font-size:13px}
+.matrix td:first-child button{text-align:left;padding-left:0}
+.matrix .keep{color:#144678;background:#d5e6f7}
+.matrix .off{background:#f8dfcb;color:#803a20}
+.matrix .cross{background:#a34323;color:white}
+.matrix .empty{color:#96a3ad;background:#eef0f0}
+.matrix .sel{font-weight:bold;color:#9e3616}
+.matrix button:hover{box-shadow:inset 0 0 0 1.5px var(--ink);text-decoration:none}
+.compare{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:14px;padding:16px 0}
+.warn .tag,.alert{color:#9e3616;font-weight:600}
+#history td,#history th{padding:12px 5px;font-size:12px;white-space:normal}
+#history .scroll{max-height:240px}
+#history td:first-child{min-width:94px}
+#history td:nth-child(2),#history td:nth-child(5){white-space:nowrap}
+input[type=range]{width:100%;margin:18px 0}
+input[type=search]{width:180px}
+.data tr:hover{background:#edf3f8}
+.data td button{color:var(--sea);font-weight:bold}
+.flag{color:#154e84;font-weight:bold}
+.fine{padding-top:12px}
+.right{text-align:right}
+.story{max-width:805px;margin:6px auto;font-size:17px;line-height:1.65}
+.story h2{margin:30px 0 10px}
+.story p{margin:10px 0}
+.story code{display:block;background:#e9eff5;padding:16px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding:20px 0 32px}
+@media(max-width:980px){
+ .shell{padding:0 22px}.nav{gap:18px}.grid>.card{padding:22px 20px}.grid,.two{grid-template-columns:repeat(2,minmax(0,1fr))}.two{gap:20px}.titlepick{max-width:270px}
+ .intro{gap:10px}.intro>div{flex:1;min-width:305px}.controls{gap:9px}.waves{width:35%;height:83px}.tag,.kicker{font-size:11px}
+}
+@media(max-width:760px){
+ .shell{padding:0 16px}.top{flex-wrap:wrap;gap:4px;padding-top:14px}.brand{font-size:23px;gap:5px}.brand svg{width:30px}.nav{order:3;width:100%;justify-content:space-between;gap:6px}
+ .nav button{font-size:13px;padding:12px 0}.top .btn{font-size:12px;padding:7px 10px;gap:5px}.intro{padding:20px 0 12px;gap:12px}.intro>div{min-width:100%}
+ .intro h1{margin:5px 0 6px}.intro .muted{font-size:14px}.titlepick{width:100%;max-width:100%;font-size:15px;padding:9px 10px}
+ .grid,.two{grid-template-columns:minmax(0,1fr)}.grid>.card,.dark{padding:20px 16px}
+ .scan{margin-bottom:12px}.scan label.note{margin:9px 0 0;width:100%;font-size:12px}.scan .line{margin-top:6px}.scan .line span{line-height:1.6}
+ #address{font-size:13px;padding-left:32px;background-position:8px center}#run{font-size:13px;padding-inline:12px}
+ .result{gap:11px}.result .caption{font-size:18px}.waves{width:34%;top:28px;height:72px}.big{font-size:56px}.dark .note b{font-size:13px}.controls .tag{font-size:12px}.controls select{padding:9px 5px}
+ .meter{margin-top:15px}.controls{margin-top:14px}h2{font-size:25px}.comp{font-size:13px;gap:7px}.comp b{font-size:14px}.tabs{width:100%}.tabs button{padding:8px 4px}
+ .matrix td:first-child,.matrix th:first-child{min-width:72px}.matrix button{min-width:71px;font-size:12px;padding:11px 4px}
+ .section{margin-top:22px;padding-top:20px}.story{font-size:15px}.intro .right{text-align:left}.row{gap:8px}.line{gap:10px}
+}
+@media(max-width:355px){.top svg:not(.brand svg){display:none}.brand{font-size:20px}.nav button{font-size:12px}.waves{display:none}.big{font-size:49px}}
+.objectives,.bars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.objectives{gap:0;border:1px solid #bdc8d0;border-radius:6px 6px 0 0;overflow:hidden;background:white;margin-top:17px}
+.objective{text-align:left;padding:16px 24px;border-bottom:3px solid transparent}
+.objective+.objective{border-left:1px solid var(--line)}
+.objective span,.metric span{font:13px var(--num);letter-spacing:.05em;text-transform:uppercase}
+.objective strong{display:block;margin-top:4px;font:24px/1.16 var(--serif);overflow-wrap:anywhere}
+.objective[aria-pressed=true]{background:#e3eff9;color:#124a83;border-bottom-color:#2661a5}
+.objective:hover:not(:disabled){background:#eff6fc;text-decoration:none}
+.results{background:var(--bg);color:white;padding:22px 26px 24px;border-radius:0 0 6px 6px}
+.results h3{font:26px var(--serif)}
+.results .link,.results small{color:#c2d9ee;font-size:13px}
+.bars{margin-top:22px;gap:38px}
+.metric b{font:26px var(--num)}
+.track{background:#395771;height:10px;margin:8px 0}
+.track i{height:100%;display:block;background:#b5e4ff}
+.metric:nth-child(2) .track i{background:#f29f74}
+.finding{display:flex;gap:24px;align-items:center;padding:14px 0 8px}
+.finding strong{font:34px var(--serif);white-space:nowrap;color:var(--sea)}
+#drivers .scroll,#cohort .scroll{max-height:430px}
+#drivers th,#cohort th{position:sticky;top:0;background:var(--paper)}
+#drivers small{display:inline-block;min-width:62px;color:var(--dim)}
+.activeMetric{background:#e6eff9}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px;margin:20px 0}
+.days b{display:block;margin-top:4px;font:19px var(--num)}
+.days .track{background:#e0e6eb}.days i{background:var(--sea)}
+@media(max-width:980px){.nav{gap:12px}.nav button{font-size:13px}.objective{padding:14px}.days{grid-template-columns:repeat(4,minmax(0,1fr))}.bars{gap:14px}.metric b{font-size:20px}}
+@media(max-width:820px){.nav button{font-size:12px}.top{gap:6px}.brand{font-size:22px}.top .btn{padding:7px}}
+@media(max-width:760px){
+ .objective{padding:10px 6px;display:flex;flex-direction:column}.objective strong{font-size:17px}.objective span{font-size:11px;letter-spacing:0}
+ .results{padding:15px}.results h3{font-size:22px}.bars{grid-template-columns:1fr;margin-top:14px;gap:12px}.metric small{font-size:12px}.metric span{font-size:12px}.metric .track{height:6px;margin:3px 0}
+ .finding{gap:4px;flex-direction:column;align-items:flex-start;font-size:14px}.finding strong{font-size:27px}
+ .days{grid-template-columns:1fr 1fr}.nav{gap:4px}.nav button{font-size:12px}.nav button:last-child{font-size:12px}
+ #drivers td,#cohort td{font-size:12px;padding:12px 7px}.activityTools .btn{width:100%}
+}
+
+</style></head>
+<body><header><div class="shell"><div class="top"><div class="brand"><svg viewBox="0 0 42 34" fill="none" stroke="currentColor" stroke-width="3.6" aria-hidden="true"><path d="M1 13C9 13 10 3 18 3S28 17 41 8M1 21C10 21 11 11 19 11S30 25 41 16M1 29C10 29 12 19 20 19S31 33 41 24"/></svg>Breakwater</div><nav class="nav"><button data-view="3" onclick="go(3)">Activity</button><button data-view="0" onclick="go(0)">Stress test</button><button data-view="1" onclick="go(1)">Token index</button><button data-view="2" onclick="go(2)">Research</button></nav><button class="btn" onclick="exportCard()"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg> Save card</button></div></div></header>
+<main class="shell" id="main"></main>
+<div class="shell"><footer class="line"><span>Data provided by <a href="https://www.coingecko.com/en/api">Coingecko</a> · On-chain data provided by <a href="https://www.geckoterminal.com/">GeckoTerminal</a></span><span>Research snapshot · No execution or price forecasts</span></footer></div>
+<script>
+const db=/*DATA*/;
+/*PARSER*/
+const follow=/*FOLLOW*/;
+/*SCANNER*/
+const daily=/*DAILY*/;
+/*ACTIVITY*/
+const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=c=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(c/100);
+const mini=c=>c<100&&c>0?'<$1':new Intl.NumberFormat('en-US',{notation:'compact',style:'currency',currency:'USD',maximumFractionDigits:1}).format(c/100);
+const pct=(v,t)=>v>0&&v/t<.0005?'＜0.1%':(100*v/t).toFixed(1)+'%';
+const family=d=>['pump-fun','pumpswap'].includes(d)?'pump':['raydium','meteora','saros'].find(k=>d===k||d.startsWith(k+'-'))||d;
+const nice=d=>d[0].toUpperCase()+d.slice(1);
+function solve(a,mode='family'){
+ const p=[...a.p].sort((a,b)=>b.w-a.w).slice(0,mode==='top10'?10:20).map(x=>({...x,r:mode==='raw'?x.dex:family(x.dex)}));
+ const sum=arr=>arr.reduce((v,x)=>v+x.w,0),T=sum(p);
+ function groups(k){return [...new Set(p.map(x=>x[k]))].map(id=>({id,w:sum(p.filter(x=>x[k]===id))})).sort((a,b)=>b.w-a.w||(a.id<b.id?-1:1))}
+ const R=groups('r'),C=groups('q'),cases=[];
+ for(const r of R)for(const c of C){
+   const cell=sum(p.filter(x=>x.r===r.id&&x.q===c.id));
+   cases.push({r:r.id,c:c.id,cell,left:T-r.w-c.w+cell,rr:r.w,cc:c.w});
+ }
+ cases.sort((a,b)=>a.left-b.left);
+ const worst=cases[0],ind=cases.find(x=>x.rr===R[0].w&&x.cc===C[0].w),greedy=cases.find(x=>x.rr===R[0].w||x.cc===C[0].w);
+ const label=id=>{let v=p.find(x=>x.q===id).label;return p.some(x=>x.label===v&&x.q!==id)?v+' · '+id.slice(0,5):v};
+ return {a,p,R,C,T,cases,worst,ind,greedy,label,gap:(ind.left-worst.left)/T,share:worst.left/T}
+}
+const date=new Date(db.sources.coins.date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+let mode='family',key=location.hash.slice(1),view=3,selected,all,d,omit=10,sortBy='gap';
+function compute(){all=db.assets.map(a=>solve(a,mode));record=record||original((db.assets.find(x=>x.id===key)||db.assets.find(x=>x.s==='PENGU')||db.assets[0]).mint);d=withFilter(record);selected=d.worst}
+function $btn(){document.querySelector('.top .btn').style.visibility=(view===0||view===3)?'visible':'hidden'}
+function go(i){
+ if(view!==i){epoch++;auto=false;statusText=''}
+ if(i===3&&record===original(record.mint)){record=later(record.mint);compute()}
+ view=i;$btn();render();window.scrollTo(0,0)}
+function pick(id){epoch++;auto=false;statusText='';record=null;filtered=false;key=id;location.hash=id;compute();go(0)}
+function change(m){mode=m;compute();render()}
+function choose(x){selected=x;render()}
+function custom(r,c){choose(d.cases.find(x=>x.r===r&&x.c===c))}
+function tabs(){return '<div class="tabs">'+[['family','DEX families'],['raw','DEX IDs'],['top10','Top 10 pools']].map(([k,t])=>'<button class="'+(mode===k?'on':'')+'" onclick="change(\''+k+'\')">'+t+'</button>').join('')+'</div>'}
+const credit='<div class="src">Data provided by <a href="https://www.coingecko.com/en/api">Coingecko</a> · On-chain data provided by <a href="https://www.geckoterminal.com/">GeckoTerminal</a> · Sampled USD reserves</div>';
+function intro(title,copy,right){return `<div class="line intro"><div><div class="kicker">Solana &nbsp; / &nbsp; ${(view===0||view===3)?esc(record.s)+' · '+(filtered?'Mapped only':'All pairs')+' · '+(mode==='family'?'DEX families':mode==='raw'?'DEX IDs':'Top 10'):'Original study · '+date+' UTC'}</div><h1>${title}</h1><div class="muted">${copy}</div></div>${right||''}</div>`}
+function pair(z,v=d){return esc(nice(z.r))+' + '+esc(v.label(z.c))}
+function render(){
+ document.querySelectorAll('nav button').forEach((b,i)=>b.className=+b.dataset.view===view?'on':'');
+ if(view===3)return activity();
+ if(view===1)return indexPage();
+ if(view===2)return notes();
+ let {T,p,R,C,a,cases,ind,worst,greedy,label,gap}=d,z=selected;
+ const wave='<svg class="waves" viewBox="0 0 280 148" preserveAspectRatio="none" fill="none" aria-hidden="true">'+
+ Array.from({length:24},(_,i)=>`<path stroke="currentColor" stroke-width=".85" d="M 0 ${108+i} C 68 ${108+i}, 94 ${120-i*2}, 150 ${76-i*2.7} S 236 ${39+i*3}, 285 ${22+i*5}"/>`).join('')+'</svg>';
+ const options=(items,sel,name)=>items.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===sel?'selected':'')+'>'+esc(name(x.id))+'</option>').join('');
+ const comp=(title,k)=>`<button class="comp" aria-pressed="${z===d[k]&&k===(z===worst?'worst':z===ind?'ind':'greedy')}" onclick="choose(d.${k})"><span>${title} · <span class="thin">${pair(d[k])}</span></span><b>${pct(d[k].left,T)}</b><i><em style="width:${100*d[k].left/T}%"></em></i></button>`;
+ const matrix=R.map((r,i)=>`<tr><td><button class="${r.id===z.r?'sel':''}" onclick="custom(d.R[${i}].id,selected.c)">${esc(nice(r.id))}</button></td>${C.map((c,j)=>{
+ const u=cases.find(x=>x.r===r.id&&x.c===c.id),rr=r.id===z.r,cc=c.id===z.c;
+ return `<td><button class="${!u.cell?'empty':rr&&cc?'cross':rr||cc?'off':'keep'}" title="${pair(u)} · ${money(u.cell)} in this cell · ${pct(u.left,T)} remains after removal" onclick="custom(d.R[${i}].id,d.C[${j}].id)">${u.cell?mini(u.cell):'–'}</button></td>`
+ }).join('')}</tr>`).join('');
+ $('main').innerHTML=intro('Reserve stress test','How much remains if one exchange and one paired asset go offline?',`<select class="titlepick" aria-label="Select token" onchange="pick(this.value)">${!original(record.mint)?'<option selected disabled>'+esc(a.s)+' · scanned mint</option>':''}${options([...all].sort((x,y)=>x.a.s.localeCompare(y.a.s)).map(x=>({id:x.a.id})),a.id,k=>{let v=all.find(x=>x.a.id===k).a;return v.s+' · '+v.name})}</select>`)+
+ ` ${scanner()}<div class="grid"><section class="card dark">${wave}<div class="line"><span class="kicker">${z.left===worst.left?'Worst pair':'Selected pair'} · ${esc(a.s)}</span>${z.left===worst.left?'':'<button onclick="choose(d.worst)">Reset to worst pair</button>'} </div>
+ <div class="result"><span class="big">${pct(z.left,T)}</span><span class="caption">remaining</span></div>
+ <div class="note" title="Total sampled: ${money(T)}"><b>${money(z.left)}</b> across ${p.filter(x=>x.r!==z.r&&x.q!==z.c).length} of ${p.length} pools · ${mini(T)} sampled</div>
+ <div class="meter" aria-hidden="true"><i style="width:${100*z.left/T}%"></i></div><div class="line note"><span style="color:var(--mint)">Remaining ${mini(z.left)}</span><span style="color:#c5dce9">Removed ${mini(T-z.left)}</span></div>
+ <div class="controls"><label><span class="tag">Remove exchange</span><select id="venue" onchange="custom(this.value,selected.c)">${options(R,z.r,nice)}</select></label><label><span class="tag">Remove paired asset</span><select id="mint" onchange="custom(selected.r,this.value)">${options(C,z.c,label)}</select></label></div></section>
+ <section class="card"><div class="line"><h2>Compare scenarios</h2><span class="tag">${cases.length} pairs tested</span></div>
+ ${comp('Largest groups','ind')}${comp('Best greedy order','greedy')}${comp('Exact worst pair','worst')}
+ <div class="callout">${gap>0?'The largest groups overlap by '+money(ind.cell)+' in reserves. Picking them leaves <b>'+(gap*100).toFixed(2)+' percentage points more</b> than the worst pair.':'<b>The largest groups find the worst case here.</b> Both methods leave '+money(worst.left)+'.'}</div></section></div>
+ ${credit}
+ <section class="card section" id="heat"><div class="line"><h2>Pool matrix</h2>${tabs()}</div>
+ <p class="muted sp">Choose an intersection to exclude its row and column.</p>
+ <div class="line sp"><div class="legend"><span><i style="background:#d5e6f7"></i>Remains</span><span><i style="background:#f8dfcb"></i>Removed</span><span><i style="background:#a34323"></i>Overlap</span></div><div class="note">${mini(z.rr)} + ${mini(z.cc)} − ${mini(z.cell)} overlap = <b>${mini(T-z.left)} removed</b></div></div>
+ <div class="scroll"><table class="matrix"><thead><tr><th>DEX / Pair</th>${C.map((c,j)=>`<th><button title="${esc(c.id)}" class="${c.id===z.c?'sel':''}" onclick="custom(selected.r,d.C[${j}].id)">${esc(label(c.id))}</button></th>`).join('')}</tr></thead><tbody>${matrix}</tbody></table></div>
+ <p class="note sp">Cells show sampled pool reserves in USD. A dash means no sampled pool. Values are rounded for display. Scroll for more columns.</p></section>
+ ${diagnostics()}
+ ${interval(d)}<div class="two section"><section class="card"><h2>Missing pools</h2><div class="line sp"><span>Extra reserve as a share of the sample</span><b id="level"></b></div><input type="range" min="0" max="100" step="1" value="${omit}" aria-label="Extra reserve percentage" oninput="bounds(+this.value)"><div id="bounds"></div><p class="note sp">Worst-pair share under any placement of this additional reserve. This is a sensitivity test. The missing amount is unknown.</p></section>
+ <section class="card"><h2>Model assumptions</h2><p class="sp">A pool counts as unavailable if either selected dependency disappears. Reported reserve includes both sides of each pool. An outage here is hypothetical.</p><p class="note sp">The snapshot cannot measure executable depth, slippage, probability of failure or time to sell. Assets may share pools. Never sum across tokens.</p><button class="btn sp" onclick="go(2)">Read the proof and tests →</button></section></div>
+ <details id="audit" class="card section"><summary>Audit ${p.length} pools · ${esc(a.name)} · ${stamp(a)}</summary>
+ <p class="sp note" style="overflow-wrap:anywhere">Mint · ${esc(a.mint)} · <a href="${esc(source(a).url)}">Current API response</a>${original(a.mint)?' · <a href="https://www.coingecko.com/en/coins/'+original(a.mint).id+'">CoinGecko profile</a>':''} · Below 0.1% daily turnover is flagged. A dash means unavailable.</p><div class="scroll"><table><thead><tr><th>Pool</th><th>DEX ID</th><th>Paired mint</th><th>USD reserve</th><th>Volume 24h</th><th>Trades 24h</th><th>Checks</th><th>Status</th></tr></thead><tbody>${p.map(x=>`<tr><td><a href="https://www.geckoterminal.com/solana/pools/${x.id}">${x.id.slice(0,9)}…</a></td><td>${esc(x.dex)}</td><td title="${x.q}">${esc(x.label)} · ${x.q.slice(0,6)}</td><td>${money(x.w)}</td><td>${x.volume==null?'–':money(x.volume)}</td><td>${x.swaps??'–'}</td><td class="${!mapped(x)||flagged(x)?'alert':''}">${mapped(x)?'Mapped':'Unmapped'}${flagged(x)?' · Low turnover':''}</td><td>${x.r===z.r||x.q===z.c?'Removed':'Remains'}</td></tr>`).join('')}</tbody></table></div></details>`;
+ bounds(omit);showMap('observed')
+}
+function bounds(v){omit=v;$('level').textContent=v+'%';let u=d.T*v/100;$('bounds').innerHTML='<b class="caption">'+pct(d.worst.left,d.T+u)+' to '+pct(d.worst.left+u,d.T+u)+'</b> · possible range with '+money(u)+' extra'}
+function range(v){
+ const {T,R,C}=v, lo=Math.max(0,T-R[0].w-C[0].w);
+ function feasible(t){
+  const floor=(r,c)=>Math.max(0,r.w+c.w-T+t);
+  return R.every(r=>C.reduce((s,c)=>s+floor(r,c),0)<=r.w)&&C.every(c=>R.reduce((s,r)=>s+floor(r,c),0)<=c.w)
+ }
+ let l=lo,h=T+1;
+ while(h-l>1){let m=l+Math.floor((h-l)/2);if(feasible(m))l=m;else h=m}
+ return [lo,l]
+}
+function witness(v,type){
+ const [lo,hi]=range(v),R=v.R,C=v.C;
+ const m=R.map((r,i)=>C.map((c,j)=>type==='observed'?v.cases.find(x=>x.r===r.id&&x.c===c.id).cell:type==='high'?Math.max(0,r.w+c.w-v.T+hi):i===0&&j===0?Math.max(0,r.w+c.w-v.T):0));
+ let rows=R.map((r,i)=>r.w-m[i].reduce((a,b)=>a+b,0)),cols=C.map((c,j)=>c.w-m.reduce((s,a)=>s+a[j],0));
+ for(let i=0;i<R.length;i++)for(let j=0;j<C.length;j++){
+  if(type==='low'&&!i&&!j)continue;
+  const q=Math.min(rows[i],cols[j]);m[i][j]+=q;rows[i]-=q;cols[j]-=q;
+ }
+ const left=Math.min(...m.flatMap((row,i)=>row.map((cell,j)=>v.T-R[i].w-C[j].w+cell)));
+ if(rows.some(x=>x)||cols.some(x=>x)||left!==(type==='observed'?v.worst.left:type==='low'?lo:hi))throw Error('Unbalanced witness');
+ return {m,left}
+}
+function showMap(type){
+ const {m,left}=witness(d,type),{R,C,T}=d;
+ document.querySelectorAll('#rewire button').forEach(x=>x.className=x.dataset.map===type?'on':'');
+ $('map').innerHTML=`<div class="line sp"><b>${type==='observed'?'Observed reserves':'Hypothetical allocation'} · ${pct(left,T)} left</b><span class="tag">All totals preserved ✓</span></div><div class="scroll"><table><thead><tr><th>Exchange</th><th>Total</th>${C.map(c=>'<th title="'+esc(c.id)+'">'+esc(d.label(c.id))+'</th>').join('')}</tr></thead><tbody>
+ <tr style="background:#f2f5ef;font-weight:600"><td>Total</td><td>${mini(T)}</td>${C.map(c=>'<td>'+mini(c.w)+'</td>').join('')}</tr>
+ ${R.map((r,i)=>'<tr><td>'+esc(nice(r.id))+'</td><td style="background:#f2f5ef;font-weight:bold">'+mini(r.w)+'</td>'+m[i].map(x=>'<td style="background:rgba(105,159,207,'+(0.7*Math.sqrt(x/T))+')" title="'+(x/100).toFixed(2)+'">'+(x?mini(x):'–')+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`;
+}
+
+function interval(v){
+ let [l,h]=range(v),T=v.T, pos=x=>100*x/T+'%';
+ return `<section class="card section" id="hidden"><div class="line"><h2>What the totals hide</h2><span class="tag">Fixed exchange and asset totals</span></div><p class="muted sp">Keep every exchange total and every paired-asset total unchanged. Rearrange which pools hold those reserves. The worst pair could leave <b>${pct(l,T)} to ${pct(h,T)}</b>. The observed map leaves <b>${pct(v.worst.left,T)}</b>.</p>
+ <div style="position:relative;background:#e9efec;height:13px;margin:24px 4px 12px;border-radius:4px"><div style="position:absolute;left:${pos(l)};width:${pos(h-l)};background:#6899c9;min-width:2px;height:100%"></div><div style="position:absolute;top:-6px;left:${pos(v.worst.left)};height:25px;width:4px;background:#113337"></div></div>
+ <div class="line note"><span>0% &nbsp; · &nbsp; Blue shows the range. The marker shows the observed value.</span><span>100%</span></div>
+ <p class="note sp">This calculation permits any exchange–mint pairing, including pairs absent from the sample. The range describes information lost in the totals.</p>
+ <div class="line sp"><b>Rearrange the reserves</b><div class="tabs" id="rewire"><button data-map="low" onclick="showMap('low')">Lowest</button><button data-map="observed" onclick="showMap('observed')">Observed</button><button data-map="high" onclick="showMap('high')">Highest</button></div></div><div id="map"></div></section>`
+}
+function stats(){
+ const pairs=[];
+ all.forEach((x,i)=>all.slice(i+1).forEach(y=>{if(10*Math.max(x.T,y.T)<=11*Math.min(x.T,y.T))pairs.push({x,y,gap:Math.abs(x.share-y.share)})}));
+ pairs.sort((a,b)=>b.gap-a.gap);
+ return {pairs,n:all.length,miss:all.filter(x=>x.greedy.left>x.worst.left).length,any:all.filter(x=>x.gap>0).length,big:all.filter(x=>x.gap>=.1).length,wide:all.filter(x=>{let [l,h]=range(x);return h-l>=.1*x.T}).length}
+}
+const unmapped=v=>v.p.filter(x=>!mapped(x)).reduce((s,x)=>s+x.w,0)/v.T;
+function indexPage(){
+ let s=stats();
+ $('main').innerHTML=intro('Token index',s.n+' Solana tokens · Select a token to inspect its pools.',tabs())+
+ `<div class="card dark"><div class="kicker">Largest groups vs. worst pair</div><h2 class="sp">For ${s.big} of ${s.n} tokens, picking the largest groups overstates the remaining share by at least 10 points.</h2><p class="note sp">The best greedy order matches the exact calculation on ${s.n-s.miss} of ${s.n}. Using only CoinGecko-mapped pairs, ${all.filter(v=>v.a.p.some(mapped)&&solve({...v.a,p:v.a.p.filter(mapped)},mode).gap>=.1).length} reach that threshold. Unmapped shows the reserve share without a counterasset match.</p></div>${credit}
+ <section class="card section"><div class="line"><h2>Compare every token</h2><div class="row" style="flex-wrap:wrap"><input type="search" id="search" placeholder="Find token" aria-label="Search tokens" oninput="listRows()"><select aria-label="Sort by" onchange="sortBy=this.value;listRows()">${[['gap','Largest gap'],['share','Most remaining'],['T','Highest reserves'],['cap','Largest market cap']].map(([id,name])=>'<option value="'+id+'" '+(sortBy===id?'selected':'')+'>'+name+'</option>').join('')}</select></div></div>
+ <div class="scroll sp"><table class="data"><thead><tr><th>Token</th><th>Global cap</th><th>Sampled USD</th><th>Unmapped</th><th>Worst pair</th><th>Largest groups</th><th>Exact left</th><th>Gap (pp)</th></tr></thead><tbody id="entries"></tbody></table></div><div class="note fine">Market cap is global, from CoinGecko. Reserve is specific to the Solana pool sample. Gap is measured in percentage points.</div></section>`;
+ listRows()
+}
+function listRows(){
+ let q=$('search').value.trim().toLowerCase(),val=x=>sortBy==='cap'?x.a.cap:x[sortBy];
+ $('entries').innerHTML=[...all].sort((x,y)=>val(y)-val(x)).filter(x=>(x.a.s+' '+x.a.name+' '+x.a.mint).toLowerCase().includes(q)).map(v=>`<tr><td><button onclick="pick('${v.a.id}')">${esc(v.a.s)} ↗</button></td><td>${v.a.cap?mini(100*v.a.cap):'–'}</td><td>${mini(v.T)}</td><td class="${unmapped(v)>=.1?'alert':''}">${(unmapped(v)*100).toFixed(2)}%</td><td>${pair(v.worst,v)}</td><td>${pct(v.ind.left,v.T)}</td><td><b>${pct(v.worst.left,v.T)}</b></td><td><span class="${v.gap>=.1?'flag':''}">${(100*v.gap).toFixed(2)}</span></td></tr>`).join('')||'<tr><td colspan="8">No token matches that search.</td></tr>'
+}
+function notes(){
+ let s=stats(),big=s.pairs[0],hit=s.pairs.filter(p=>p.gap>=.2).length;
+ $('main').innerHTML=intro('Research notes','A reproducible stress test for Solana researchers and data journalists.',tabs())+
+ `<article class="story card"><div class="kicker">Test record · Current grouping</div>
+ <p>The token index and numbered reserve tests use the original study. The scanner keeps later observations separate. Select a timestamp in the stress test to replay it.</p>
+ <h2>Activity comparison</h2><p>Activity uses the second collection or a live scan. The first collection has no volume or trade counts. Each objective keeps exactly the same pools. Select the pair minimizing the total outside its row and column. Break ties by smaller remaining reserves, then volume, then trades. A missing value or zero total disables that measure.</p>
+ <p>The volume gap is the share of historical volume outside the reserve pair minus the share outside the volume pair. A percentage point (pp) is the difference between percentages. Reported pool trades are buys plus sells, so a routed swap can count in several pools. A small pool can have heavy turnover. These are descriptive checks only.</p>
+ <p>For PENGU, the seven-day check holds the follow-up pool list and reserves fixed, using daily GeckoTerminal USD volume candles. No missing candle is treated as zero. Selection from a later date can bias the sample. This exploratory question followed the original study.</p>
+ <h2>01 &nbsp; Picking the two largest groups</h2>
+ <p>Choose the exchange with the most reserves and the most common paired mint by reserve, independently. Count the overlap only once. This leaves too much in ${s.any} of ${s.n} cases. <b>${s.big?'Threshold met':'Below threshold'}</b> · ${s.big} reached the pre-set gap of 10 percentage points.</p>
+ <p>A tougher benchmark starts with the largest exchange, then finds the paired asset removing the most remaining reserve. It also tries the reverse order and keeps the worse outcome, including all ties. It matched the exact answer ${s.n-s.miss}/${s.n} times. This is a comparison of algorithms on identical data, with no claim about competing apps.</p>
+ <p>Greedy can still fail. For the illustrative matrix [[3,4,0],[4,0,2],[0,2,0]], either greedy order removes 11 of 15 units. Removing row 2 and column 2 removes 12.</p>
+ <h2>02 &nbsp; Similar reserves, different outcomes</h2>
+ <p><b>${hit?'Threshold met':'Below threshold'}</b> · Of ${s.pairs.length} pairs with reserve totals within 10%, ${hit} differed by at least 20 percentage points in worst-case remaining share. ${big?'The largest spread was '+(big.gap*100).toFixed(2)+' points between '+esc(big.x.a.s)+' and '+esc(big.y.a.s)+'.':''} This is a small descriptive comparison.</p>
+ <h2>03 &nbsp; Exact calculation</h2>
+ <p>Each pool belongs to one exchange row and one paired mint column. Let T be the observed total, R and C the group totals, and X their intersection. Evaluate every pair, even empty cells.</p>
+ <code>Remaining = T − R − C + X<br>Worst remaining = minimum over all row and column pairs</code>
+ <p>The overlap is added back because both groups removed it. The search is the weighted row–column problem known as <a href="https://atcoder.jp/contests/abc298/tasks/abc298_f?lang=en">Rook Score</a>. The application here is to pool dependencies.</p>
+ <h2>04 &nbsp; How much information do totals lose?</h2>
+ <p>This additional question came after the first results. In ${s.wide} of ${s.n} cases the exchange and mint totals alone allow a range at least 10 points wide.</p>
+ <p>The smallest possible worst remaining amount is max(0, T − largest row − largest column). Put as little as possible in that intersection. All other cells can be filled to balance the margins.</p>
+ <p>For the largest possible answer, try a target z in cents. To leave z after every outage, each cell must contain at least the following amount.</p>
+ <code>L(i,j) = max(0, R(i) + C(j) − T + z)</code>
+ <p>Check that these minimums fit every row and column. This is sufficient because after allocating them, both sets of remaining totals sum to the same amount. Fill any positive row and column together until one empties, then repeat. Binary search finds the largest feasible z. This assumes any cell can receive reserves.</p>
+ <h2>05 &nbsp; Missing pools</h2>
+ <p>With extra reserves U, any fixed outage leaves at least its old remaining amount and at most U more. New groups cannot eliminate more old reserves than the prior worst pair. If the old worst outcome left S, the new share lies between S/(T+U) and (S+U)/(T+U). This bound assumes the original weights stay unchanged.</p>
+ <h2>06 &nbsp; Scope and provenance</h2>
+ <p>CoinGecko coin IDs supply exact Solana mints and global cap context. The first GeckoTerminal token-pools page supplies up to 20 pools per mint. We use both token orientations, deduplicate pool addresses within tokens and keep positive reported reserves to the nearest cent. Addresses determine identity even where ticker symbols match.</p>
+ <p>DEX families combine Raydium, Meteora and Saros variants within each brand and combine Pump.fun with PumpSwap. Other DEX IDs stand alone. The DEX IDs option removes this grouping. Top 10 retains the largest observed pools by reserve with family grouping. No mode measures all Solana liquidity. The sample is purposive, retrieved at different times, and can contain inactive or mispriced pools.</p>
+ <h2>07 &nbsp; Checking the inputs</h2><p>Mapped pairs require a CoinGecko Solana mint match or wrapped SOL. A live scan can fall back to the pool API’s included CoinGecko IDs. This filter runs before the top-ten cut. Different membership can change the worst pair. Labels alone cannot validate reserves.</p>
+ <p>The activity check flags reported 24-hour USD volume below 0.1% of pool reserves. It is an exploratory screen. A new pool may have little activity. The original sample has no activity fields. Rescans can reflect pool selection, mapping changes and provider caching as well as changes in reserves.</p>${credit}</article>`
+}
+function exportCard(){
+ if(view===3)return saveActivity();
+ const cv=document.createElement('canvas');cv.width=1200;cv.height=680;let g=cv.getContext('2d');
+ function txt(t,x,y,size,color='#fff',w=500){g.fillStyle=color;g.font=w+' '+size+'px Arial';g.fillText(t,x,y,1080)}
+ g.fillStyle='#102f34';g.fillRect(0,0,1200,680);
+ txt('BREAKWATER    /    SOLANA                                          '+stamp(record),60,58,23,'#89ebc9',700);
+ txt(d.a.s+'   /   '+(mode==='family'?'DEX families':mode==='raw'?'DEX IDs':'Top 10 pools')+'    /    '+(filtered?'Mapped only':'All pairs'),60,120,34);
+ txt((100*selected.left/d.T).toFixed(2)+'% remains',60,217,82,'#89ebc9',700);
+ txt('Exclude '+nice(selected.r)+' and '+d.label(selected.c)+' together',60,272,33);
+ txt(money(selected.left)+' of '+money(d.T)+' sampled reserves · '+d.p.length+' pools',60,316,27);
+ for(const [i,z,title] of [[0,d.ind,'Largest groups'],[1,d.worst,'Worst pair']]){
+   const y=358+i*49;
+   txt(title,60,y+18,23);
+   g.fillStyle='#335557';g.fillRect(284,y,630,20);
+   g.fillStyle=i?'#ff997c':'#89ebc9';g.fillRect(284,y,630*z.left/d.T,20);
+   txt((100*z.left/d.T).toFixed(2)+'%',945,y+19,24)
+ }
+ txt((100*d.gap).toFixed(2)+' percentage point gap   /   '+(100*unmapped(d)).toFixed(2)+'% of reserves unmapped',60,492,26,'#89ebc9',700);
+ txt('Mint   '+record.mint,60,537,21);
+ txt('Hypothetical exclusions. Pool reserves do not measure execution depth.',60,582,23,'#c0d7d6');
+ txt('Data provided by Coingecko · On-chain data provided by GeckoTerminal',60,626,22,'#c0d7d6');
+ let link=document.createElement('a');link.href=cv.toDataURL();link.download='Breakwater-'+d.a.id+'.png';link.click()
+}
+record=follow.assets.find(a=>a.id===key)||follow.assets.find(a=>a.s==='PENGU')||follow.assets[0];
+compute();render();
+</script></body></html>

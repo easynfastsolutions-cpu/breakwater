@@ -1,0 +1,908 @@
+{
+  "family": {
+    "metrics": {
+      "matches": 5,
+      "large": 0,
+      "largest": [
+        [
+          11.363,
+          "BONK",
+          "JTO"
+        ],
+        [
+          7.6436,
+          "JUPSOL",
+          "GEOD"
+        ],
+        [
+          4.9152,
+          "TRUMP",
+          "PENGU"
+        ],
+        [
+          3.7367,
+          "PYTH",
+          "GRASS"
+        ],
+        [
+          1.9361,
+          "MSOL",
+          "JLP"
+        ]
+      ],
+      "q1": 5,
+      "anygap": 16,
+      "greedy_misses": 0
+    },
+    "items": [
+      {
+        "s": "JUP",
+        "qname": "SOL",
+        "total": 303734265,
+        "left": 18812430,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 18812430,
+        "greedy": 18812430,
+        "count": 40
+      },
+      {
+        "s": "RAY",
+        "qname": "SOL",
+        "total": 1182318487,
+        "left": 1028886,
+        "row": "raydium",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 6613602,
+        "greedy": 1028886,
+        "count": 26
+      },
+      {
+        "s": "BONK",
+        "qname": "USDC",
+        "total": 71118001,
+        "left": 10015988,
+        "row": "orca",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 29284042,
+        "greedy": 10015988,
+        "count": 40
+      },
+      {
+        "s": "JITOSOL",
+        "qname": "SOL",
+        "total": 796961152,
+        "left": 67688191,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 67688191,
+        "greedy": 67688191,
+        "count": 48
+      },
+      {
+        "s": "JUPSOL",
+        "qname": "SOL",
+        "total": 85415474,
+        "left": 18241025,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 30535839,
+        "greedy": 18241025,
+        "count": 45
+      },
+      {
+        "s": "MSOL",
+        "qname": "SOL",
+        "total": 237162064,
+        "left": 22337955,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 82890560,
+        "greedy": 22337955,
+        "count": 33
+      },
+      {
+        "s": "JTO",
+        "qname": "SOL",
+        "total": 67780693,
+        "left": 1844035,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2695235,
+        "greedy": 1844035,
+        "count": 30
+      },
+      {
+        "s": "PUMP",
+        "qname": "SOL",
+        "total": 2291630606,
+        "left": 160082486,
+        "row": "pump",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 349200988,
+        "greedy": 160082486,
+        "count": 56
+      },
+      {
+        "s": "WIF",
+        "qname": "SOL",
+        "total": 339646204,
+        "left": 2775017,
+        "row": "raydium",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2775017,
+        "greedy": 2775017,
+        "count": 48
+      },
+      {
+        "s": "TRUMP",
+        "qname": "USDC",
+        "total": 437468674,
+        "left": 9003791,
+        "row": "orca",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 17754690,
+        "greedy": 9003791,
+        "count": 56
+      },
+      {
+        "s": "PENGU",
+        "qname": "SOL",
+        "total": 418554554,
+        "left": 29187190,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 159817962,
+        "greedy": 29187190,
+        "count": 56
+      },
+      {
+        "s": "PYTH",
+        "qname": "SOL",
+        "total": 38907461,
+        "left": 3888618,
+        "row": "raydium",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 3888618,
+        "greedy": 3888618,
+        "count": 24
+      },
+      {
+        "s": "KMNO",
+        "qname": "JUPSOL",
+        "total": 144056211,
+        "left": 6137057,
+        "row": "orca",
+        "col": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+        "ind": 12893425,
+        "greedy": 6137057,
+        "count": 33
+      },
+      {
+        "s": "MET",
+        "qname": "SOL",
+        "total": 377891515,
+        "left": 0,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 4039616,
+        "greedy": 0,
+        "count": 12
+      },
+      {
+        "s": "RENDER",
+        "qname": "SOL",
+        "total": 48238093,
+        "left": 293992,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2166404,
+        "greedy": 293992,
+        "count": 36
+      },
+      {
+        "s": "GRASS",
+        "qname": "SOL",
+        "total": 41802066,
+        "left": 2615905,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 3003096,
+        "greedy": 2615905,
+        "count": 36
+      },
+      {
+        "s": "JLP",
+        "qname": "SOL",
+        "total": 238121140,
+        "left": 17817968,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 17817968,
+        "greedy": 17817968,
+        "count": 24
+      },
+      {
+        "s": "SPX",
+        "qname": "USDC",
+        "total": 167993845,
+        "left": 9880670,
+        "row": "raydium",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 22818172,
+        "greedy": 9880670,
+        "count": 68
+      },
+      {
+        "s": "DBR",
+        "qname": "USDC",
+        "total": 925205235,
+        "left": 475116,
+        "row": "meteora",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 475116,
+        "greedy": 475116,
+        "count": 42
+      },
+      {
+        "s": "GEOD",
+        "qname": "USDC",
+        "total": 80084423,
+        "left": 10981229,
+        "row": "raydium",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 10981229,
+        "greedy": 10981229,
+        "count": 30
+      },
+      {
+        "s": "USDG",
+        "qname": "ONYC",
+        "total": 3113106975,
+        "left": 174102795,
+        "row": "orca",
+        "col": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+        "ind": 380603082,
+        "greedy": 174102795,
+        "count": 78
+      },
+      {
+        "s": "PYUSD",
+        "qname": "USDT",
+        "total": 2828651218,
+        "left": 3063922,
+        "row": "orca",
+        "col": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "ind": 4197216,
+        "greedy": 3063922,
+        "count": 45
+      },
+      {
+        "s": "USDT",
+        "qname": "8r5mc\u2026",
+        "total": 620108880643,
+        "left": 156228888039,
+        "row": "orca",
+        "col": "8r5mco9UCh6Ub8dZQSvbPSmRiD6KRTcCR3ofYQeMKfxF",
+        "ind": 252452824613,
+        "greedy": 156228888039,
+        "count": 98
+      },
+      {
+        "s": "EURC",
+        "qname": "USDC",
+        "total": 56717693,
+        "left": 4913802,
+        "row": "orca",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 4913802,
+        "greedy": 4913802,
+        "count": 65
+      }
+    ]
+  },
+  "raw": {
+    "metrics": {
+      "matches": 5,
+      "large": 0,
+      "largest": [
+        [
+          11.363,
+          "BONK",
+          "JTO"
+        ],
+        [
+          7.7539,
+          "JUPSOL",
+          "GEOD"
+        ],
+        [
+          5.4107,
+          "PYTH",
+          "GRASS"
+        ],
+        [
+          4.9152,
+          "TRUMP",
+          "PENGU"
+        ],
+        [
+          1.9361,
+          "MSOL",
+          "JLP"
+        ]
+      ],
+      "q1": 7,
+      "anygap": 16,
+      "greedy_misses": 0
+    },
+    "items": [
+      {
+        "s": "JUP",
+        "qname": "SOL",
+        "total": 303734265,
+        "left": 19411368,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 19411368,
+        "greedy": 19411368,
+        "count": 60
+      },
+      {
+        "s": "RAY",
+        "qname": "SOL",
+        "total": 1182318487,
+        "left": 29717903,
+        "row": "raydium",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 163298483,
+        "greedy": 29717903,
+        "count": 39
+      },
+      {
+        "s": "BONK",
+        "qname": "USDC",
+        "total": 71118001,
+        "left": 10015988,
+        "row": "orca",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 29284042,
+        "greedy": 10015988,
+        "count": 48
+      },
+      {
+        "s": "JITOSOL",
+        "qname": "SOL",
+        "total": 796961152,
+        "left": 67688191,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 67688191,
+        "greedy": 67688191,
+        "count": 48
+      },
+      {
+        "s": "JUPSOL",
+        "qname": "SOL",
+        "total": 85415474,
+        "left": 18335229,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 30630043,
+        "greedy": 18335229,
+        "count": 75
+      },
+      {
+        "s": "MSOL",
+        "qname": "SOL",
+        "total": 237162064,
+        "left": 22337955,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 82890560,
+        "greedy": 22337955,
+        "count": 44
+      },
+      {
+        "s": "JTO",
+        "qname": "SOL",
+        "total": 67780693,
+        "left": 1844035,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2695235,
+        "greedy": 1844035,
+        "count": 40
+      },
+      {
+        "s": "PUMP",
+        "qname": "SOL",
+        "total": 2291630606,
+        "left": 160735600,
+        "row": "pumpswap",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 349854102,
+        "greedy": 160735600,
+        "count": 72
+      },
+      {
+        "s": "WIF",
+        "qname": "SOL",
+        "total": 339646204,
+        "left": 2874541,
+        "row": "raydium",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2874541,
+        "greedy": 2874541,
+        "count": 60
+      },
+      {
+        "s": "TRUMP",
+        "qname": "USDC",
+        "total": 437468674,
+        "left": 9003791,
+        "row": "orca",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 17948659,
+        "greedy": 9003791,
+        "count": 98
+      },
+      {
+        "s": "PENGU",
+        "qname": "SOL",
+        "total": 418554554,
+        "left": 29187190,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 159817962,
+        "greedy": 29187190,
+        "count": 64
+      },
+      {
+        "s": "PYTH",
+        "qname": "SOL",
+        "total": 38907461,
+        "left": 4539924,
+        "row": "raydium-clmm",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 4539924,
+        "greedy": 4539924,
+        "count": 32
+      },
+      {
+        "s": "KMNO",
+        "qname": "JUPSOL",
+        "total": 144056211,
+        "left": 6137057,
+        "row": "orca",
+        "col": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+        "ind": 12893425,
+        "greedy": 6137057,
+        "count": 44
+      },
+      {
+        "s": "MET",
+        "qname": "USDC",
+        "total": 377891515,
+        "left": 11917039,
+        "row": "meteora",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 95236753,
+        "greedy": 11917039,
+        "count": 18
+      },
+      {
+        "s": "RENDER",
+        "qname": "SOL",
+        "total": 48238093,
+        "left": 293992,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2166404,
+        "greedy": 293992,
+        "count": 54
+      },
+      {
+        "s": "GRASS",
+        "qname": "SOL",
+        "total": 41802066,
+        "left": 2615905,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 4901673,
+        "greedy": 2615905,
+        "count": 60
+      },
+      {
+        "s": "JLP",
+        "qname": "SOL",
+        "total": 238121140,
+        "left": 17817968,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 17817968,
+        "greedy": 17817968,
+        "count": 30
+      },
+      {
+        "s": "SPX",
+        "qname": "SOL",
+        "total": 167993845,
+        "left": 12643907,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 28608438,
+        "greedy": 12643907,
+        "count": 102
+      },
+      {
+        "s": "DBR",
+        "qname": "USDC",
+        "total": 925205235,
+        "left": 485875,
+        "row": "meteora",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 485875,
+        "greedy": 485875,
+        "count": 49
+      },
+      {
+        "s": "GEOD",
+        "qname": "USDC",
+        "total": 80084423,
+        "left": 10981229,
+        "row": "raydium-clmm",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 10981229,
+        "greedy": 10981229,
+        "count": 40
+      },
+      {
+        "s": "USDG",
+        "qname": "ONYC",
+        "total": 3113106975,
+        "left": 174102795,
+        "row": "orca",
+        "col": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+        "ind": 380603082,
+        "greedy": 174102795,
+        "count": 78
+      },
+      {
+        "s": "PYUSD",
+        "qname": "USDT",
+        "total": 2828651218,
+        "left": 3063922,
+        "row": "orca",
+        "col": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "ind": 4197216,
+        "greedy": 3063922,
+        "count": 60
+      },
+      {
+        "s": "USDT",
+        "qname": "8r5mc\u2026",
+        "total": 620108880643,
+        "left": 156228888039,
+        "row": "orca",
+        "col": "8r5mco9UCh6Ub8dZQSvbPSmRiD6KRTcCR3ofYQeMKfxF",
+        "ind": 252452824613,
+        "greedy": 156228888039,
+        "count": 112
+      },
+      {
+        "s": "EURC",
+        "qname": "USDC",
+        "total": 56717693,
+        "left": 4913802,
+        "row": "orca",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 4913802,
+        "greedy": 4913802,
+        "count": 117
+      }
+    ]
+  },
+  "top10": {
+    "metrics": {
+      "matches": 5,
+      "large": 0,
+      "largest": [
+        [
+          7.8192,
+          "JUPSOL",
+          "GEOD"
+        ],
+        [
+          7.3218,
+          "BONK",
+          "JTO"
+        ],
+        [
+          5.0192,
+          "TRUMP",
+          "PENGU"
+        ],
+        [
+          3.4519,
+          "MSOL",
+          "JLP"
+        ],
+        [
+          0.4433,
+          "WIF",
+          "MET"
+        ]
+      ],
+      "q1": 5,
+      "anygap": 15,
+      "greedy_misses": 0
+    },
+    "items": [
+      {
+        "s": "JUP",
+        "qname": "SOL",
+        "total": 284185840,
+        "left": 5711455,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 5711455,
+        "greedy": 5711455,
+        "count": 20
+      },
+      {
+        "s": "RAY",
+        "qname": "SOETH",
+        "total": 1151553633,
+        "left": 0,
+        "row": "raydium",
+        "col": "2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+        "ind": 0,
+        "greedy": 0,
+        "count": 7
+      },
+      {
+        "s": "BONK",
+        "qname": "USDC",
+        "total": 66651562,
+        "left": 6148689,
+        "row": "orca",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 26772935,
+        "greedy": 6148689,
+        "count": 8
+      },
+      {
+        "s": "JITOSOL",
+        "qname": "SOL",
+        "total": 745298534,
+        "left": 62509716,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 62509716,
+        "greedy": 62509716,
+        "count": 24
+      },
+      {
+        "s": "JUPSOL",
+        "qname": "SOL",
+        "total": 84751653,
+        "left": 17914521,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 30209335,
+        "greedy": 17914521,
+        "count": 21
+      },
+      {
+        "s": "MSOL",
+        "qname": "SOL",
+        "total": 213508533,
+        "left": 17401590,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 59819015,
+        "greedy": 17401590,
+        "count": 18
+      },
+      {
+        "s": "JTO",
+        "qname": "SOL",
+        "total": 66466403,
+        "left": 1265096,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2045784,
+        "greedy": 1265096,
+        "count": 15
+      },
+      {
+        "s": "PUMP",
+        "qname": "SOL",
+        "total": 2266535674,
+        "left": 150524576,
+        "row": "pump",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 343221503,
+        "greedy": 150524576,
+        "count": 12
+      },
+      {
+        "s": "WIF",
+        "qname": "SOL",
+        "total": 337720977,
+        "left": 1497053,
+        "row": "raydium",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 1497053,
+        "greedy": 1497053,
+        "count": 20
+      },
+      {
+        "s": "TRUMP",
+        "qname": "USDC",
+        "total": 434980398,
+        "left": 6753232,
+        "row": "orca",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 15460383,
+        "greedy": 6753232,
+        "count": 20
+      },
+      {
+        "s": "PENGU",
+        "qname": "SOL",
+        "total": 413094627,
+        "left": 27147329,
+        "row": "meteora",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 157914577,
+        "greedy": 27147329,
+        "count": 24
+      },
+      {
+        "s": "PYTH",
+        "qname": "SOL",
+        "total": 36942922,
+        "left": 2979599,
+        "row": "raydium",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2979599,
+        "greedy": 2979599,
+        "count": 21
+      },
+      {
+        "s": "KMNO",
+        "qname": "JUPSOL",
+        "total": 143780165,
+        "left": 6061306,
+        "row": "orca",
+        "col": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+        "ind": 12817674,
+        "greedy": 6061306,
+        "count": 15
+      },
+      {
+        "s": "MET",
+        "qname": "EMBER",
+        "total": 358134862,
+        "left": 0,
+        "row": "meteora",
+        "col": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+        "ind": 0,
+        "greedy": 0,
+        "count": 4
+      },
+      {
+        "s": "RENDER",
+        "qname": "SOL",
+        "total": 47994696,
+        "left": 208897,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2010431,
+        "greedy": 208897,
+        "count": 12
+      },
+      {
+        "s": "GRASS",
+        "qname": "SOL",
+        "total": 40997811,
+        "left": 2164740,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 2630546,
+        "greedy": 2164740,
+        "count": 18
+      },
+      {
+        "s": "JLP",
+        "qname": "SOL",
+        "total": 229043922,
+        "left": 10761415,
+        "row": "orca",
+        "col": "So11111111111111111111111111111111111111112",
+        "ind": 10761415,
+        "greedy": 10761415,
+        "count": 12
+      },
+      {
+        "s": "SPX",
+        "qname": "USDC",
+        "total": 165061039,
+        "left": 8533639,
+        "row": "raydium",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 21857529,
+        "greedy": 8533639,
+        "count": 24
+      },
+      {
+        "s": "DBR",
+        "qname": "USDC",
+        "total": 925102831,
+        "left": 449214,
+        "row": "meteora",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 449214,
+        "greedy": 449214,
+        "count": 15
+      },
+      {
+        "s": "GEOD",
+        "qname": "USDC",
+        "total": 79382986,
+        "left": 10572571,
+        "row": "raydium",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 10572571,
+        "greedy": 10572571,
+        "count": 12
+      },
+      {
+        "s": "USDG",
+        "qname": "ONYC",
+        "total": 3111261201,
+        "left": 172467218,
+        "row": "orca",
+        "col": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+        "ind": 380587488,
+        "greedy": 172467218,
+        "count": 32
+      },
+      {
+        "s": "PYUSD",
+        "qname": "USDT",
+        "total": 2827762378,
+        "left": 2586314,
+        "row": "orca",
+        "col": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "ind": 3719608,
+        "greedy": 2586314,
+        "count": 24
+      },
+      {
+        "s": "USDT",
+        "qname": "8r5mc\u2026",
+        "total": 619076589520,
+        "left": 155258425481,
+        "row": "orca",
+        "col": "8r5mco9UCh6Ub8dZQSvbPSmRiD6KRTcCR3ofYQeMKfxF",
+        "ind": 251482362055,
+        "greedy": 155258425481,
+        "count": 40
+      },
+      {
+        "s": "EURC",
+        "qname": "USDC",
+        "total": 55468194,
+        "left": 4156784,
+        "row": "raydium",
+        "col": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "ind": 4459035,
+        "greedy": 4156784,
+        "count": 28
+      }
+    ]
+  }
+}

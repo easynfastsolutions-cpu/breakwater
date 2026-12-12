@@ -1,0 +1,296 @@
+{
+ "family": {
+  "jupiter-exchange-solana": [
+   0,
+   53338819
+  ],
+  "raydium": [
+   0,
+   6104863
+  ],
+  "bonk": [
+   0,
+   19650015
+  ],
+  "jito-staked-sol": [
+   0,
+   129018233
+  ],
+  "jupiter-staked-sol": [
+   8053437,
+   28237038
+  ],
+  "msol": [
+   0,
+   55260373
+  ],
+  "jito-governance-token": [
+   0,
+   3319938
+  ],
+  "pump-fun": [
+   0,
+   273140497
+  ],
+  "dogwifcoin": [
+   0,
+   3475820
+  ],
+  "official-trump": [
+   0,
+   14492001
+  ],
+  "pudgy-penguins": [
+   0,
+   118328355
+  ],
+  "pyth-network": [
+   0,
+   4854725
+  ],
+  "kamino": [
+   0,
+   9765506
+  ],
+  "meteora": [
+   0,
+   3366346
+  ],
+  "render-token": [
+   0,
+   1663071
+  ],
+  "grass": [
+   0,
+   3267782
+  ],
+  "jupiter-perpetuals-liquidity-provider-token": [
+   0,
+   46021379
+  ],
+  "spx6900": [
+   0,
+   18179267
+  ],
+  "debridge": [
+   0,
+   754453
+  ],
+  "geodnet": [
+   0,
+   12714226
+  ],
+  "global-dollar": [
+   0,
+   339038664
+  ],
+  "paypal-usd": [
+   0,
+   5244908
+  ],
+  "tether": [
+   67722407505,
+   205784350602
+  ],
+  "euro-coin": [
+   0,
+   5700857
+  ]
+ },
+ "raw": {
+  "jupiter-exchange-solana": [
+   0,
+   53817969
+  ],
+  "raydium": [
+   0,
+   142850314
+  ],
+  "bonk": [
+   0,
+   19650015
+  ],
+  "jito-staked-sol": [
+   0,
+   129018233
+  ],
+  "jupiter-staked-sol": [
+   8147641,
+   28312402
+  ],
+  "msol": [
+   0,
+   62167920
+  ],
+  "jito-governance-token": [
+   0,
+   3319938
+  ],
+  "pump-fun": [
+   0,
+   273467054
+  ],
+  "dogwifcoin": [
+   0,
+   3570281
+  ],
+  "official-trump": [
+   0,
+   15260251
+  ],
+  "pudgy-penguins": [
+   0,
+   118328355
+  ],
+  "pyth-network": [
+   0,
+   5285085
+  ],
+  "kamino": [
+   0,
+   9765506
+  ],
+  "meteora": [
+   0,
+   53576896
+  ],
+  "render-token": [
+   0,
+   1686045
+  ],
+  "grass": [
+   0,
+   3699669
+  ],
+  "jupiter-perpetuals-liquidity-provider-token": [
+   0,
+   46128018
+  ],
+  "spx6900": [
+   0,
+   21074400
+  ],
+  "debridge": [
+   0,
+   757142
+  ],
+  "geodnet": [
+   0,
+   12714226
+  ],
+  "global-dollar": [
+   0,
+   339038664
+  ],
+  "paypal-usd": [
+   0,
+   5244908
+  ],
+  "tether": [
+   67722407505,
+   205784350602
+  ],
+  "euro-coin": [
+   0,
+   6379767
+  ]
+ },
+ "top10": {
+  "jupiter-exchange-solana": [
+   0,
+   40782480
+  ],
+  "raydium": [
+   0,
+   0
+  ],
+  "bonk": [
+   0,
+   16460812
+  ],
+  "jito-staked-sol": [
+   0,
+   95014222
+  ],
+  "jupiter-staked-sol": [
+   7726933,
+   27848535
+  ],
+  "msol": [
+   0,
+   39879343
+  ],
+  "jito-governance-token": [
+   0,
+   2648704
+  ],
+  "pump-fun": [
+   0,
+   260593031
+  ],
+  "dogwifcoin": [
+   0,
+   2317079
+  ],
+  "official-trump": [
+   0,
+   12147620
+  ],
+  "pudgy-penguins": [
+   0,
+   115540045
+  ],
+  "pyth-network": [
+   0,
+   4018043
+  ],
+  "kamino": [
+   0,
+   9663672
+  ],
+  "meteora": [
+   0,
+   0
+  ],
+  "render-token": [
+   0,
+   1538119
+  ],
+  "grass": [
+   0,
+   2798396
+  ],
+  "jupiter-perpetuals-liquidity-provider-token": [
+   0,
+   40575975
+  ],
+  "spx6900": [
+   0,
+   16425737
+  ],
+  "debridge": [
+   0,
+   682157
+  ],
+  "geodnet": [
+   0,
+   12315733
+  ],
+  "global-dollar": [
+   0,
+   337638274
+  ],
+  "paypal-usd": [
+   0,
+   4733526
+  ],
+  "tether": [
+   66751944947,
+   204798430903
+  ],
+  "euro-coin": [
+   0,
+   4848724
+  ]
+ }
+}

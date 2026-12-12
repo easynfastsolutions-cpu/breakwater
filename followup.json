@@ -1,0 +1,5125 @@
+{
+ "coins": {
+  "url": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+  "date": "2026-12-12T09:50:05.000Z",
+  "sha256": "1b9ff1286898a2e0403d8b3f686f3fe6081cb45db376a1fa1b40e1715656852c"
+ },
+ "assets": [
+  {
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "id": "jupiter-exchange-solana",
+   "s": "JUP",
+   "name": "Jupiter",
+   "p": [
+    {
+     "id": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 134696828,
+     "volume": 92482117,
+     "swaps": 1298
+    },
+    {
+     "id": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 41135980,
+     "volume": 107890681,
+     "swaps": 10036
+    },
+    {
+     "id": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 5674863,
+     "volume": 53016743,
+     "swaps": 4660
+    },
+    {
+     "id": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+     "dex": "meteora",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 29185729,
+     "volume": 6454780,
+     "swaps": 562
+    },
+    {
+     "id": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 17537596,
+     "volume": 8623344,
+     "swaps": 571
+    },
+    {
+     "id": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 15792342,
+     "volume": 5311321,
+     "swaps": 432
+    },
+    {
+     "id": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3797430,
+     "volume": 5101061,
+     "swaps": 4459
+    },
+    {
+     "id": "3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+     "dex": "meteora",
+     "q": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+     "label": "MET",
+     "mapped": true,
+     "w": 11286646,
+     "volume": 1388649,
+     "swaps": 35
+    },
+    {
+     "id": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 3287871,
+     "volume": 3915034,
+     "swaps": 7095
+    },
+    {
+     "id": "Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1701207,
+     "volume": 6596550,
+     "swaps": 3659
+    },
+    {
+     "id": "6cDtJkcJKFEsGDhptmgvy3XtbwyRqnW3GoGcmnwVzJ7U",
+     "dex": "meteora",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "mapped": true,
+     "w": 15252007,
+     "volume": 629636,
+     "swaps": 118
+    },
+    {
+     "id": "EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+     "dex": "meteora",
+     "q": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+     "label": "MET",
+     "mapped": true,
+     "w": 2412988,
+     "volume": 752024,
+     "swaps": 646
+    },
+    {
+     "id": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+     "dex": "raydium-clmm",
+     "q": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "label": "RAY",
+     "mapped": true,
+     "w": 1325626,
+     "volume": 566191,
+     "swaps": 945
+    },
+    {
+     "id": "4hptCQyCk84r9S56WiB8SdPY3kvne7oU4CsQf4pAF6AE",
+     "dex": "raydium",
+     "q": "H4Fx7kqZcxbyNnF7qKBZsiJ1VGeTTSQMWjCXFp9maugQ",
+     "label": "H4Fx7…",
+     "mapped": false,
+     "w": 2791708,
+     "volume": 146034,
+     "swaps": 54
+    },
+    {
+     "id": "6sT1fW2omQZxvUVnfrqSULdrauZ7tGDgdBcZcZF3Fu73",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 770717,
+     "volume": 462844,
+     "swaps": 94
+    },
+    {
+     "id": "3v2am7LrJD3Vc3XN6b6gH8whQqXbR3u2La3N4BdCzxu3",
+     "dex": "raydium-clmm",
+     "q": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+     "label": "PYTH",
+     "mapped": true,
+     "w": 3025414,
+     "volume": 109736,
+     "swaps": 143
+    },
+    {
+     "id": "AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 7681466,
+     "volume": 40020,
+     "swaps": 16
+    },
+    {
+     "id": "7qt1qBnQ5CNNpMH1no6jYAzuyazP5QWXsUZB7dot5kga",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 913976,
+     "volume": 300365,
+     "swaps": 1711
+    },
+    {
+     "id": "BdFK8v9bVSe9pSXSdGZfL4pzjRpeSyfrkePGiM1cZEdt",
+     "dex": "raydium",
+     "q": "AaEhFTX4naHSWSXz9TVe5QgLbtSLT8ZqYJGZzDDcoroh",
+     "label": "JUPCAT",
+     "mapped": true,
+     "w": 2563641,
+     "volume": 74149,
+     "swaps": 37
+    },
+    {
+     "id": "C4LZGUwKFKKpt41H2qEERGyLv1DCe43bPrtz8auWGYsE",
+     "dex": "meteora-dbc",
+     "q": "BxWdcV86UprPD5bpE98YGYuMf1d9XdAEfNFudanUjupx",
+     "label": "BxWdc…",
+     "mapped": false,
+     "w": 597723,
+     "volume": 249153,
+     "swaps": 18
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:50:11.000Z",
+    "sha256": "1840eb586161f01c284acd5535a93cee394bdf0768597257c1eb5f72cd3d7179"
+   }
+  },
+  {
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "id": "raydium",
+   "s": "RAY",
+   "name": "Raydium",
+   "p": [
+    {
+     "id": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+     "dex": "raydium",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 519895454,
+     "volume": 32019824,
+     "swaps": 4820
+    },
+    {
+     "id": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 111794847,
+     "volume": 112276384,
+     "swaps": 34731
+    },
+    {
+     "id": "AVs9TA4nWDzfPJE9gGVNJMVhcQy3V9PGazuz33BfG2RA",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 292778064,
+     "volume": 8556460,
+     "swaps": 1032
+    },
+    {
+     "id": "DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
+     "dex": "raydium",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 127528585,
+     "volume": 8141286,
+     "swaps": 2602
+    },
+    {
+     "id": "Enfoa5Xdtirwa46xxa5LUVcQWe7EUb2pGzTjfvU7EBS1",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 31050018,
+     "volume": 1262073,
+     "swaps": 546
+    },
+    {
+     "id": "8iQFhWyceGREsWnLM8NkG9GC8DvZunGZyMzuyUScgkMK",
+     "dex": "raydium",
+     "q": "2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+     "label": "SOETH",
+     "mapped": true,
+     "w": 25825321,
+     "volume": 482910,
+     "swaps": 1630
+    },
+    {
+     "id": "61R1ndXxvsWXXkWSyNkCxnzwd3zUNB8Q2ibmkiLPC8ht",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 14244434,
+     "volume": 817447,
+     "swaps": 1259
+    },
+    {
+     "id": "D3C5H4YU7rjhK7ePrGtK1Bhde4tfeiTr98axdZnA7tet",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 5565486,
+     "volume": 1391744,
+     "swaps": 264
+    },
+    {
+     "id": "987VwvJZ5FRjWCY9ZwC2tRUGL8FbMT1aF4pUrT7XjPjD",
+     "dex": "raydium-clmm",
+     "q": "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL",
+     "label": "RAYCAT",
+     "mapped": true,
+     "w": 5853644,
+     "volume": 1190119,
+     "swaps": 140
+    },
+    {
+     "id": "6gpZ9JkLoYvpA5cwdyPZFsDw6tkbPyyXM5FqRqHxMCny",
+     "dex": "raydium",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "mapped": true,
+     "w": 10566080,
+     "volume": 255186,
+     "swaps": 443
+    },
+    {
+     "id": "7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1097520,
+     "volume": 2281357,
+     "swaps": 6600
+    },
+    {
+     "id": "5tho4By9RsqTF1rbm9Akiepik3kZBT7ffUzGg8bL1mD",
+     "dex": "raydium",
+     "q": "poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk",
+     "label": "POLIS",
+     "mapped": true,
+     "w": 5682448,
+     "volume": 405736,
+     "swaps": 451
+    },
+    {
+     "id": "F73euqPynBwrgcZn3fNSEneSnYasDQohPM5aZazW9hp2",
+     "dex": "raydium",
+     "q": "ATLASXmbPQxBUYbxPsV97usA3fPQYEqzQBUHgiFCUsXx",
+     "label": "ATLAS",
+     "mapped": true,
+     "w": 8263846,
+     "volume": 277883,
+     "swaps": 450
+    },
+    {
+     "id": "EyDgEU9BdG7m6ZK4bYERxbN4NCJ129WzPtv23dBkfsLg",
+     "dex": "raydium",
+     "q": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "label": "SAMO",
+     "mapped": true,
+     "w": 3270433,
+     "volume": 516523,
+     "swaps": 513
+    },
+    {
+     "id": "4iUfim7a3ByE9tK3kBbsv14X1Mn26RHqedb2wXURHsj5",
+     "dex": "raydium-clmm",
+     "q": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+     "label": "ORCA",
+     "mapped": true,
+     "w": 2554581,
+     "volume": 517251,
+     "swaps": 453
+    },
+    {
+     "id": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+     "dex": "raydium-clmm",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "mapped": true,
+     "w": 1325626,
+     "volume": 566191,
+     "swaps": 945
+    },
+    {
+     "id": "HS245zT4sjkzrhzqiNDr1WWpqbd9FDisiU61sUsf8MnV",
+     "dex": "raydium-clmm",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 3622244,
+     "volume": 174614,
+     "swaps": 1084
+    },
+    {
+     "id": "GaqgfieVmnmY4ZsZHHA6L5RSVzCGL3sKx4UgHBaYNy8m",
+     "dex": "raydium",
+     "q": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+     "label": "SRM",
+     "mapped": true,
+     "w": 4322546,
+     "volume": 60822,
+     "swaps": 293
+    },
+    {
+     "id": "2ntusSb3dL7LBuTys6wG9pAyB3hWvaei1oa2MucX3Pct",
+     "dex": "orca",
+     "q": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+     "label": "ORCA",
+     "mapped": true,
+     "w": 1024679,
+     "volume": 128590,
+     "swaps": 274
+    },
+    {
+     "id": "6kmMMacvoCKBkBrqssLEdFuEZu2wqtLdNQxh9VjtzfwT",
+     "dex": "raydium",
+     "q": "kinXdEcpDQeHPEuQnqmUgtYykqKGVFq6CeVX5iAHJq6",
+     "label": "KIN",
+     "mapped": true,
+     "w": 2182654,
+     "volume": 51955,
+     "swaps": 223
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:50:16.000Z",
+    "sha256": "5bf4a92d2cbc99288a345261c7693b2c5221d5e7c234e61291e20fab3fb06c89"
+   }
+  },
+  {
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "id": "bonk",
+   "s": "BONK",
+   "name": "Bonk",
+   "p": [
+    {
+     "id": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 18194425,
+     "volume": 9299956,
+     "swaps": 7092
+    },
+    {
+     "id": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 15615800,
+     "volume": 8263445,
+     "swaps": 905
+    },
+    {
+     "id": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 5726675,
+     "volume": 3088669,
+     "swaps": 1753
+    },
+    {
+     "id": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 4524436,
+     "volume": 359918,
+     "swaps": 478
+    },
+    {
+     "id": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3021729,
+     "volume": 327129,
+     "swaps": 56
+    },
+    {
+     "id": "GtKKKs3yaPdHbQd2aZS4SfWhy8zQ988BJGnKNndLxYsN",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1876235,
+     "volume": 164354,
+     "swaps": 394
+    },
+    {
+     "id": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 7838286,
+     "volume": 37079,
+     "swaps": 119
+    },
+    {
+     "id": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 2996494,
+     "volume": 80695,
+     "swaps": 387
+    },
+    {
+     "id": "6oFWm7KPLfxnwMb3z5xwBoXNSPP3JJyirAPqPSiVcnsp",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 390879,
+     "volume": 513175,
+     "swaps": 1677
+    },
+    {
+     "id": "G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+     "dex": "raydium",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1904705,
+     "volume": 93047,
+     "swaps": 454
+    },
+    {
+     "id": "9ucgk73G6sxrLv1eRZ6AwDSzxhb9FMXSdecihFzDfZ8W",
+     "dex": "letsbonk-fun",
+     "q": "FZmgtaNqWdkYmv77RPzSFjS1MPvnLGrULkaQUtZfbonk",
+     "label": "FZmgt…",
+     "mapped": false,
+     "w": 208932,
+     "volume": 481819,
+     "swaps": 90
+    },
+    {
+     "id": "J5oeFQS11fWvZiqYPmx5oZGhcwMThe5dgcZ5GTM7kY9m",
+     "dex": "letsbonk-fun",
+     "q": "F8YZYjWyU5wRHJaBqCwupKECV7hv85q5LbxsHJYjbonk",
+     "label": "F8YZY…",
+     "mapped": false,
+     "w": 207396,
+     "volume": 329539,
+     "swaps": 65
+    },
+    {
+     "id": "278P6iwdEeX5tUFMGxmi2tii3EAho4iHzfiroKLKCQKj",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1225213,
+     "volume": 39676,
+     "swaps": 264
+    },
+    {
+     "id": "7eexH14UjhNxJe6zTT3f1Vb1E8iACsBMVaWheDEmxdT2",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 494920,
+     "volume": 94095,
+     "swaps": 147
+    },
+    {
+     "id": "HVNwzt7Pxfu76KHCMQPTLuTCLTm6WnQ1esLv4eizseSv",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1060765,
+     "volume": 34413,
+     "swaps": 328
+    },
+    {
+     "id": "FLjduG53HF2T9WuJLsZuwJKAVm8Gs91h3NqkGb1dy6gi",
+     "dex": "raydium",
+     "q": "8T2nkC9HQkgd2yjxc7Yn1LAietmXyZKbv1vR4FXDbonk",
+     "label": "8T2nk…",
+     "mapped": false,
+     "w": 786320,
+     "volume": 45912,
+     "swaps": 131
+    },
+    {
+     "id": "EzvKzLZdquFeFYV6vQovKpaDnQAubwaFCh58QuYvwYnH",
+     "dex": "letsbonk-fun",
+     "q": "Ejkk47nsEXWPumUDjSFkTz6hz6cxavAtKqk6Tvazbonk",
+     "label": "Ejkk4…",
+     "mapped": false,
+     "w": 215326,
+     "volume": 100908,
+     "swaps": 12
+    },
+    {
+     "id": "N4xy6PT672fPyA969nQy7jTQ17AsMZ1jrbgm8ZvRKYK",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 596757,
+     "volume": 29143,
+     "swaps": 313
+    },
+    {
+     "id": "9gmjKZ6cmMyBVa7ZfzGNEgf62K1B9G46yTY8ysBbuAHw",
+     "dex": "letsbonk-fun",
+     "q": "LzJnLXsE5p56Q6CeQkBEUFuo6EQhKDGH6jbXZy4bonk",
+     "label": "LzJnL…",
+     "mapped": false,
+     "w": 161761,
+     "volume": 89488,
+     "swaps": 19
+    },
+    {
+     "id": "GXL9Ttw9jnq5GJhojqmT2W56k8mAtQqDiV3fuhtny1bQ",
+     "dex": "meteora",
+     "q": "6W8FHYE6jnw1dktabRRiZpQRQFPSFhTeLczdvBNPzVeo",
+     "label": "6W8FH…",
+     "mapped": false,
+     "w": 327378,
+     "volume": 34517,
+     "swaps": 83
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:50:21.000Z",
+    "sha256": "7b50e196b195711476ecdc2c631c47c5f4dba78b8d88bcf6056e256c688f1843"
+   }
+  },
+  {
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "id": "jito-staked-sol",
+   "s": "JITOSOL",
+   "name": "Jito Staked SOL",
+   "p": [
+    {
+     "id": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 279862908,
+     "volume": 503340637,
+     "swaps": 2868
+    },
+    {
+     "id": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 92923481,
+     "volume": 133332075,
+     "swaps": 1339
+    },
+    {
+     "id": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 146012727,
+     "volume": 77591228,
+     "swaps": 657
+    },
+    {
+     "id": "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 55050547,
+     "volume": 89341144,
+     "swaps": 530
+    },
+    {
+     "id": "5hWJUNTtEtKmKgDXpthJXXRRmJrz5vJ7uJzrUNVdrwLg",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 19053373,
+     "volume": 23619018,
+     "swaps": 8691
+    },
+    {
+     "id": "BM4rn7ES2JEo2BXLh62etYRHCk137NhLVsZ8Uhr91d9p",
+     "dex": "orca",
+     "q": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
+     "label": "HYUSD",
+     "mapped": true,
+     "w": 8183639,
+     "volume": 53535103,
+     "swaps": 5996
+    },
+    {
+     "id": "Etb72AHGeCAcD72s3PVtzdQGnkYNd2ny4ULb6YgKi58",
+     "dex": "jup-lend-amm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 37912124,
+     "volume": 9313150,
+     "swaps": 770
+    },
+    {
+     "id": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+     "dex": "orca",
+     "q": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+     "label": "JTO",
+     "mapped": true,
+     "w": 44849415,
+     "volume": 7452888,
+     "swaps": 1003
+    },
+    {
+     "id": "5cvcHrD2uh2CXhmZnMHsTVWJW1qtyikVaN3MCJNaCKMh",
+     "dex": "meteora",
+     "q": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "label": "JUPSOL",
+     "mapped": true,
+     "w": 22427700,
+     "volume": 9474896,
+     "swaps": 192
+    },
+    {
+     "id": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+     "dex": "meteora",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "mapped": true,
+     "w": 29185729,
+     "volume": 6454780,
+     "swaps": 562
+    },
+    {
+     "id": "3eDLxhhkW95xpaBMdGuNTCaP8T1QCPYT3jbM9zZgV5qZ",
+     "dex": "meteora",
+     "q": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+     "label": "JLP",
+     "mapped": true,
+     "w": 10730081,
+     "volume": 7663217,
+     "swaps": 552
+    },
+    {
+     "id": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+     "dex": "orca",
+     "q": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+     "label": "KMNO",
+     "mapped": true,
+     "w": 10468912,
+     "volume": 3946994,
+     "swaps": 3783
+    },
+    {
+     "id": "8dxebMPEZjYJvE5JfC9iicZt9pkATBLW1PFgRHi5wGGv",
+     "dex": "orca",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "mapped": true,
+     "w": 6631652,
+     "volume": 3860538,
+     "swaps": 276
+    },
+    {
+     "id": "D2G7dVp1tSsxKx9hs4PLvG5nECszWLg5A1YzahmFx8Pp",
+     "dex": "orca",
+     "q": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "label": "JUPSOL",
+     "mapped": true,
+     "w": 4274539,
+     "volume": 5025848,
+     "swaps": 190
+    },
+    {
+     "id": "HZsTF6VHdQy2W6cfEEqqpoTFKocx7Ch5c4TnWucXkAYv",
+     "dex": "orca",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "mapped": true,
+     "w": 4123142,
+     "volume": 4991804,
+     "swaps": 3524
+    },
+    {
+     "id": "9K1R4DVYZjSH3JiegPfpWndp7RNjFzbtReQPHERoZar8",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3820541,
+     "volume": 1243734,
+     "swaps": 331
+    },
+    {
+     "id": "4MKCGZ9X9VYcFqkTTJhWBEVScw1EVPcW1SUrHx5TrPzK",
+     "dex": "orca",
+     "q": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+     "label": "ONYC",
+     "mapped": true,
+     "w": 1752552,
+     "volume": 1088050,
+     "swaps": 2355
+    },
+    {
+     "id": "6Qa4N6dvQYAh6oZk7dMhPqMaGHBaFP3XTVpVQQLVX4Lx",
+     "dex": "orca",
+     "q": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+     "label": "ETH",
+     "mapped": true,
+     "w": 2404522,
+     "volume": 668619,
+     "swaps": 480
+    },
+    {
+     "id": "4UVvSVdeth9mxpPe4nwwZseXPd2bqqDm4xVaJSve3DXw",
+     "dex": "orca",
+     "q": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+     "label": "JTO",
+     "mapped": true,
+     "w": 4317974,
+     "volume": 103201,
+     "swaps": 100
+    },
+    {
+     "id": "Fst56e9WtMH8ZDZpj5boWqrHrHZuJ2gmknNtsBSB39tK",
+     "dex": "meteora",
+     "q": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+     "label": "ORE",
+     "mapped": true,
+     "w": 5167813,
+     "volume": 66481,
+     "swaps": 35
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:50:26.000Z",
+    "sha256": "388beaaae459f4c8ff027504b5b89a07a3203757a5ddf6398e14f3b45e96b8b7"
+   }
+  },
+  {
+   "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+   "id": "jupiter-staked-sol",
+   "s": "JUPSOL",
+   "name": "Jupiter Staked SOL",
+   "p": [
+    {
+     "id": "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 16509057,
+     "volume": 61147246,
+     "swaps": 1402
+    },
+    {
+     "id": "H1tk6dsTZniLopJPnHnNQ4L2PDSp7he1vS7sTLeNLZMo",
+     "dex": "meteora",
+     "q": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+     "label": "INF",
+     "mapped": true,
+     "w": 17244873,
+     "volume": 14720711,
+     "swaps": 314
+    },
+    {
+     "id": "5cvcHrD2uh2CXhmZnMHsTVWJW1qtyikVaN3MCJNaCKMh",
+     "dex": "meteora",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 22427700,
+     "volume": 9474896,
+     "swaps": 192
+    },
+    {
+     "id": "2NjYrAWmiNE4dRRB8am4p8mWcvBDg22aGB9AfQoU9RRJ",
+     "dex": "orca",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "mapped": true,
+     "w": 13313053,
+     "volume": 5406138,
+     "swaps": 231
+    },
+    {
+     "id": "D2G7dVp1tSsxKx9hs4PLvG5nECszWLg5A1YzahmFx8Pp",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 4274539,
+     "volume": 5025848,
+     "swaps": 190
+    },
+    {
+     "id": "7E2VdM6xYRYsUxMsTcofCcwT3JMMfCnBoHaRnZ8z3mZW",
+     "dex": "meteora",
+     "q": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+     "label": "KMNO",
+     "mapped": true,
+     "w": 6736697,
+     "volume": 2145565,
+     "swaps": 264
+    },
+    {
+     "id": "bNcdL9Hy85c9qb4hRavAUFtJUiyRPh3u96jerFqZQq6",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 2490719,
+     "volume": 1071096,
+     "swaps": 216
+    },
+    {
+     "id": "HNEiXeGESQuBU3yGPBnpv4RoDoGWWAHJEq7zZvBi8z7G",
+     "dex": "meteora",
+     "q": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+     "label": "HSOL",
+     "mapped": true,
+     "w": 977424,
+     "volume": 210350,
+     "swaps": 140
+    },
+    {
+     "id": "7MAxiaoWkpsvJkKueMC4zCTVt7p5osMDtGxfCDZS488k",
+     "dex": "meteora",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "mapped": true,
+     "w": 209598,
+     "volume": 9421,
+     "swaps": 15
+    },
+    {
+     "id": "6sPVHSargYzXmzfFnpVdcqGBa4fthpqrLC4Zdh3jaF5w",
+     "dex": "orca",
+     "q": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+     "label": "INF",
+     "mapped": true,
+     "w": 27170,
+     "volume": 20920,
+     "swaps": 46
+    },
+    {
+     "id": "ERSStBTkAtDb6joZUuBtzcByHjePzXCAWmwotvjmsbhU",
+     "dex": "raydium",
+     "q": "HZNnmhAY6xfq2iKRyBTEvTVeoTYJzpkK8mfnfG8Ppump",
+     "label": "JMONEY",
+     "mapped": true,
+     "w": 240946,
+     "volume": 1244,
+     "swaps": 19
+    },
+    {
+     "id": "2c8t845Piebguzo4BoeAdhKc536L7QPDHy5UMf8MYcn1",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 179087,
+     "volume": 1023,
+     "swaps": 4
+    },
+    {
+     "id": "4wrfNtVoVk9mEEzrkcB1kURn3pweatUEHFqGSF8rLoV5",
+     "dex": "raydium-clmm",
+     "q": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+     "label": "SPX",
+     "mapped": true,
+     "w": 113881,
+     "volume": 931,
+     "swaps": 23
+    },
+    {
+     "id": "CNcWraWt9rRo8CfTTKz8y1qywHBU1wtqo7A7snpap6s2",
+     "dex": "raydium",
+     "q": "3f7wfg9yHLtGKvy75MmqsVT1ueTFoqyySQbusrX1YAQ4",
+     "label": "3f7wf…",
+     "mapped": false,
+     "w": 75091,
+     "volume": 684,
+     "swaps": 17
+    },
+    {
+     "id": "DrvVCM3xDXRsNj2zbeASywZgjztSZL3HNGzGbTs8UDBv",
+     "dex": "meteora",
+     "q": "6gx6Ph2ek73kF6EWDrG4GQ54pcLJB6CYpATuRyxKXumo",
+     "label": "6gx6P…",
+     "mapped": false,
+     "w": 63488,
+     "volume": 531,
+     "swaps": 22
+    },
+    {
+     "id": "BHekyLQE6gsGAKAwahoQf4ZuH6K3nMragjKUEFKjzhHy",
+     "dex": "meteora-damm-v2",
+     "q": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+     "label": "CBBTC",
+     "mapped": true,
+     "w": 94082,
+     "volume": 313,
+     "swaps": 8
+    },
+    {
+     "id": "bTnKHSTSDY49nKZpBfMuYpMDziodqvRQCNBMzKjJGhe",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 53773,
+     "volume": 296,
+     "swaps": 87
+    },
+    {
+     "id": "7RVbwb3TFwB4cZt5iuj6p4egAcp7XnhqETFyUCYMEgWF",
+     "dex": "raydium",
+     "q": "ACRLrCNdjoqcdfMWQTJefsjexEMWypKnHKeJCc7FeaLy",
+     "label": "ACRLr…",
+     "mapped": false,
+     "w": 34841,
+     "volume": 295,
+     "swaps": 15
+    },
+    {
+     "id": "42mxZPtddXXxbDzZ4FCEGztJQn6v3fm7oi85aYVHwXpt",
+     "dex": "orca",
+     "q": "DR2xcguUikbdtL1bxAvqr2KPi3ZWmv6zcUPaHxZH7Dih",
+     "label": "DR2xc…",
+     "mapped": false,
+     "w": 15612,
+     "volume": 152,
+     "swaps": 15
+    },
+    {
+     "id": "C8zD4ySX3vyEGkS9tHB6LjuohMiwVfpnDdMDDvAxhkkB",
+     "dex": "orca",
+     "q": "3JUj6ZdRreqNH5gkdL2dZWn477kB97NxdkqSv2GeXWG9",
+     "label": "3JUj6…",
+     "mapped": false,
+     "w": 5427,
+     "volume": 396,
+     "swaps": 67
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:50:42.000Z",
+    "sha256": "3782991a8b0023d8403f4c06f1391362d64885245beb1db1709cfe27b44fb0d2"
+   }
+  },
+  {
+   "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+   "id": "msol",
+   "s": "MSOL",
+   "name": "Marinade Staked SOL",
+   "p": [
+    {
+     "id": "8EzbUfvcRT1Q6RL462ekGkgqbxsPmwC5FMLQZhSPMjJ3",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 45043550,
+     "volume": 17077027,
+     "swaps": 5396
+    },
+    {
+     "id": "HcjZvfeSNJbNkfLD4eEcRBr96AD3w1GpmMppaeRZf7ur",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 96173114,
+     "volume": 2413319,
+     "swaps": 1710
+    },
+    {
+     "id": "AqJ5JYNb7ApkJwvbuXxPnTtKeuizjvC1s2fkp382y9LC",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 11256101,
+     "volume": 11027048,
+     "swaps": 6789
+    },
+    {
+     "id": "2NjYrAWmiNE4dRRB8am4p8mWcvBDg22aGB9AfQoU9RRJ",
+     "dex": "orca",
+     "q": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "label": "JUPSOL",
+     "mapped": true,
+     "w": 13313053,
+     "volume": 5406138,
+     "swaps": 231
+    },
+    {
+     "id": "8dxebMPEZjYJvE5JfC9iicZt9pkATBLW1PFgRHi5wGGv",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 6631652,
+     "volume": 3860538,
+     "swaps": 276
+    },
+    {
+     "id": "HZsTF6VHdQy2W6cfEEqqpoTFKocx7Ch5c4TnWucXkAYv",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 4123640,
+     "volume": 4996006,
+     "swaps": 3528
+    },
+    {
+     "id": "6gpZ9JkLoYvpA5cwdyPZFsDw6tkbPyyXM5FqRqHxMCny",
+     "dex": "raydium",
+     "q": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "label": "RAY",
+     "mapped": true,
+     "w": 10563347,
+     "volume": 255738,
+     "swaps": 444
+    },
+    {
+     "id": "ZfvDXXUhZDzDVsapffUyXHj9ByCoPjP4thL6YXcZ9ix",
+     "dex": "raydium",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 6824877,
+     "volume": 298509,
+     "swaps": 783
+    },
+    {
+     "id": "Hme4Jnqhdz2jAPUMnS7jGE5zv6Y1ynqrUEhmUAWkXmzn",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 6644602,
+     "volume": 236061,
+     "swaps": 607
+    },
+    {
+     "id": "BhuMVCzwFVZMSuc1kBbdcAnXwFg9p4HJp7A9ddwYjsaF",
+     "dex": "raydium",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 4153732,
+     "volume": 171915,
+     "swaps": 584
+    },
+    {
+     "id": "49tTgthTYLMPEqozZNyEQifqkGYxHqqDie9YxVczS3iB",
+     "dex": "orca",
+     "q": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+     "label": "ORCA",
+     "mapped": true,
+     "w": 4475732,
+     "volume": 123693,
+     "swaps": 224
+    },
+    {
+     "id": "AiMZS5U3JMvpdvsr1KeaMiS354Z1DeSg5XjA4yYRxtFf",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 4379643,
+     "volume": 121368,
+     "swaps": 479
+    },
+    {
+     "id": "HQcY5n2zP6rW74fyFEhWeBd3LnJpBcZechkvJpmdb8cx",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 11819220,
+     "volume": 40722,
+     "swaps": 477
+    },
+    {
+     "id": "Afofkb7JTc32rdpqiyc3RDmGF5s9N6W1ujcdYVfGZ5Je",
+     "dex": "orca",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 2343711,
+     "volume": 76777,
+     "swaps": 340
+    },
+    {
+     "id": "A71DQffTzgxBSzXjPL3tmf8XXTNtS5mR2D78Y8rmV2hk",
+     "dex": "orca",
+     "q": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+     "label": "ETH",
+     "mapped": true,
+     "w": 2915068,
+     "volume": 41235,
+     "swaps": 211
+    },
+    {
+     "id": "vjHagYsgZwG9icyFLHu2xWHWdtiS5gfeNzRhDcPt5xq",
+     "dex": "orca",
+     "q": "MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey",
+     "label": "MNDE",
+     "mapped": true,
+     "w": 3538096,
+     "volume": 33065,
+     "swaps": 60
+    },
+    {
+     "id": "2dBPJGLgNDZnzA32452zV2u6vensbo28dveBvecDg6X1",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 581084,
+     "volume": 41766,
+     "swaps": 200
+    },
+    {
+     "id": "BdrMFJ9QsyP9ESjXbsntqDK73tCFH5tn3sc2u46QYskU",
+     "dex": "raydium-clmm",
+     "q": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+     "label": "FARTCOIN",
+     "mapped": true,
+     "w": 790242,
+     "volume": 20254,
+     "swaps": 114
+    },
+    {
+     "id": "8DRw5wQE1pyg6RB1UwypGNFgb2Pzp2hpyDDNwo76Lcc8",
+     "dex": "orca",
+     "q": "9n4nbM75f5Ui33ZbPYXn59EwSgE8CGsHtAeTH5YFeJ9E",
+     "label": "SOBTC",
+     "mapped": true,
+     "w": 381937,
+     "volume": 36601,
+     "swaps": 104
+    },
+    {
+     "id": "7A1R3L7AxcxuZHMJjFgskKGeBR5Rwst3Ai5bv5uAWZFG",
+     "dex": "orca",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 413546,
+     "volume": 15488,
+     "swaps": 237
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:51:18.000Z",
+    "sha256": "ee2750aee7e6fdc9d0ab9cc0a586eb37674c987de536c6640097941daa851020"
+   }
+  },
+  {
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "id": "jito-governance-token",
+   "s": "JTO",
+   "name": "Jito",
+   "p": [
+    {
+     "id": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 44849415,
+     "volume": 7452888,
+     "swaps": 1003
+    },
+    {
+     "id": "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 10470091,
+     "volume": 885361,
+     "swaps": 2237
+    },
+    {
+     "id": "4UVvSVdeth9mxpPe4nwwZseXPd2bqqDm4xVaJSve3DXw",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 4317974,
+     "volume": 103201,
+     "swaps": 100
+    },
+    {
+     "id": "93MjUKNKxazKmgS3GBX2Gj2BttEjJUyi7NYeyDHdHSc2",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1457973,
+     "volume": 89847,
+     "swaps": 120
+    },
+    {
+     "id": "JVoPtWWDsRcLvQosu5fWc2CaNF6jEtJzbxdPtcEuvZo",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1132841,
+     "volume": 96269,
+     "swaps": 406
+    },
+    {
+     "id": "J8a3ZKcDZA8HSinuCyjJggU8hnDgwkZKmwH8qDZ9nUcY",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 495986,
+     "volume": 47256,
+     "swaps": 282
+    },
+    {
+     "id": "GZcP3ANuTD15ZrYaF1RacomBKXVCCKvXYyWVDaEDqkKi",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 405004,
+     "volume": 43652,
+     "swaps": 112
+    },
+    {
+     "id": "2yj97NjjM49WtbVy9fcExm3KQwa3JgAmrzew3Yg2xtHA",
+     "dex": "orca",
+     "q": "5AYico85btxsizXgoYVKeWSubCEKKhKRiP4Ugmxcu1jm",
+     "label": "5AYic…",
+     "mapped": false,
+     "w": 708610,
+     "volume": 6146,
+     "swaps": 104
+    },
+    {
+     "id": "HaQvS9tCTJoSc9Tp3TbgwM183TMKYjq8obxNNdeB6UD2",
+     "dex": "raydium",
+     "q": "Fhxcx7cHmhDkfwziHyCwN8vQRvEFRK3zezokaE8gL5q7",
+     "label": "Fhxcx…",
+     "mapped": false,
+     "w": 398439,
+     "volume": 10372,
+     "swaps": 2
+    },
+    {
+     "id": "Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+     "dex": "orca",
+     "q": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+     "label": "PYTH",
+     "mapped": true,
+     "w": 932432,
+     "volume": 3341,
+     "swaps": 55
+    },
+    {
+     "id": "G3rceWMaDfkaekf2VL7BtKEY4YiujjiM5J1nKCMzMEBG",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 120175,
+     "volume": 22486,
+     "swaps": 297
+    },
+    {
+     "id": "AwBhvNXf5X5hNbC1jAqrJ7Stx5xLuG97xDjJ9PNy1h65",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 140375,
+     "volume": 9339,
+     "swaps": 367
+    },
+    {
+     "id": "J9mZ7bACwmutrVq5DgcAjMVFiq4AyMDq5DjwGBgNFtai",
+     "dex": "meteora",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 1261630,
+     "volume": 983,
+     "swaps": 2
+    },
+    {
+     "id": "DbiXsoQKk3JpY5QHrWzWuJr1BfFiFZYZBp97KutEm6sM",
+     "dex": "orca",
+     "q": "FKU35pM9FujrBMkMDXM7QpZ1Xxcfodw64S1rcvY92mCq",
+     "label": "FKU35…",
+     "mapped": false,
+     "w": 76007,
+     "volume": 8772,
+     "swaps": 206
+    },
+    {
+     "id": "GK7Tpdb3q36qG42zsXFur7Me2GeghGPUzmK2bzpywZLT",
+     "dex": "orca",
+     "q": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+     "label": "PYTH",
+     "mapped": true,
+     "w": 145449,
+     "volume": 1320,
+     "swaps": 35
+    },
+    {
+     "id": "7ojPW1fd2ta84A6twN16c2H4EVaJ9NEBgzXxnqWPYjby",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 70283,
+     "volume": 2472,
+     "swaps": 96
+    },
+    {
+     "id": "7Skeh8LqY9pEzi5FTHG4dK2isLYw94Jge5AMLnpNEx8D",
+     "dex": "orca",
+     "q": "B712zUtuvAq9UkQ4uPeXsXQKRQfQ6M5G1X9c18ZQJgEe",
+     "label": "B712z…",
+     "mapped": false,
+     "w": 43285,
+     "volume": 2883,
+     "swaps": 66
+    },
+    {
+     "id": "Fo7fFrgRfWGmKZpTaXBZt1K5rr93ZRMAon1TYTox3itG",
+     "dex": "orca",
+     "q": "8ZZanFyAvTnHu7tarkmpSQ7koAjf5XWfhKs49FjZCSNm",
+     "label": "8ZZan…",
+     "mapped": false,
+     "w": 55883,
+     "volume": 2065,
+     "swaps": 58
+    },
+    {
+     "id": "2x6oDcyFpWqogTMxbbTAHHMqAsefFdApDdpiTJbgzPHQ",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 77737,
+     "volume": 1077,
+     "swaps": 59
+    },
+    {
+     "id": "BjdtEjiPvvcWyBGE2RhHyTkF9qgPnGDZVBhkmvyWoiMM",
+     "dex": "raydium",
+     "q": "G4PZQ4tTMjeNQfrSyMUMXN919NTeKA8hXUEzjRmr9btr",
+     "label": "G4PZQ…",
+     "mapped": false,
+     "w": 179621,
+     "volume": 457,
+     "swaps": 1
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:51:23.000Z",
+    "sha256": "415af2399f7bbdda98573e9ea872f63f39efedb9fdd00b29f95c53fc3f783e8a"
+   }
+  },
+  {
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "id": "pump-fun",
+   "s": "PUMP",
+   "name": "Pump.fun",
+   "p": [
+    {
+     "id": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+     "dex": "pumpswap",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1740610470,
+     "volume": 117460574,
+     "swaps": 5224
+    },
+    {
+     "id": "BofA2ViUSudPBTUms2KRuG6AHNeMawjNfwqTJDgx5BKW",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 184831998,
+     "volume": 108009479,
+     "swaps": 10007
+    },
+    {
+     "id": "45ssPkUQs1ssbeDqxD2mZrMdJYAXF7GyQyhS5xDXuWC5",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 35605821,
+     "volume": 83227816,
+     "swaps": 8510
+    },
+    {
+     "id": "HbjYfcWZBjCBYTJpZkLGxqArVmZVu3mQcRudb6Wg1sVh",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 96135864,
+     "volume": 19381831,
+     "swaps": 692
+    },
+    {
+     "id": "HyKbc1vUxNL9xJC2Q44qdGiuKC1Ey95KNdokfHivrFnZ",
+     "dex": "humidifi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 4132457,
+     "volume": 160024715,
+     "swaps": 9122
+    },
+    {
+     "id": "2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 24376570,
+     "volume": 21655051,
+     "swaps": 1987
+    },
+    {
+     "id": "HmgoG6HhVen7T9YkeTWGjSFgSC5UjR9gfyVMUzSTstGh",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 5277695,
+     "volume": 84361782,
+     "swaps": 7060
+    },
+    {
+     "id": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
+     "dex": "pumpswap",
+     "q": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+     "label": "BATON",
+     "mapped": true,
+     "w": 27398906,
+     "volume": 4740573,
+     "swaps": 332
+    },
+    {
+     "id": "9SMp4yLKGtW9TnLimfVPkDARsyNSfJw43WMke4r7KoZj",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 75193295,
+     "volume": 1641323,
+     "swaps": 581
+    },
+    {
+     "id": "4AFAkCSkSNmra64irggEFd8ZtF4WCtFe51qVaFFNBL2D",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 12443965,
+     "volume": 4931138,
+     "swaps": 2288
+    },
+    {
+     "id": "5YPxToTobawvkbn5rkWKYDhZqHf5v6LAtRLNPGiq6U2A",
+     "dex": "pancakeswap-v3-solana",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 2218224,
+     "volume": 25907144,
+     "swaps": 22093
+    },
+    {
+     "id": "CZteCfBNqcGfiv5QWtJSnMPr5eqvp85ZMML93UkMTXaN",
+     "dex": "pumpswap",
+     "q": "2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump",
+     "label": "2uin5…",
+     "mapped": false,
+     "w": 2556175,
+     "volume": 14366534,
+     "swaps": 3019
+    },
+    {
+     "id": "88LoXa6pK8RjStugRxTwz3scTHMc986y7xE1DLNbwfPy",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 17630757,
+     "volume": 1999968,
+     "swaps": 147
+    },
+    {
+     "id": "CdVz2LaiaoYm6SyDWs6yHfX7XhTF98qPYJmJESUhRSk9",
+     "dex": "pumpswap",
+     "q": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD",
+     "label": "3mrGG…",
+     "mapped": false,
+     "w": 873091,
+     "volume": 29886851,
+     "swaps": 7199
+    },
+    {
+     "id": "2Jm4k7P8v9jaxAmyubgukqmnHuytQm9VAVV8bnVEmzg2",
+     "dex": "pump-fun",
+     "q": "FiRev3PGspbbTnSXbcZx2bkuYcQkVUoW7LTbTiWbwPL7",
+     "label": "FiRev…",
+     "mapped": false,
+     "w": 659291,
+     "volume": 14201408,
+     "swaps": 4216
+    },
+    {
+     "id": "D28e3RaiEgBVVdU7xAmLa2K31buDa2pWiKeuhQJ4Aa4S",
+     "dex": "pump-fun",
+     "q": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump",
+     "label": "9dUhb…",
+     "mapped": false,
+     "w": 782448,
+     "volume": 7189996,
+     "swaps": 1910
+    },
+    {
+     "id": "BNutVUT5nywxJAFM14H9TcJgfXw7kWpQoybURtAwrAcK",
+     "dex": "meteora-dlmm-pro",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 122935,
+     "volume": 44348101,
+     "swaps": 26964
+    },
+    {
+     "id": "EtPcWELeHvrwaUwESUJTtvSAtmJS4DRbqtzMcY82s58J",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3736942,
+     "volume": 1458676,
+     "swaps": 198
+    },
+    {
+     "id": "H8T2KS1EmNS5HUgPgqyjo4Fi3HQcWBdXpgF9xVWpiCGY",
+     "dex": "pumpswap",
+     "q": "6F1V9DYVJkgFMHAF1zx3fHpPRz3pTRLQvf7ds7Wbpump",
+     "label": "6F1V9…",
+     "mapped": false,
+     "w": 314755,
+     "volume": 12274043,
+     "swaps": 4070
+    },
+    {
+     "id": "Dwgaka8QiSkFQ3bGXhZpmncM63DwhjK5zzQRiqt9WA8K",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 44193114,
+     "volume": 77437,
+     "swaps": 611
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:51:28.000Z",
+    "sha256": "df76d7567871535497d9245996e21f54c321c4765d2ae8e5aecfc1eff1b08ad2"
+   }
+  },
+  {
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "id": "dogwifcoin",
+   "s": "WIF",
+   "name": "dogwifhat",
+   "p": [
+    {
+     "id": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 322917779,
+     "volume": 20016514,
+     "swaps": 1731
+    },
+    {
+     "id": "D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 8117350,
+     "volume": 6828298,
+     "swaps": 7313
+    },
+    {
+     "id": "6YxMPqMWHVq6NNdfH2cgJFWjK6fwa5KUbixgszauenbP",
+     "dex": "raydium",
+     "q": "6JrR1iqPdinYTNvNPWTR2P7e2wSJ1rwdsrKGyhnzjUVr",
+     "label": "WIFOUT",
+     "mapped": true,
+     "w": 1839899,
+     "volume": 19781,
+     "swaps": 12
+    },
+    {
+     "id": "CN8M75cH57DuZNzW5wSUpTXtMrSfXBFScJoQxVCgAXes",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 673180,
+     "volume": 44514,
+     "swaps": 547
+    },
+    {
+     "id": "6qgyDW4fHvpTAmfNZvPAuETEbVwRKFVAuuHfNzvEmPkY",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1052169,
+     "volume": 22194,
+     "swaps": 114
+    },
+    {
+     "id": "9DiWkYmtqEpMD6JwpZDuhoNCnaSZKY4vycmYCZCfbZJ9",
+     "dex": "pump-fun",
+     "q": "A2KtQMVV85BxuBDQvCuNqMCmaiYYzrDft2K4P23vyoG7",
+     "label": "A2KtQ…",
+     "mapped": false,
+     "w": 268842,
+     "volume": 54431,
+     "swaps": 2
+    },
+    {
+     "id": "A6cVoMU1Z7oRi9R774QarVxHUmHPQkxQfYVFGNQuAx2b",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 240724,
+     "volume": 36247,
+     "swaps": 324
+    },
+    {
+     "id": "5rxahS44QWDXbCvUvTvNyvSdS3NMTi6XEGnULEfQ1Xd4",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1045598,
+     "volume": 5131,
+     "swaps": 13
+    },
+    {
+     "id": "AishPhdJXUHpo3zg2gt5AVfdUg3MPmf8DV8FButvbRJ6",
+     "dex": "orca",
+     "q": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+     "label": "POPCAT",
+     "mapped": true,
+     "w": 192432,
+     "volume": 24900,
+     "swaps": 230
+    },
+    {
+     "id": "2os1rZFfN3qkr9WyGNXjCKLZ3i4RDGeqjMbRsp72gyia",
+     "dex": "pump-fun",
+     "q": "5R1TyMiXyjh6vMq3f246RC3Qc5p4hT86znJHkzB7pump",
+     "label": "5R1Ty…",
+     "mapped": false,
+     "w": 232141,
+     "volume": 12303,
+     "swaps": 5
+    },
+    {
+     "id": "2h4mDzFMMsniycsTiPuTfif1FjPwXrjYVcDEpKmoGEMV",
+     "dex": "pump-fun",
+     "q": "7vjVnrPnCtjCsswF5CLPJAPychgR4pvGxKnu7Vj7pump",
+     "label": "7vjVn…",
+     "mapped": false,
+     "w": 245399,
+     "volume": 9079,
+     "swaps": 4
+    },
+    {
+     "id": "56Ekyu6uBpTna3LR2qkjHjNbDNkCLWK2Lt3uWh7J2R8Z",
+     "dex": "orca",
+     "q": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+     "label": "BONK",
+     "mapped": true,
+     "w": 155698,
+     "volume": 13285,
+     "swaps": 303
+    },
+    {
+     "id": "4mMDQ5kG9fFrBSQeedErsUoTBhY5KKnsKWGvenXRTwSy",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 183046,
+     "volume": 10253,
+     "swaps": 83
+    },
+    {
+     "id": "D8mqR699iGyKicBWj68bL8D3CX6dNR7Qtah3yGkyPnGz",
+     "dex": "pump-fun",
+     "q": "FtdvWp5p3NAb8NaizDsbkvVmmhoYBvVWXjsj8KaWpump",
+     "label": "FtdvW…",
+     "mapped": false,
+     "w": 242193,
+     "volume": 7396,
+     "swaps": 3
+    },
+    {
+     "id": "58oVxJHmvQoxL2GTCP9JrAYQt3PLJ8ApQwkZcjgmmSco",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 288731,
+     "volume": 5518,
+     "swaps": 87
+    },
+    {
+     "id": "8Ve9KtGNtLRxCQNAVfkHEP5GRZHjdj6BjB1RQFZewG6V",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 368081,
+     "volume": 4104,
+     "swaps": 30
+    },
+    {
+     "id": "AHHyKvih6HEwSXyp4955CKKfcxd2kCS2dZSJyRPUbMQL",
+     "dex": "raydium-clmm",
+     "q": "9NcUwy9JVekfsY4UA62ZaTprn4TDnJZwp5B6vMAAtkzt",
+     "label": "9NcUw…",
+     "mapped": false,
+     "w": 99302,
+     "volume": 10598,
+     "swaps": 126
+    },
+    {
+     "id": "FiPv5JSMvzYHWVtShPcUj9C9oAN4BFrBy1yFzHo2f1M",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM…",
+     "mapped": false,
+     "w": 263498,
+     "volume": 1942,
+     "swaps": 26
+    },
+    {
+     "id": "BWB9XA6Gic4iAsaQjX8ssszHLBX8CGurVm4sGWZa2nwb",
+     "dex": "orca",
+     "q": "6D7NaB2xsLd7cauWu1wKk6KBsJohJmP2qZH9GEfVi5Ui",
+     "label": "SC",
+     "mapped": true,
+     "w": 206828,
+     "volume": 1292,
+     "swaps": 33
+    },
+    {
+     "id": "39deGQ4Ucue7tGXRDRHvRLz8zZQ6tu7QFkKq5UYiDQ9N",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 121860,
+     "volume": 1953,
+     "swaps": 4
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:51:43.000Z",
+    "sha256": "a880e3b4a4274f7a6203d7a880b502b769d462b01697a8371545a3642e0f6be3"
+   }
+  },
+  {
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "id": "official-trump",
+   "s": "TRUMP",
+   "name": "Official Trump",
+   "p": [
+    {
+     "id": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 310982748,
+     "volume": 91795146,
+     "swaps": 3532
+    },
+    {
+     "id": "CRoTdDUM3NJGbuvB7Vr9rhmRxnSswMjnTLC1ANjhwsdq",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 44877486,
+     "volume": 11810486,
+     "swaps": 3953
+    },
+    {
+     "id": "5WrgXzWiz93g4L5XBmr3ggMybW5gfL7drNAKoQMgpDHc",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 57536524,
+     "volume": 8939106,
+     "swaps": 2279
+    },
+    {
+     "id": "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 9578287,
+     "volume": 19571585,
+     "swaps": 9902
+    },
+    {
+     "id": "AQN7UkKYSnaZns61dVW2Q6hQmm7WiFSAyjBon6FVwhGf",
+     "dex": "pumpswap",
+     "q": "2bCCHQadi4QeHWPKG3w13siCyWWQPgkFtniouTqVpump",
+     "label": "2bCCH…",
+     "mapped": false,
+     "w": 2518246,
+     "volume": 560532,
+     "swaps": 280
+    },
+    {
+     "id": "AkM2Ua4ZJwkcjQ3dKiV2wMeiK1b1a9TaUXoWjf3c94Wr",
+     "dex": "raydium",
+     "q": "TVvnJTedD3WgAPede2xUmRjweJqNdhCEgyjtKv3rCq4",
+     "label": "SHEEPLE",
+     "mapped": true,
+     "w": 2106289,
+     "volume": 136270,
+     "swaps": 58
+    },
+    {
+     "id": "A27fJK6bRc3mRMohDfCSiinQP14btBoCy7vyFLSAQjcg",
+     "dex": "pump-fun",
+     "q": "5qZLc7sA5GXFGc1VY3apQmFPAnZj8iRagviUph9mpump",
+     "label": "5qZLc…",
+     "mapped": false,
+     "w": 246485,
+     "volume": 469128,
+     "swaps": 120
+    },
+    {
+     "id": "5NMwmvKzocaN974Xsnb6CF2phkkiSNpMqEjconkjPj6i",
+     "dex": "pump-fun",
+     "q": "CXHwAnaqG4gSP6DQ51k9ug77i7NkxXjWrooVtqEHpump",
+     "label": "CXHwA…",
+     "mapped": false,
+     "w": 254356,
+     "volume": 421378,
+     "swaps": 71
+    },
+    {
+     "id": "5uDWYDkFRsp4vXNHW4AgnftwCDA6Bs4d19hoEMxA1Z1A",
+     "dex": "pump-fun",
+     "q": "Fy46Zf58PsUiZ8VonaA945nUhum6EdVuMjmLZCDbpump",
+     "label": "Fy46Z…",
+     "mapped": false,
+     "w": 246777,
+     "volume": 264639,
+     "swaps": 73
+    },
+    {
+     "id": "B2vCEWgsyWVJjt2kQ7MTCXX3q8BkLe4dMhQEAvyoKG8Z",
+     "dex": "pump-fun",
+     "q": "97JumbJDuQ6X2yrZTyjXwYj5Z1x9uW7xNHhReUNupump",
+     "label": "97Jum…",
+     "mapped": false,
+     "w": 243669,
+     "volume": 91354,
+     "swaps": 15
+    },
+    {
+     "id": "6nD6d8gG17wakW6Wu5URktBZQp3uxp5orgPa576QXigJ",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 744961,
+     "volume": 20214,
+     "swaps": 493
+    },
+    {
+     "id": "4CTUHtiHrPHFT4Zc1qNScrposmM7xfupU7EVDWCR7PZw",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1490828,
+     "volume": 8009,
+     "swaps": 9
+    },
+    {
+     "id": "FEpyM7rgvTWRBvCvWL9K5qe4rEvonrwe3qrz6nB1BSeD",
+     "dex": "pump-fun",
+     "q": "36cShhibiG1DvizhnezPCzavmo1SvXLkjbLiy27Xpump",
+     "label": "36cSh…",
+     "mapped": false,
+     "w": 249617,
+     "volume": 42950,
+     "swaps": 46
+    },
+    {
+     "id": "6cZThkjuZ7xGRHfzFADqS9hTuDEDmoKpCTXUZA2C9Rwb",
+     "dex": "meteora-dbc",
+     "q": "DqfJUDuTtJ77F53trcgaxUE3cCuakCoaPweuhRriGtrd",
+     "label": "DqfJU…",
+     "mapped": false,
+     "w": 193697,
+     "volume": 37567,
+     "swaps": 18
+    },
+    {
+     "id": "FRaoiiheCJuSjQmu6yYStZS2AUqZgWwgmrYcNYLst3CQ",
+     "dex": "pump-fun",
+     "q": "FJm38btXsi9TmeT7TNhZK12i4mgZfi61JDfcgdnPpump",
+     "label": "FJm38…",
+     "mapped": false,
+     "w": 231107,
+     "volume": 29592,
+     "swaps": 2
+    },
+    {
+     "id": "2AqCHmNjmni2kMbrwc3FUY6aakEdsBitHtPsr42XaBbz",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM…",
+     "mapped": false,
+     "w": 572228,
+     "volume": 11303,
+     "swaps": 89
+    },
+    {
+     "id": "2XpHThozZLMtfGkvumvrrWXwGXzrwu6zqfPsDvahBgnf",
+     "dex": "pumpswap",
+     "q": "FS8ZSohYyG5tNm1ZAHzpvRgK2tJsCLSCDYX4xigNpump",
+     "label": "FS8ZS…",
+     "mapped": false,
+     "w": 353602,
+     "volume": 17666,
+     "swaps": 28
+    },
+    {
+     "id": "6KX9iiLFBcwfjq3uMqeeMukaMZt5rQYTsbZZTnxbzsz6",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 235909,
+     "volume": 25555,
+     "swaps": 565
+    },
+    {
+     "id": "FvFNaU5c8GKJ4fwacNspTk5AvV2GHtw7V1hy53PUSasP",
+     "dex": "pump-fun",
+     "q": "ESeC28d2Cp4zEmHwQD4Ac1p7csampmM9HNAWsRGHpump",
+     "label": "ESeC2…",
+     "mapped": false,
+     "w": 222955,
+     "volume": 24597,
+     "swaps": 5
+    },
+    {
+     "id": "CsVe97sDiaXkVfVjiwyYp4zKZXD7TckaRcLVgqbFuUay",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 611156,
+     "volume": 8154,
+     "swaps": 74
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:51:59.000Z",
+    "sha256": "c7309dcd847a5fafae99c07757d95bd394aad3be0bafbb5bf98bf2e3e52454c2"
+   }
+  },
+  {
+   "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "id": "pudgy-penguins",
+   "s": "PENGU",
+   "name": "Pudgy Penguins",
+   "p": [
+    {
+     "id": "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 176568582,
+     "volume": 10654811,
+     "swaps": 1124
+    },
+    {
+     "id": "9qKxzRejsV6Bp2zkefXWCbGvg61c3hHei7ShXJ4FythA",
+     "dex": "pumpswap",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 69628878,
+     "volume": 2973748,
+     "swaps": 905
+    },
+    {
+     "id": "2866MvCKPGz9LdnPcmPueoV3mA2Ac1ceEQ8Xqb9VNefu",
+     "dex": "humidifi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 20942778,
+     "volume": 9575799,
+     "swaps": 800
+    },
+    {
+     "id": "D4J77RpC5k8Nkh6h8bUw2CJBJrykSRqMuNz49f2Fbx3a",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1328343,
+     "volume": 21200585,
+     "swaps": 3442
+    },
+    {
+     "id": "DdMA1cHcHEqYfttc1z1sJEY978CcU1pyjNuTWTNmdvzU",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 130078080,
+     "volume": 83338,
+     "swaps": 192
+    },
+    {
+     "id": "A3N64gxHQL8b2cQ75JM3nVqoRFYWmntaEUFfDmhYe1Nv",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3370373,
+     "volume": 484398,
+     "swaps": 332
+    },
+    {
+     "id": "ByKfqBGyHQj1hmEUouXfueLJEU1SHdJz3uMtd1yXGunS",
+     "dex": "raydium",
+     "q": "7MCgYMzq3fov6oERdtTMAYbN2U9LZrrSYS1MBhjixZFr",
+     "label": "7MCgY…",
+     "mapped": false,
+     "w": 2744241,
+     "volume": 82235,
+     "swaps": 156
+    },
+    {
+     "id": "B4Vwozy1FGtp8SELXSXydWSzavPUGnJ77DURV2k4MhUV",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1078020,
+     "volume": 138079,
+     "swaps": 2183
+    },
+    {
+     "id": "C3bBWcHHWpfpmevH8MAnKTRED1tVcAwDGC9TY89UZEtd",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM…",
+     "mapped": false,
+     "w": 2053911,
+     "volume": 36341,
+     "swaps": 140
+    },
+    {
+     "id": "9uX6G8ZaRVxGSVybyYwqjHdgA1hgQqsospqD4m1sG3u2",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1527444,
+     "volume": 33842,
+     "swaps": 66
+    },
+    {
+     "id": "6pLFuygN2yLg6fAJ4JRtdDfKaugcY51ZYK5PTjFZMa5s",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 280717,
+     "volume": 81453,
+     "swaps": 296
+    },
+    {
+     "id": "Ha4SGpJP9mBNcmvYDFCJD7bGbmHTx6mpzcC9XuqsikHJ",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 858281,
+     "volume": 24552,
+     "swaps": 181
+    },
+    {
+     "id": "4r2AGQRjuLpGL9o1vuW1mkcVHvE4DTi7YZJhqGHj2qeR",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1566444,
+     "volume": 8775,
+     "swaps": 40
+    },
+    {
+     "id": "4DRwovSL7X4gWN94CrZQrDvgY2ytdMveWDHQU6LEGWg3",
+     "dex": "pancakeswap-v3-solana",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 192335,
+     "volume": 62271,
+     "swaps": 429
+    },
+    {
+     "id": "RJxrKPwHNNUvuFpvXjnC8WKuWvg1dBeAF7bFjfwAU1Y",
+     "dex": "meteora",
+     "q": "6W8FHYE6jnw1dktabRRiZpQRQFPSFhTeLczdvBNPzVeo",
+     "label": "6W8FH…",
+     "mapped": false,
+     "w": 241076,
+     "volume": 42982,
+     "swaps": 79
+    },
+    {
+     "id": "EVoLf6P7pz7b6oRK5xBsAMtwrNZePQw68Skri1eyVqUr",
+     "dex": "raydium",
+     "q": "qJVGvTUE6vETn9Fng3yb8uvg6mUXVrJpX1ym9qH5ryS",
+     "label": "qJVGv…",
+     "mapped": false,
+     "w": 684179,
+     "volume": 8554,
+     "swaps": 8
+    },
+    {
+     "id": "H8S3Xm93y6ufMjHJue7XQHh6sAQ8SzQvJGwwNYdRpeCq",
+     "dex": "raydium",
+     "q": "49VZNZqvkcsGajJ8k9xrEzDZTLRDV5rZn9YYthg53czn",
+     "label": "EGGU",
+     "mapped": true,
+     "w": 961395,
+     "volume": 2691,
+     "swaps": 81
+    },
+    {
+     "id": "CcmCmQuMgbkd8baiXeGDX4Q3QqPXXrC9Q8Ld5h2QGpab",
+     "dex": "orca",
+     "q": "BhmPSRoEYPT7epsM87xWKcSoLkgaf7b5SqTzZpufApMQ",
+     "label": "BhmPS…",
+     "mapped": false,
+     "w": 94401,
+     "volume": 25586,
+     "swaps": 169
+    },
+    {
+     "id": "B7vo5GWKdSxeASDsSshwiN2G4AMwmsMcMZ3wUwSCRR1",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 837759,
+     "volume": 2780,
+     "swaps": 15
+    },
+    {
+     "id": "HNfMDhNLU6tGL8ke5BuL5HsziPbDAb9ZVfgXFqDnWpeW",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 197959,
+     "volume": 6204,
+     "swaps": 22
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:52:04.000Z",
+    "sha256": "76d154bcdc9d10bd48e70866642b4b54f8a1ea0b175b9f224fdff6fa28fb7426"
+   }
+  },
+  {
+   "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "id": "pyth-network",
+   "s": "PYTH",
+   "name": "Pyth Network",
+   "p": [
+    {
+     "id": "9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 25093398,
+     "volume": 24324063,
+     "swaps": 2200
+    },
+    {
+     "id": "8erNF5u3CHrqZJXtkfY8CjSxFYF1yqHmN8uDbAhk6tWM",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 4681761,
+     "volume": 15645911,
+     "swaps": 8653
+    },
+    {
+     "id": "3v2am7LrJD3Vc3XN6b6gH8whQqXbR3u2La3N4BdCzxu3",
+     "dex": "raydium-clmm",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "mapped": true,
+     "w": 3025414,
+     "volume": 109736,
+     "swaps": 143
+    },
+    {
+     "id": "Fra9rBL1F5eAgtoqjXsBzZocD1UKbxXoERKVs6e23ixn",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 686526,
+     "volume": 174518,
+     "swaps": 315
+    },
+    {
+     "id": "6UJJapjaWALGfDckjxPk6SgMtv4fuvPsmx3WPxc9VTEx",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 473112,
+     "volume": 134982,
+     "swaps": 176
+    },
+    {
+     "id": "36Rk6HH9j1jAqGbWTvPs6gbVYDgRjpex4RDv9689KfZA",
+     "dex": "orca",
+     "q": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+     "label": "HNT",
+     "mapped": true,
+     "w": 357364,
+     "volume": 107181,
+     "swaps": 170
+    },
+    {
+     "id": "6fp6TYrQTTbUwZm7acJFzY6bhNWAZvui2wgaDxA8UPSQ",
+     "dex": "meteora",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "mapped": true,
+     "w": 514124,
+     "volume": 35027,
+     "swaps": 249
+    },
+    {
+     "id": "bWpDAyJ8UidQoYU2rDemfoLE8pWP1p8GYKrxFrCtPbN",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 175901,
+     "volume": 62409,
+     "swaps": 177
+    },
+    {
+     "id": "HghWoQH9YjB2prLqMgrVSCwhzvarSQrzjwHwqVYzyq2M",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 275838,
+     "volume": 27483,
+     "swaps": 418
+    },
+    {
+     "id": "GRKz3eiSdFEzpMED5sdw77CJgPSg1X6eCZsKGM6GgNKu",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 234876,
+     "volume": 30487,
+     "swaps": 40
+    },
+    {
+     "id": "3gYLU5tdbvXw4yFW6HjaXHNwPX2VDKNRXJtcgAz1qFsJ",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 163363,
+     "volume": 32009,
+     "swaps": 460
+    },
+    {
+     "id": "EAFMNQMH4eV3r1g1PWeAb6vcDZJLaGrFGjnm5uriwR88",
+     "dex": "raydium",
+     "q": "EzN9fPvGhVrY6gso9Tn6ERTscTCJNdAcPy2Nvz4nsrS4",
+     "label": "EzN9f…",
+     "mapped": false,
+     "w": 649903,
+     "volume": 5031,
+     "swaps": 2
+    },
+    {
+     "id": "9zX5VYaxxBwmSJYbHKGzmZqzzY9V3A1RHFaeZpzKMmm8",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 46057,
+     "volume": 68424,
+     "swaps": 196
+    },
+    {
+     "id": "Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+     "dex": "orca",
+     "q": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+     "label": "JTO",
+     "mapped": true,
+     "w": 932432,
+     "volume": 3341,
+     "swaps": 55
+    },
+    {
+     "id": "DgVsrQKX5JpwjLyXXUyvw5GweT6sKvYgPzsN5JYt6Ny",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 375237,
+     "volume": 8300,
+     "swaps": 10
+    },
+    {
+     "id": "G6eDqTPqNJ332ub1zJo5e6HY3t4N1Qd8CQ7jpvme1fPQ",
+     "dex": "raydium-clmm",
+     "q": "poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk",
+     "label": "POLIS",
+     "mapped": true,
+     "w": 201493,
+     "volume": 14464,
+     "swaps": 171
+    },
+    {
+     "id": "E2Z2vqwGRZfJWAFw9DPHWSnCd8dPt9BkhfQ6JyXjthm1",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 253827,
+     "volume": 10590,
+     "swaps": 221
+    },
+    {
+     "id": "59VtDHQrcDKswbaStjTsjNiqLngjX72UHFqChnpAb93p",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 208852,
+     "volume": 12716,
+     "swaps": 261
+    },
+    {
+     "id": "7mPTnzjLgDUPuNU6cx61EaB4bhjexqPLEAf4ng8PpKkq",
+     "dex": "orca",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "mapped": true,
+     "w": 276348,
+     "volume": 3854,
+     "swaps": 112
+    },
+    {
+     "id": "9ffGX6gyZVHqZgCoPfxytUbuPC9aXyZLV2Cgx34KagMV",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 117325,
+     "volume": 6028,
+     "swaps": 298
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:52:20.000Z",
+    "sha256": "1b00a18c085bee2bcc5a64e9d2b19416ef0ef61efe4d9ce05f27d6ddaef0b5ae"
+   }
+  },
+  {
+   "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+   "id": "kamino",
+   "s": "KMNO",
+   "name": "Kamino",
+   "p": [
+    {
+     "id": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 115243508,
+     "volume": 127549450,
+     "swaps": 17044
+    },
+    {
+     "id": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 10480005,
+     "volume": 3943628,
+     "swaps": 3779
+    },
+    {
+     "id": "7E2VdM6xYRYsUxMsTcofCcwT3JMMfCnBoHaRnZ8z3mZW",
+     "dex": "meteora",
+     "q": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "label": "JUPSOL",
+     "mapped": true,
+     "w": 6736697,
+     "volume": 2145565,
+     "swaps": 264
+    },
+    {
+     "id": "4UopaeYzxPyHtSYcvb1Cj9U3Z8uUf3yngsrTExqi2JAh",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 2075496,
+     "volume": 5515924,
+     "swaps": 1073
+    },
+    {
+     "id": "5E2cHo3DQnRjB3zWHKUs86RPqCeLboMgKV9WjxFwUjhV",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 4528034,
+     "volume": 1445026,
+     "swaps": 1348
+    },
+    {
+     "id": "5LziHU8Z1iKadAmPFWQi2Rn2MvTvXYKVFt1ZDevbvKFx",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 2423855,
+     "volume": 168271,
+     "swaps": 32
+    },
+    {
+     "id": "6tpEjdVoV7spGbE4RdXNxmRXbw4wb5ouLupDWpLYZyNH",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1359425,
+     "volume": 32139,
+     "swaps": 536
+    },
+    {
+     "id": "C6CPvrwyhsN5MR5931r4cuoNhnsfV3mVqQT9as1vNcRX",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 183407,
+     "volume": 18672,
+     "swaps": 222
+    },
+    {
+     "id": "3JAM9qgRCcAmECiXGekojjBgkZfTQFi9eRUtUf5GyH5f",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 119341,
+     "volume": 3868,
+     "swaps": 101
+    },
+    {
+     "id": "JDELdNKDVFQqAodu79QcgnYbZJA8H3HXKxLQ7MzxByZb",
+     "dex": "orca",
+     "q": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+     "label": "PYUSD",
+     "mapped": true,
+     "w": 201654,
+     "volume": 1188,
+     "swaps": 389
+    },
+    {
+     "id": "5PrJd7DPErSe395DT2DYLo3bewWeE29iBADZNMfQYY29",
+     "dex": "orca",
+     "q": "B712zUtuvAq9UkQ4uPeXsXQKRQfQ6M5G1X9c18ZQJgEe",
+     "label": "B712z…",
+     "mapped": false,
+     "w": 51013,
+     "volume": 4273,
+     "swaps": 98
+    },
+    {
+     "id": "8gKtaxGxQrMna1rAyVD979V7cVB7tasZnsjr2tCq6dXu",
+     "dex": "raydium-clmm",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "mapped": true,
+     "w": 21072,
+     "volume": 5697,
+     "swaps": 163
+    },
+    {
+     "id": "EwjCEwdri8DyiMD3QbsKRawko5SGXwfKUDTpDVwfP7NX",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 19618,
+     "volume": 6000,
+     "swaps": 321
+    },
+    {
+     "id": "7CUi2ga6LC89U4xmVF1jM55Jfzxef2ZJRf3WAd1HMHnp",
+     "dex": "orca",
+     "q": "4z2JP8ovzXPnuBMz17FfLNWoCgMx6G3yZx7osEUxc5uw",
+     "label": "4z2JP…",
+     "mapped": false,
+     "w": 29704,
+     "volume": 1972,
+     "swaps": 145
+    },
+    {
+     "id": "HQPkM2D8nnh1Gk1ppxtEkUme3aCfsCVFY3zqaH2jAmwe",
+     "dex": "orca",
+     "q": "BLZEEuZUBVqFhj8adcCFPJvPVCiCyVmh3hkJMrU8KuJA",
+     "label": "BLZE",
+     "mapped": true,
+     "w": 23299,
+     "volume": 2340,
+     "swaps": 91
+    },
+    {
+     "id": "AmnWESGwmSmfXcdCdyZvJ2WBVattFgCgyab9zu5TEC4q",
+     "dex": "orca",
+     "q": "gCMY7ydkBAfAdG3FQsMacdXFU3e5UPBuchxRm4JAVEN",
+     "label": "gCMY7…",
+     "mapped": false,
+     "w": 15113,
+     "volume": 2955,
+     "swaps": 51
+    },
+    {
+     "id": "GKK3zHjbWkyzCbXRQTK4Jyujx3AFEcPUa3zogcAibFXz",
+     "dex": "orca",
+     "q": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+     "label": "BSOL",
+     "mapped": true,
+     "w": 23692,
+     "volume": 1726,
+     "swaps": 61
+    },
+    {
+     "id": "AkybmedkWE9Srsy1sYKTaih5dza3zvqYCdqthsEYELLD",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 36613,
+     "volume": 794,
+     "swaps": 68
+    },
+    {
+     "id": "Fhg6hCCJQuWw8BW6THWVveP2rGueQpLkEVVfbAywPWm4",
+     "dex": "meteora-damm-v2",
+     "q": "4ytizhz37BwwzSDgvRLrwaEUPbpA1Vmv1eAsFR3WCray",
+     "label": "4ytiz…",
+     "mapped": false,
+     "w": 15000,
+     "volume": 865,
+     "swaps": 49
+    },
+    {
+     "id": "e2veMhFE3THTNVHRJRupzbiL1f5W2qoL3Me1viz2cRr",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 39499,
+     "volume": 219,
+     "swaps": 3
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:52:35.000Z",
+    "sha256": "547812c64cf10e5fad63be736027b71d997e1a5061eb67111341b82f5e46b3dc"
+   }
+  },
+  {
+   "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "id": "meteora",
+   "s": "MET",
+   "name": "Meteora",
+   "p": [
+    {
+     "id": "AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 40560755,
+     "volume": 22097732,
+     "swaps": 698
+    },
+    {
+     "id": "BnztueWcXv93mgW7yJe8WYpnCxpz34nujPhfjQT6SLu1",
+     "dex": "meteora-damm-v2",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 206869448,
+     "volume": 4321819,
+     "swaps": 263
+    },
+    {
+     "id": "5hbf9JP8k5zdrZp9pokPypFQoBse5mGCmW6nqodurGcd",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 25179064,
+     "volume": 9081430,
+     "swaps": 556
+    },
+    {
+     "id": "FzA8Fji7xdr9jfN7Y2YCUGLYwBzqP1eicKA4dX4m8BJg",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 7745865,
+     "volume": 8675119,
+     "swaps": 699
+    },
+    {
+     "id": "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 5394305,
+     "volume": 8125453,
+     "swaps": 4902
+    },
+    {
+     "id": "2y6PCqa4fEp3jLiFdan9jVMw7LSK8F3gwsTfy8p7traE",
+     "dex": "meteora-damm-v2",
+     "q": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+     "label": "EMBER",
+     "mapped": true,
+     "w": 7443555,
+     "volume": 3463828,
+     "swaps": 719
+    },
+    {
+     "id": "AvpjYo2akRt8xCSWHVgcnXD6JwjiSdMK3gBFwCERWEyB",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 16181392,
+     "volume": 1113926,
+     "swaps": 29
+    },
+    {
+     "id": "3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+     "dex": "meteora",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "mapped": true,
+     "w": 11286646,
+     "volume": 1388649,
+     "swaps": 35
+    },
+    {
+     "id": "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 3347026,
+     "volume": 4464089,
+     "swaps": 818
+    },
+    {
+     "id": "HuPRxaBcjQYrHj6scpQxUa6QqJsS2iA1TXMEEuVWPhog",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 15241398,
+     "volume": 908290,
+     "swaps": 20
+    },
+    {
+     "id": "C1zivnXDg1fZDz6s3YtJwG4GxncgrZb4cmZNoBFibiD",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 4014975,
+     "volume": 1939489,
+     "swaps": 1152
+    },
+    {
+     "id": "EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+     "dex": "meteora",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "mapped": true,
+     "w": 2412988,
+     "volume": 752024,
+     "swaps": 646
+    },
+    {
+     "id": "67wVmkpahAtHTiV5QhYNSfhDSznBfP6UN3QjRswuZn4p",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 21613718,
+     "volume": 25801,
+     "swaps": 12
+    },
+    {
+     "id": "H4M4V8Hc5p5rspTLs1VACRNUaU1vmgVEqoYfekbbVFqc",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3255613,
+     "volume": 147519,
+     "swaps": 36
+    },
+    {
+     "id": "4C8KctYZtMTZwV83Y5AcTPVT2aXYYu2t9ZhHdotFGnno",
+     "dex": "meteora",
+     "q": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+     "label": "PUMP",
+     "mapped": true,
+     "w": 1682239,
+     "volume": 158738,
+     "swaps": 122
+    },
+    {
+     "id": "9Jhn8FhQo1h4XHqrzzb7iJhU1K8xuM81TtppixJscUp1",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1306738,
+     "volume": 158126,
+     "swaps": 217
+    },
+    {
+     "id": "Hk25q7zys179Awoyaa15DVT8DmLECwyha1F8Drp3r9Bj",
+     "dex": "meteora",
+     "q": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "label": "JUP",
+     "mapped": true,
+     "w": 1584872,
+     "volume": 83083,
+     "swaps": 35
+    },
+    {
+     "id": "HAnfNeJmMBXgjycbJ1ouLjvuBxUx4aNXKEbDC721VMYG",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 776805,
+     "volume": 63592,
+     "swaps": 69
+    },
+    {
+     "id": "Dn7MWE4mLonvKi4wm4cbT412rJsRPFNn19b3f8G4z65A",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 518717,
+     "volume": 66525,
+     "swaps": 124
+    },
+    {
+     "id": "JCbspLjLSmrjzz5sHKGFxXnSy2V889yTZXSWwjeT8ozt",
+     "dex": "meteora-damm-v2",
+     "q": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+     "label": "QST",
+     "mapped": true,
+     "w": 794820,
+     "volume": 39926,
+     "swaps": 36
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:52:40.000Z",
+    "sha256": "7e0925f74cd258ebb51ac2fde1c9b6e7de54964f58cd68db0d54a92f7a81985c"
+   }
+  },
+  {
+   "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+   "id": "render-token",
+   "s": "RENDER",
+   "name": "Render",
+   "p": [
+    {
+     "id": "FZ8MJvdTPbp8juhtFCCzb7LsKunhexgzShGQ59SUJkNL",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 24477342,
+     "volume": 7942473,
+     "swaps": 974
+    },
+    {
+     "id": "AmXR6YeshKfnx23gQpJkktUXoGb7cAXi5hWk3w2pw1a3",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 16543936,
+     "volume": 2153787,
+     "swaps": 356
+    },
+    {
+     "id": "B5dL1cPzmzhz3F4ucoUzKnTNSnpybEoHrC4McTYMHkef",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 2431391,
+     "volume": 1284658,
+     "swaps": 75
+    },
+    {
+     "id": "HAWNPF6UZ8YgWisd2gsECNSchdn3hQTEujsZtGxKM1MW",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1847704,
+     "volume": 107432,
+     "swaps": 295
+    },
+    {
+     "id": "82RPEfyp6Xa7bBwUDC4HEQsDDt5777m6uPGLExiQxHyX",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1241384,
+     "volume": 33510,
+     "swaps": 144
+    },
+    {
+     "id": "CLYniVN83ZnFL6EAmwwtVViCsvjqdZGfqst8fQPT3fpz",
+     "dex": "pancakeswap-v3-solana",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 366914,
+     "volume": 34707,
+     "swaps": 430
+    },
+    {
+     "id": "2bFaUWTDfXPmq5bqPKKvFZjvg6o1MMSmPQ1r7pxswz79",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 96045,
+     "volume": 89263,
+     "swaps": 328
+    },
+    {
+     "id": "8YFtxacTrJvMazL6sNLcz5AS2GSQT9mbRcybMoDhUKnH",
+     "dex": "orca",
+     "q": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+     "label": "PYTH",
+     "mapped": true,
+     "w": 56923,
+     "volume": 6509,
+     "swaps": 115
+    },
+    {
+     "id": "3bxQoXqzvP6swy3T1fcPmtadG6BVVkq7f1zxPoGDp3W8",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 546103,
+     "volume": 243,
+     "swaps": 16
+    },
+    {
+     "id": "42Pf6rWFzNXp3mNnTdqvLDh25CTxaoYuqmW9Hvknc7kb",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 26741,
+     "volume": 3772,
+     "swaps": 124
+    },
+    {
+     "id": "GtnXutZjJ5wGzpMTpFxTBijdn6ZCBwMRnooN19UwkpCx",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 112137,
+     "volume": 601,
+     "swaps": 11
+    },
+    {
+     "id": "CdoWPZ3F3qP2UyZsJriSfU5ZmjZ7HkWrskLCiedLzVf4",
+     "dex": "orca",
+     "q": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+     "label": "ORCA",
+     "mapped": true,
+     "w": 42029,
+     "volume": 824,
+     "swaps": 48
+    },
+    {
+     "id": "J2QLtmY1XJbCwyReGvELMQomAAJfSAMw9d1RqDrr4P17",
+     "dex": "raydium-clmm",
+     "q": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+     "label": "IO",
+     "mapped": true,
+     "w": 19876,
+     "volume": 1129,
+     "swaps": 13
+    },
+    {
+     "id": "BUwgt8sU1wXVqidrRgFLpPvBbtjPDh5RjXxiLerKu25Y",
+     "dex": "meteora-damm-v2",
+     "q": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+     "label": "ASTYq…",
+     "mapped": false,
+     "w": 50696,
+     "volume": 217,
+     "swaps": 11
+    },
+    {
+     "id": "9VKxLUbRD5Ww5xUHmMMJv6jT4mcA9ghmVfk2x1gyaXv9",
+     "dex": "orca",
+     "q": "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz",
+     "label": "BAT",
+     "mapped": true,
+     "w": 4658,
+     "volume": 1302,
+     "swaps": 36
+    },
+    {
+     "id": "5mEPh4k37AMjwtZqG3nWQjt4kC9StUMcVxucLAxepnaw",
+     "dex": "raydium-clmm",
+     "q": "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u",
+     "label": "ME",
+     "mapped": true,
+     "w": 11499,
+     "volume": 396,
+     "swaps": 49
+    },
+    {
+     "id": "AmJjgt9ccLooiNpyVtB5NRNHX32vwa7rxvV7Jti57354",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 18083,
+     "volume": 237,
+     "swaps": 37
+    },
+    {
+     "id": "CnidUSavCRrAd6x2tuWw5eSdvW7xEdrDejwkTBzywjeH",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 10890,
+     "volume": 145,
+     "swaps": 33
+    },
+    {
+     "id": "9yZSFZaXkkEzmmaRwND9ZS4JSewWCWgE2fD9v75ek3EN",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 55312,
+     "volume": 21,
+     "swaps": 7
+    },
+    {
+     "id": "6ypQxpaCb5USc3tngoDNqGgP32WHWBT3ZqS17Yzto141",
+     "dex": "meteora",
+     "q": "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+     "label": "NOS",
+     "mapped": true,
+     "w": 2842,
+     "volume": 342,
+     "swaps": 12
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:52:56.000Z",
+    "sha256": "c85a23091765b83f56c3caa41fce5555d27a3272c60ebb8dc337857c2a130936"
+   }
+  },
+  {
+   "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+   "id": "grass",
+   "s": "GRASS",
+   "name": "Grass",
+   "p": [
+    {
+     "id": "6ScK5vYV7tbe8rR6Sc8gJwDzKkotNjRFzCe6YCw8Nfkg",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 7904489,
+     "volume": 16881700,
+     "swaps": 3797
+    },
+    {
+     "id": "GTJ2S27UL7yZ3TdTwpKjfNcxeEZRkRPHjpj5Fubwb8Mk",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 25173707,
+     "volume": 787550,
+     "swaps": 4005
+    },
+    {
+     "id": "HJyJPvnxUaK4iV6XWdHvTmrmaoD458Z4CmyNKLyKcRDc",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 2475931,
+     "volume": 3963700,
+     "swaps": 500
+    },
+    {
+     "id": "5BEYpX8vFT9FZx7doc8cdhzUXZh7Tbr3GR27tHYcZQjB",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1042313,
+     "volume": 2059104,
+     "swaps": 1529
+    },
+    {
+     "id": "Bi6Z2gutkfnqx2z5dtv2UGMTruf4qLKeSQQyzfZJ85Vh",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1992947,
+     "volume": 47505,
+     "swaps": 802
+    },
+    {
+     "id": "2FChrCNqxVR9Wiv9XJepwivGVTPS9x6EUDnBnerfSuc1",
+     "dex": "raydium",
+     "q": "Qb7fGETNkskcgJPNVqfbYz8H8SpNrNKnH1B6faomXJG",
+     "label": "Qb7fG…",
+     "mapped": false,
+     "w": 445746,
+     "volume": 9480,
+     "swaps": 6
+    },
+    {
+     "id": "9hteERxDkPKRSq11GUPjxRm1VUR1ep4BSPWU6YRBpxxX",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 594915,
+     "volume": 5330,
+     "swaps": 47
+    },
+    {
+     "id": "DvfKmzPu5VWFeq3VVxH8eCnCpwb8Z2V5mt5xv7ERKsMY",
+     "dex": "raydium",
+     "q": "2q5g2nx9gJdpxCK6JtnKvq9rPAa6fQLkRCQMFvm1STNK",
+     "label": "2q5g2…",
+     "mapped": false,
+     "w": 438829,
+     "volume": 3549,
+     "swaps": 1
+    },
+    {
+     "id": "6XDUav9p3XiGRRZMQZcQmYvinCrax26EdqVCMHR9x43M",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 199124,
+     "volume": 7217,
+     "swaps": 370
+    },
+    {
+     "id": "3GsB3iPBGkbPedYJmAkV6E8ywZeuMBzBEqwKsYbYZhtG",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 84572,
+     "volume": 14202,
+     "swaps": 346
+    },
+    {
+     "id": "6C7whv6YXP7fcbvq7uJgq5qL69KTDYAdZyjfj87CQJ5X",
+     "dex": "orca",
+     "q": "B712zUtuvAq9UkQ4uPeXsXQKRQfQ6M5G1X9c18ZQJgEe",
+     "label": "B712z…",
+     "mapped": false,
+     "w": 53034,
+     "volume": 17794,
+     "swaps": 284
+    },
+    {
+     "id": "Eq3cFGAkquVzPKSY96xrKvodDwvTXGXJbpQfXYYZgYUY",
+     "dex": "raydium",
+     "q": "GaSqnZJnuwFfxhTHJnLDCevHKMfgo5KuqzxuFqSWqoYN",
+     "label": "GaSqn…",
+     "mapped": false,
+     "w": 333340,
+     "volume": 734,
+     "swaps": 2
+    },
+    {
+     "id": "9K2aoMsMd9mKs5U5n5VRAv4aMttwrkx1XUSznXMnxZgY",
+     "dex": "meteora-damm-v2",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 42403,
+     "volume": 2614,
+     "swaps": 90
+    },
+    {
+     "id": "FnCGqZrYvfKBSpvEyJvVcbBrh4ztCiH26rkenujTV653",
+     "dex": "meteora-damm-v2",
+     "q": "4ytizhz37BwwzSDgvRLrwaEUPbpA1Vmv1eAsFR3WCray",
+     "label": "4ytiz…",
+     "mapped": false,
+     "w": 15038,
+     "volume": 3250,
+     "swaps": 147
+    },
+    {
+     "id": "7p8pctLczZTCaNfKp4ACzottuXySEvgy18ccDrNR89jX",
+     "dex": "meteora-damm-v2",
+     "q": "HygNWegGFjQqNMCsQmXbFgr3ViybkEN6fQtmvLXVXJmd",
+     "label": "HygNW…",
+     "mapped": false,
+     "w": 35902,
+     "volume": 627,
+     "swaps": 12
+    },
+    {
+     "id": "B9x6v1g9qQBjr6DVVK4HTzuvjHPa7QxUtLiQmyUW44qn",
+     "dex": "meteora",
+     "q": "6gx6Ph2ek73kF6EWDrG4GQ54pcLJB6CYpATuRyxKXumo",
+     "label": "6gx6P…",
+     "mapped": false,
+     "w": 14484,
+     "volume": 1543,
+     "swaps": 103
+    },
+    {
+     "id": "EA7tSZc6F5c2Kvi47GnUKdxYVrDe7BwY7zu6HLoiSJWC",
+     "dex": "raydium",
+     "q": "2MW9ZkZpqhDFAe6KwzBMn8UYbonU1DuRhZVFy1na8c5C",
+     "label": "2MW9Z…",
+     "mapped": false,
+     "w": 347093,
+     "volume": 38,
+     "swaps": 1
+    },
+    {
+     "id": "BVArdk9cmPfbXS5Wdsg9vaSBbEKwaXC6yXxtLRgXZrZH",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 15141,
+     "volume": 531,
+     "swaps": 9
+    },
+    {
+     "id": "3LtpZSGZjeoE8W4foYwo8B6Rm4aVixF97MLwkwpGuaDR",
+     "dex": "meteora",
+     "q": "9xbgwwXdzJYv8sLmVCFsRSNKwzCCNQWiEhWVGNhWCNGE",
+     "label": "9xbgw…",
+     "mapped": false,
+     "w": 11292,
+     "volume": 477,
+     "swaps": 41
+    },
+    {
+     "id": "4SDPvYAecf73ZzmLWLF7TDsph8cJLsphokzaqwWeo8jd",
+     "dex": "raydium",
+     "q": "9qTAXcBDDCnt2rf2acub8SCbWcPZmie3BYGMwdz6z8ej",
+     "label": "9qTAX…",
+     "mapped": false,
+     "w": 331528,
+     "volume": 9,
+     "swaps": 1
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:53:02.000Z",
+    "sha256": "a891aa6421577d5dfd7ce7af2f196e9bae2c18a9d4f1fa545eec7709850d7444"
+   }
+  },
+  {
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "id": "jupiter-perpetuals-liquidity-provider-token",
+   "s": "JLP",
+   "name": "Jupiter Perpetuals Liquidity Provider Token",
+   "p": [
+    {
+     "id": "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 41662320,
+     "volume": 322869365,
+     "swaps": 29286
+    },
+    {
+     "id": "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 98483330,
+     "volume": 71780395,
+     "swaps": 6531
+    },
+    {
+     "id": "8e8EiakqpXzeJoZ1h5ZrTSN6SsXXukP2JN2E9N6cFwKm",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 26790446,
+     "volume": 8718388,
+     "swaps": 475
+    },
+    {
+     "id": "8KbrpeSRYXYjWSSdG7gE1tR7Go8MmKKxKaei1gGc4U7Q",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 9359688,
+     "volume": 18199761,
+     "swaps": 8227
+    },
+    {
+     "id": "3eDLxhhkW95xpaBMdGuNTCaP8T1QCPYT3jbM9zZgV5qZ",
+     "dex": "meteora",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 10730081,
+     "volume": 7663217,
+     "swaps": 552
+    },
+    {
+     "id": "HD8i7qr1hd9ida6sN71RbkLxbWcbvZS4NA5CY6vfcDpj",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 13632844,
+     "volume": 2098621,
+     "swaps": 2866
+    },
+    {
+     "id": "7XFiNgEcwiUUKw4GadjHv87kGSef3RKqh4TYmnkErtmB",
+     "dex": "orca",
+     "q": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+     "label": "CBBTC",
+     "mapped": true,
+     "w": 5699584,
+     "volume": 1236918,
+     "swaps": 1274
+    },
+    {
+     "id": "EMDHqv889ESMezFJGrSzT2jZQZJzYZynsdrxZ1af1iCT",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3645585,
+     "volume": 1697511,
+     "swaps": 356
+    },
+    {
+     "id": "J2Gsg3xTDjM8UZjKdEqzBeDwitHb2Ux6TSBX5RzsE42r",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 5969808,
+     "volume": 980396,
+     "swaps": 156
+    },
+    {
+     "id": "8qs7oJiYXzNWEN4KxS1HfthVA1SkyfWzk1WTxb8Qv2Y6",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 12875108,
+     "volume": 329845,
+     "swaps": 43
+    },
+    {
+     "id": "j3EiVtvSwuaQowNdEec1HtLkDBHeVvr2TzHtrGkyhRe",
+     "dex": "meteora-dlmm-pro",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 105204,
+     "volume": 26512241,
+     "swaps": 14203
+    },
+    {
+     "id": "8g3PDfTfaek9qmNt5V2knvJoYzgEbPxeM4YgUWQcVAdd",
+     "dex": "meteora-dlmm-pro",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 107363,
+     "volume": 22139372,
+     "swaps": 16580
+    },
+    {
+     "id": "HDQqC3z3kncjdeyrCBM6v8VE1mbPcn2xbDmWNXzBBKJC",
+     "dex": "byreal",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 2328168,
+     "volume": 544403,
+     "swaps": 1834
+    },
+    {
+     "id": "J27e5izvX4nbaaRDjMKv7DogQzcPidCAECxzE6rK4bF7",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 2135654,
+     "volume": 350372,
+     "swaps": 170
+    },
+    {
+     "id": "5cuy7pMhTPhVZN9xuhgSbykRb986siGJb6vnEtkuBrSU",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1234660,
+     "volume": 554199,
+     "swaps": 775
+    },
+    {
+     "id": "5aSYdvaQQSriLDM8JnpqaiiVkynPcQxBc2qQfsLyUycL",
+     "dex": "meteora",
+     "q": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+     "label": "cbLTC…",
+     "mapped": false,
+     "w": 341969,
+     "volume": 1993434,
+     "swaps": 2755
+    },
+    {
+     "id": "7rCWunLK7a2uLYog5e79Nxz5gfXptJaotjBuqv29JKz",
+     "dex": "orca",
+     "q": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+     "label": "WBTC",
+     "mapped": true,
+     "w": 1504589,
+     "volume": 439649,
+     "swaps": 1245
+    },
+    {
+     "id": "Cxgh8N6SZgcJkdgWf1VWLn7VqDGEhqNKqxY9mmyBTbVN",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 12494,
+     "volume": 14681136,
+     "swaps": 4530
+    },
+    {
+     "id": "5SHjDACvwtox5nY8kpWNYyaceWjtTG8C6L821D9Gtpjf",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 906314,
+     "volume": 69343,
+     "swaps": 1283
+    },
+    {
+     "id": "53RSBX3tsax8KLnEhm8ahScK1khySNPhHFSTPoZpZq2J",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 395607,
+     "volume": 111451,
+     "swaps": 571
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:53:20.000Z",
+    "sha256": "9ef302c554b5d88b58d1bbdfdef72072175c6f79e7803feee3e1d8d936984f82"
+   }
+  },
+  {
+   "mint": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+   "id": "spx6900",
+   "s": "SPX",
+   "name": "SPX6900",
+   "p": [
+    {
+     "id": "9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 126860743,
+     "volume": 6928287,
+     "swaps": 986
+    },
+    {
+     "id": "AgeSxtVWWMojFWYNrXKnVp9cFuC5CQ7M4rzmrseLxfUj",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 19419654,
+     "volume": 4495377,
+     "swaps": 1139
+    },
+    {
+     "id": "5gwmcjXMy6jmWHAXS4rTcPSRbgkm92RnyYBRtMQJsREw",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 5193301,
+     "volume": 9058363,
+     "swaps": 2525
+    },
+    {
+     "id": "D1CbqwFX75ho4jdiU158qYJwjKGxeMiEGC5fExSNmYpH",
+     "dex": "raydium",
+     "q": "6kNNgyrdvjkRC8eRGQqx5sLfZG2jTmg3NCFmkX2hYP4j",
+     "label": "SOMETHING",
+     "mapped": true,
+     "w": 3327463,
+     "volume": 215058,
+     "swaps": 102
+    },
+    {
+     "id": "6gXVkyVxEJmNHB9QZvZZ2apBNMik3BRmHmFxdb5cax94",
+     "dex": "pump-fun",
+     "q": "C6MPY9weEF3MJXv2qDozU9gj122UUWx7jPJgu1NQkys3",
+     "label": "C6MPY…",
+     "mapped": false,
+     "w": 251804,
+     "volume": 559545,
+     "swaps": 56
+    },
+    {
+     "id": "A1uVyDDizhuj6xL2AFfuUipZd3BpDRnWXABdtXvUx9Ev",
+     "dex": "raydium-clmm",
+     "q": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+     "label": "MOODENG",
+     "mapped": true,
+     "w": 3947667,
+     "volume": 25361,
+     "swaps": 37
+    },
+    {
+     "id": "62KR7tk1KWARJ9PdCgoK9tTcTJBvDjB1aEcdr8myxKXN",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 897936,
+     "volume": 111147,
+     "swaps": 147
+    },
+    {
+     "id": "842HudVhmVYGeSJs6cgFoTV8K2jrWhGYVCFeJ5dchLiw",
+     "dex": "pump-fun",
+     "q": "495X2T6ChmBGM2MgbS8iGEYkKnMuKjU6XV7bzCf4pump",
+     "label": "495X2…",
+     "mapped": false,
+     "w": 250574,
+     "volume": 220849,
+     "swaps": 27
+    },
+    {
+     "id": "2YFvmubwFbp66RtEGP2opqwS4181tFpem2dXewY9MLNG",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM…",
+     "mapped": false,
+     "w": 1879678,
+     "volume": 20887,
+     "swaps": 63
+    },
+    {
+     "id": "J9sWboRomRpUwirBHGfsniZJJztoxw8pze7G75uBWfLn",
+     "dex": "meteora",
+     "q": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+     "label": "GIGA",
+     "mapped": true,
+     "w": 518329,
+     "volume": 53014,
+     "swaps": 49
+    },
+    {
+     "id": "7ZiHoyy1nuke3SziWxfXgWtJNHxSkNsFSSuRZsVdmwwh",
+     "dex": "raydium-clmm",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 855986,
+     "volume": 20942,
+     "swaps": 105
+    },
+    {
+     "id": "AbvXiajUxDBxvrayn9Fcx5aGdZuHEbKTUNEnWzPNwanv",
+     "dex": "raydium",
+     "q": "4y9E3tJpGNzRr1592oWTPECgyp2VDSc1Bf3DqAm5FZsK",
+     "label": "FATGF",
+     "mapped": true,
+     "w": 1426771,
+     "volume": 12563,
+     "swaps": 80
+    },
+    {
+     "id": "9YyNqgM3Wcjnzb4DXiyNBbcLEkGAyaiB4PSeQyZsFtr8",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 383606,
+     "volume": 24102,
+     "swaps": 665
+    },
+    {
+     "id": "5vNGkfrRf74x5t8ghKMuYWaFYC98F6e6WC2K1yjkmuVM",
+     "dex": "raydium",
+     "q": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+     "label": "POPCAT",
+     "mapped": true,
+     "w": 276763,
+     "volume": 11296,
+     "swaps": 166
+    },
+    {
+     "id": "6P1z6zj72J3qgDUcS2LyfRG9UkxSr1MrHTjwLUawuR7K",
+     "dex": "raydium-clmm",
+     "q": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "label": "MSOL",
+     "mapped": true,
+     "w": 335458,
+     "volume": 7109,
+     "swaps": 99
+    },
+    {
+     "id": "DxKJpYmcL6vgnNv12NeBcRA8tSK7ZVDYFWk4bUgTAyDh",
+     "dex": "raydium-clmm",
+     "q": "7dHbWXmci3dT8UFYWYZweBLXgycu7Y3iL6trKn1Y7ARj",
+     "label": "STSOL",
+     "mapped": true,
+     "w": 298487,
+     "volume": 5231,
+     "swaps": 72
+    },
+    {
+     "id": "6XQ4rvkeRS4sjU3wmZYozJDjtaKDFe4D789hDSMPvcBg",
+     "dex": "raydium",
+     "q": "Mv4pw2VCf9EXmPUvqMXCW2q6BMMW7c34fjFK9iGCha5",
+     "label": "Mv4pw…",
+     "mapped": false,
+     "w": 333286,
+     "volume": 4138,
+     "swaps": 114
+    },
+    {
+     "id": "Hed9vKNLh8RtssdT5terwSvBg6nCwvYrFCNScoUFKZqX",
+     "dex": "meteora-damm-v2",
+     "q": "7YoAymCyauHAXus3snMEKcLgRx546MrHuBW3EuUNKKQs",
+     "label": "7YoAy…",
+     "mapped": false,
+     "w": 347150,
+     "volume": 3486,
+     "swaps": 90
+    },
+    {
+     "id": "ECod6BDYQ5YmjXGPTr3uRXWRtvdPhC9kctwJavywbEMP",
+     "dex": "raydium-clmm",
+     "q": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+     "label": "PYUSD",
+     "mapped": true,
+     "w": 338125,
+     "volume": 3096,
+     "swaps": 38
+    },
+    {
+     "id": "jwemcuZpUhfTCdGSWwmpBN2qYiKXSRAW7VGCz1YcJJV",
+     "dex": "meteora-damm-v2",
+     "q": "8opwitz1u9ArvM5k8o6PTximNeNk8yMzqWyjJfCotRtd",
+     "label": "RUSK",
+     "mapped": true,
+     "w": 108632,
+     "volume": 6708,
+     "swaps": 31
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:53:35.000Z",
+    "sha256": "68685e8f28cece913e29f4e5b8c0525076109d578447d3cebf207ed8a2b24d97"
+   }
+  },
+  {
+   "mint": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+   "id": "debridge",
+   "s": "DBR",
+   "name": "deBridge",
+   "p": [
+    {
+     "id": "E5H5BXLranyJFHEzvR3R2j6kGDQ3Fnx8sPKSsgYqyya8",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 462363734,
+     "volume": 15887030,
+     "swaps": 860
+    },
+    {
+     "id": "A5Ax9Ct3Y6Wzp8KkkcbBu8bzioqh64CqxwF7EoZ4ZMHj",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 3603669,
+     "volume": 13073490,
+     "swaps": 406
+    },
+    {
+     "id": "8Hx8oqmLJnJryZ5JWSvMhMGRVV5dDR3dBtT7PwwrHaBU",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 353088,
+     "volume": 4561,
+     "swaps": 4
+    },
+    {
+     "id": "ApcCsiNL6janz3Pt4BCc6CmBxekxEgPsmQyUvdc12FB7",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 426134,
+     "volume": 1950,
+     "swaps": 30
+    },
+    {
+     "id": "39C9bsaYTd7VwXS3rFi7hVUnRELHUaWmWHjJuU39wucK",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 429088,
+     "volume": 987,
+     "swaps": 8
+    },
+    {
+     "id": "3PcKog7ocZhaHQ7brkdUUV3hRPRRujKgNtjGnNTWmKQb",
+     "dex": "meteora",
+     "q": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+     "label": "JLP",
+     "mapped": true,
+     "w": 98680,
+     "volume": 2001,
+     "swaps": 87
+    },
+    {
+     "id": "3WKm6bWJAsJCG7K9Qtkp5TKCwtSc7rj1NPzkNtR2jC4e",
+     "dex": "pancakeswap-v3-solana",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 21747,
+     "volume": 463,
+     "swaps": 54
+    },
+    {
+     "id": "9j3JVSmY8BNSyuvUkZ5c42nwTUVnfnMsa5dz6Jxae6cn",
+     "dex": "meteora",
+     "q": "4ynyx6BzY2XGFgjjun9Cruj1bSRo8FLsAqNnPsW6jDsu",
+     "label": "EGG",
+     "mapped": true,
+     "w": 18153,
+     "volume": 518,
+     "swaps": 31
+    },
+    {
+     "id": "9execVNeNi9oDsgehe2jGD5a8FMkMDfaAKygjUQGa7Ks",
+     "dex": "meteora-damm-v2",
+     "q": "GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy",
+     "label": "GAV5a…",
+     "mapped": false,
+     "w": 6911,
+     "volume": 1154,
+     "swaps": 77
+    },
+    {
+     "id": "55pywgyyMAnM2dSWjjxbQycAfdd8dtvtsSKiFcShHFM6",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 18407,
+     "volume": 320,
+     "swaps": 5
+    },
+    {
+     "id": "2HP12esZ8Ei39SnKAyhj1u66NTf8kNYUeVHxzz5WeGUv",
+     "dex": "meteora",
+     "q": "9xbgwwXdzJYv8sLmVCFsRSNKwzCCNQWiEhWVGNhWCNGE",
+     "label": "9xbgw…",
+     "mapped": false,
+     "w": 17404,
+     "volume": 80,
+     "swaps": 6
+    },
+    {
+     "id": "FcyFN5vUR1JjvKbzsirXbd38d6XR42Gk1vnbohZhNsdn",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 13566,
+     "volume": 85,
+     "swaps": 21
+    },
+    {
+     "id": "2Fej8CmHsfY557sGgb8q789VLMZLgKphkMntbjbshYFM",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 10514,
+     "volume": 70,
+     "swaps": 19
+    },
+    {
+     "id": "8idFpQjX9rLMTyYbexwtn4raSjEUKecXvB3jYMLCUQZU",
+     "dex": "orca",
+     "q": "ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq",
+     "label": "ZEUS",
+     "mapped": true,
+     "w": 7044,
+     "volume": 64,
+     "swaps": 5
+    },
+    {
+     "id": "8J1mB3mD2JRLB6M6bHCQXdc9KdEuFgXTznKTRsNvtrS5",
+     "dex": "meteora-damm-v2",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3828,
+     "volume": 86,
+     "swaps": 13
+    },
+    {
+     "id": "2h9Lvf1du1rAXmPg2vyVAc3AZSLusd8YZekAyi1FbzjF",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 5221,
+     "volume": 37,
+     "swaps": 9
+    },
+    {
+     "id": "9xWTUSFyFHuUwZKVRbjWpAKWdfTRB7YD187pkjmmdzTK",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1068,
+     "volume": 15,
+     "swaps": 15
+    },
+    {
+     "id": "3Tz1hb9FfnVQZH8uRWdQ8Y8PE6z8c7hH1F8eJXHus3ra",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 418661461,
+     "volume": 0,
+     "swaps": 0
+    },
+    {
+     "id": "GD5eJhDmVcosRoU2H27LoFCuYERMTe4Mf1ooban6ba9T",
+     "dex": "humidifi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 25530600,
+     "volume": 0,
+     "swaps": 0
+    },
+    {
+     "id": "EphNQCpMGGixqmkYHy9cpdz2NhpvqRkfE878gVKUeNsj",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 12673809,
+     "volume": 0,
+     "swaps": 0
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:53:41.000Z",
+    "sha256": "b94330dd367c3fc64c437306ca57545552983dfbb0956f9821ab90bcbf32603f"
+   }
+  },
+  {
+   "mint": "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu",
+   "id": "geodnet",
+   "s": "GEOD",
+   "name": "Geodnet",
+   "p": [
+    {
+     "id": "BkX9RSHoDJGkU7pbHiksv3DprdLM3KWGoDSfGN9cGJ5d",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 28802226,
+     "volume": 12470496,
+     "swaps": 1199
+    },
+    {
+     "id": "ig9EkJ63zrSRg7BKMGdyfPfNRCRwxGNVV1FByz26QkC",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 25687702,
+     "volume": 6772549,
+     "swaps": 333
+    },
+    {
+     "id": "3RA4PDZAZ49nm6hdDCnCTrnECqQD93ny8oHP4T1CSTcR",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 12249552,
+     "volume": 6018380,
+     "swaps": 4125
+    },
+    {
+     "id": "FsPFkRRTyCJrwK3S8x8JvU8Vmruk5EGKKQsLqywfvF5E",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 5853100,
+     "volume": 2964247,
+     "swaps": 665
+    },
+    {
+     "id": "A8CzrRmeUXSwgyNWAnCVkVw5THMnRozu2PHTvqCVVYo1",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1117474,
+     "volume": 853234,
+     "swaps": 127
+    },
+    {
+     "id": "H8DngreUXv2JxanK9xGfbeQbZh87KPPixAHynod6YHX4",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 935852,
+     "volume": 796520,
+     "swaps": 142
+    },
+    {
+     "id": "4CucfhTMenJKLhqbTRt5XBcfww37USkTE89TaErquAjF",
+     "dex": "orca",
+     "q": "EHmZM5QD7NFpu6hm3o8yYSA6EhYYunHL21fzN2ucpump",
+     "label": "EHmZM…",
+     "mapped": false,
+     "w": 2960500,
+     "volume": 114837,
+     "swaps": 179
+    },
+    {
+     "id": "6ZW1D8hvushJSDZfm5VJUdixYC3jBe5QYws2ywyP4KtD",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 687105,
+     "volume": 380122,
+     "swaps": 93
+    },
+    {
+     "id": "Hub98pQ1s3tn31QiJeM4SH62pBWPCsyB2s2a3GyeYdhH",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 809551,
+     "volume": 50228,
+     "swaps": 68
+    },
+    {
+     "id": "5qBPnovhrrRerMrFNvYfX3vkC1YDjdFrCtrmNvXwG1q2",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 64255,
+     "volume": 23870,
+     "swaps": 27
+    },
+    {
+     "id": "5KDZxoFMVspfTS7EyxvjYYb6F5oEzMkJ3jizg8F4oASR",
+     "dex": "orca",
+     "q": "FKU35pM9FujrBMkMDXM7QpZ1Xxcfodw64S1rcvY92mCq",
+     "label": "FKU35…",
+     "mapped": false,
+     "w": 76546,
+     "volume": 13541,
+     "swaps": 190
+    },
+    {
+     "id": "FsadHtSUwxuv38xfLLoz4uu4F79S3nZU1hyyA6J4EjmN",
+     "dex": "raydium-clmm",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 103756,
+     "volume": 6403,
+     "swaps": 101
+    },
+    {
+     "id": "D54AkMTksPNhphUAZJTB7sJWDyGjP7iRH9cDu7iSsaT2",
+     "dex": "orca",
+     "q": "9jxs9w5YRnPfchbW8f8hwhBSTvedSSvntfxvpqbL1jVH",
+     "label": "9jxs9…",
+     "mapped": false,
+     "w": 123599,
+     "volume": 2851,
+     "swaps": 189
+    },
+    {
+     "id": "H58uPDqkyS8toSgxYSQkXiHUBPincAgVYUp7AQL8YueQ",
+     "dex": "raydium-clmm",
+     "q": "FtrH7NCrPDkhDmKCCdTnsDBFxiibc1X5aJPHqKQnpump",
+     "label": "IMERA",
+     "mapped": true,
+     "w": 76132,
+     "volume": 4274,
+     "swaps": 148
+    },
+    {
+     "id": "3fpGK8zeHfGyDjJ8FwXahnaHL4A2RaZ2ECYLQUf81LtR",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 65887,
+     "volume": 4776,
+     "swaps": 28
+    },
+    {
+     "id": "HxyTURgcEwwNLz9MdSeMMMrBJcvtZrLWyk978gFhFNYr",
+     "dex": "raydium-clmm",
+     "q": "CrMwppXm5kQEbXPGNH45ASkQyRbd7uonD8heVQsEbgSA",
+     "label": "ACC",
+     "mapped": true,
+     "w": 45787,
+     "volume": 2105,
+     "swaps": 67
+    },
+    {
+     "id": "HcBPvZdV5totSUGv4dJJ3mDtmsNTwZ2VhoLWJXBQxh8N",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 43058,
+     "volume": 1432,
+     "swaps": 44
+    },
+    {
+     "id": "AysNR39xoqUzpEH8x6S5Atz56VgMeLzBBwJi4DDJTyAr",
+     "dex": "meteora-damm-v2",
+     "q": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+     "label": "ASTYq…",
+     "mapped": false,
+     "w": 48803,
+     "volume": 1159,
+     "swaps": 43
+    },
+    {
+     "id": "8aXv2DDRG3k5N3ADTw37Di4ytHGJ3ZaS2tPp1f2EW5ZD",
+     "dex": "meteora-damm-v2",
+     "q": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+     "label": "ASTYq…",
+     "mapped": false,
+     "w": 48433,
+     "volume": 579,
+     "swaps": 30
+    },
+    {
+     "id": "6RTdQtP8Vu3bFEkuey3TzKWozwzevBQNT5v6j2LpqfB2",
+     "dex": "raydium-clmm",
+     "q": "FgQ3sxj54SmVzttkxuK4bdiEnUNi6kF9Hyx3ezKW72hn",
+     "label": "ROVR",
+     "mapped": true,
+     "w": 130373,
+     "volume": 106,
+     "swaps": 22
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:53:57.000Z",
+    "sha256": "88b9597688e43f0ec5b2fa97addb939a88f07a7947a8c69966b66b59de31f4d3"
+   }
+  },
+  {
+   "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+   "id": "global-dollar",
+   "s": "USDG",
+   "name": "Global Dollar",
+   "p": [
+    {
+     "id": "9RqDTfwCx2SgxsvKpspQHc38HUo3B6hRd3oR9JR966Ps",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1849545373,
+     "volume": 416926874,
+     "swaps": 1115
+    },
+    {
+     "id": "5KqohoeGjTjyHAFJJywK4J7fkFuK82PfMyuseGgLKZu2",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 305905574,
+     "volume": 166222817,
+     "swaps": 18231
+    },
+    {
+     "id": "A9RdNEf4T9x1eNPnEHFX1ABHS7J4e9kxBm43S3o5r9Kw",
+     "dex": "raydium-clmm",
+     "q": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+     "label": "ONYC",
+     "mapped": true,
+     "w": 223676763,
+     "volume": 208730547,
+     "swaps": 1168
+    },
+    {
+     "id": "5p58XYzEUuvceAb4momaQ943rTPLgigdBXtJNdnZTDJ9",
+     "dex": "orca",
+     "q": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+     "label": "USDE",
+     "mapped": true,
+     "w": 137477968,
+     "volume": 17791669,
+     "swaps": 35
+    },
+    {
+     "id": "7nMHv438MtcpATUgHeMEDgTxJFyAaDZSopHZBDdsgXq8",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 15606931,
+     "volume": 47859810,
+     "swaps": 2470
+    },
+    {
+     "id": "2QE3DepmF4kye9Y9Yh6AXEYUarRsoUFGzdoJhAa9BBQ6",
+     "dex": "meteora",
+     "q": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+     "label": "USDE",
+     "mapped": true,
+     "w": 153330170,
+     "volume": 1926893,
+     "swaps": 2
+    },
+    {
+     "id": "J6h5bf3iohBXtsRNRFAqFc5FeBCh3yAjxXGuiE1sTc5Q",
+     "dex": "orca",
+     "q": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
+     "label": "USX",
+     "mapped": true,
+     "w": 300398445,
+     "volume": 896789,
+     "swaps": 307
+    },
+    {
+     "id": "EbGwM46wxy7EYuwhYrLN1UQPpG15FoEamQvzdMPJLwP6",
+     "dex": "orca",
+     "q": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn",
+     "label": "XBTC",
+     "mapped": true,
+     "w": 78617721,
+     "volume": 1770471,
+     "swaps": 224
+    },
+    {
+     "id": "ExwyJ1D3F4RwaRvpGhmendPFK7Jfiqjh7a1TcQzt4Sq",
+     "dex": "raydium-clmm",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 3823475,
+     "volume": 4978670,
+     "swaps": 781
+    },
+    {
+     "id": "AWwk9TQTpp45Zpjr13PxeFsbgATJHYhb1UpGuw7QVKAV",
+     "dex": "orca",
+     "q": "GvEMgNT6GKiYTvg7TskDio6RKzQdCuhwmH55tVCLaJTe",
+     "label": "SUSD.INFRA",
+     "mapped": true,
+     "w": 44332008,
+     "volume": 295302,
+     "swaps": 4
+    },
+    {
+     "id": "3z7YnVKDwouRXLbU8Uc3vJkw49Jr41J4gLtQ1E8an2bo",
+     "dex": "hadron",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 397320,
+     "volume": 427517,
+     "swaps": 82
+    },
+    {
+     "id": "AH9SPk4p2BJJA4WdgJsagpd1D4sAnwL2Tj2gUSM5rYqy",
+     "dex": "jup-lend-amm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1168705,
+     "volume": 12363,
+     "swaps": 14
+    },
+    {
+     "id": "7ktmvkDBNwp7vnM6pjtHCemGykDjgH1G4XG6uf83HDqT",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 51803,
+     "volume": 65385,
+     "swaps": 109
+    },
+    {
+     "id": "9goWMLg5ZxayhTinjtfNQLCZg2VBzdwERqHqP5tYSP9Z",
+     "dex": "orca",
+     "q": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
+     "label": "SYRUPUSDC",
+     "mapped": true,
+     "w": 199936,
+     "volume": 4813,
+     "swaps": 43
+    },
+    {
+     "id": "64Q42AhhKDCiwV7zwaNQ7fGpQRChKyvJQgpGjVWM7C5u",
+     "dex": "meteora",
+     "q": "BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i",
+     "label": "BXBLR…",
+     "mapped": false,
+     "w": 15568,
+     "volume": 33827,
+     "swaps": 38
+    },
+    {
+     "id": "9Si6qovPuukBv2avNTtvnAjwJzkbRyRwsY3GhBAfvxxE",
+     "dex": "orca",
+     "q": "71S9cppWipeUEQDFngYwxjoxB6Sz1MUqX72byLsVYJqy",
+     "label": "XSGD",
+     "mapped": true,
+     "w": 5016,
+     "volume": 2885,
+     "swaps": 59
+    },
+    {
+     "id": "6NeeDjTyviFSN8Vw5FYkdiapX2ooQX4Ckp2FcMDJ5NqF",
+     "dex": "orca",
+     "q": "4qXyK58HtBYq4z7w7BrZjWky5Ge7KUWukF585nMWbnUC",
+     "label": "4qXyK…",
+     "mapped": false,
+     "w": 2139,
+     "volume": 4299,
+     "swaps": 11
+    },
+    {
+     "id": "HuvYzneq5vzmsaX5Ln1XbatRaDoLVG8yJK3zewoov1nu",
+     "dex": "orca",
+     "q": "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b",
+     "label": "PEAQ",
+     "mapped": true,
+     "w": 1727,
+     "volume": 2004,
+     "swaps": 10
+    },
+    {
+     "id": "DxYSRruhCysPHqKzbHKJymPFgtnUDBuUQjfTpx8ycBB3",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 1344,
+     "volume": 20,
+     "swaps": 11
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:54:02.000Z",
+    "sha256": "1812db7e3d16addbcd630fbb8e68a85d60a7e7df0938c0793916a4a11a8cf246"
+   }
+  },
+  {
+   "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+   "id": "paypal-usd",
+   "s": "PYUSD",
+   "name": "PayPal USD",
+   "p": [
+    {
+     "id": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1590059520,
+     "volume": 221309381,
+     "swaps": 1550
+    },
+    {
+     "id": "9R9nmGDRdLLwWjc9raRjaRoZZNXiXQBEPGFRj6SfSkPQ",
+     "dex": "orca",
+     "q": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+     "label": "PRIME",
+     "mapped": true,
+     "w": 967363792,
+     "volume": 108223325,
+     "swaps": 112
+    },
+    {
+     "id": "FXPopoKVLHeXonysHMEonZZJ4nsUdFqr4RpFuAvLUvFB",
+     "dex": "orca",
+     "q": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+     "label": "USDE",
+     "mapped": true,
+     "w": 219300206,
+     "volume": 6552073,
+     "swaps": 145
+    },
+    {
+     "id": "E1m2emUUjz3AQEVKfwzohFqyxyJeXDG2ybimsuhNQnmx",
+     "dex": "raydium-clmm",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 2884306,
+     "volume": 3084463,
+     "swaps": 493
+    },
+    {
+     "id": "9Vh6fqJjDkqSTZ8bDXseVxGb2yQEMkEhhtte2anQCHSf",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 2416393,
+     "volume": 448846,
+     "swaps": 5326
+    },
+    {
+     "id": "H6fxtvWLFYSJ66mPJqoz7cg6tk32Pcgc9vXrywu4LEWk",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 979992,
+     "volume": 737841,
+     "swaps": 216
+    },
+    {
+     "id": "AJZFPpLZRXAFHDRUy6nPHnFom6RxhW3jJ797femR6mS8",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 762411,
+     "volume": 87806,
+     "swaps": 65
+    },
+    {
+     "id": "4wRT4yYS3k5yysMuABGvNp3Kg5R43c3dxLPv8fvEn29N",
+     "dex": "raydium-clmm",
+     "q": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+     "label": "FARTCOIN",
+     "mapped": true,
+     "w": 835278,
+     "volume": 25383,
+     "swaps": 145
+    },
+    {
+     "id": "B3ojKKgbKpY6FVwCU37JWP21HJdZ67m9AmBqXST5VUs9",
+     "dex": "orca",
+     "q": "DaiZqErCJGz4Faic55zWHHWAd6L3KS3zkMe6ifiQ24Je",
+     "label": "DaiZq…",
+     "mapped": false,
+     "w": 46443849,
+     "volume": 162,
+     "swaps": 19
+    },
+    {
+     "id": "39GrsozbzM9Sg1U7EDnEtQ69fsVF3pmVtmV2DGDAQQJ5",
+     "dex": "orca",
+     "q": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+     "label": "USDT",
+     "mapped": true,
+     "w": 61837,
+     "volume": 96107,
+     "swaps": 279
+    },
+    {
+     "id": "ECod6BDYQ5YmjXGPTr3uRXWRtvdPhC9kctwJavywbEMP",
+     "dex": "raydium-clmm",
+     "q": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+     "label": "SPX",
+     "mapped": true,
+     "w": 338762,
+     "volume": 3096,
+     "swaps": 38
+    },
+    {
+     "id": "6Wfzz7Xczn4pciH4LnvF79r34htiWpTXNPCFz4jWZpi3",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 112659,
+     "volume": 2287,
+     "swaps": 222
+    },
+    {
+     "id": "JDELdNKDVFQqAodu79QcgnYbZJA8H3HXKxLQ7MzxByZb",
+     "dex": "orca",
+     "q": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+     "label": "KMNO",
+     "mapped": true,
+     "w": 201845,
+     "volume": 1188,
+     "swaps": 389
+    },
+    {
+     "id": "6dxiAg9cfJvvY8NWhzZwaqHJDyjj5TFsCN9AZgawkzzi",
+     "dex": "raydium",
+     "q": "6gx6Ph2ek73kF6EWDrG4GQ54pcLJB6CYpATuRyxKXumo",
+     "label": "6gx6P…",
+     "mapped": false,
+     "w": 86807,
+     "volume": 1647,
+     "swaps": 67
+    },
+    {
+     "id": "DKxWaBAJw6rD2NZjYSzG3f4S5wBRm1rbPPNDxPiP2R8P",
+     "dex": "raydium",
+     "q": "3f7wfg9yHLtGKvy75MmqsVT1ueTFoqyySQbusrX1YAQ4",
+     "label": "3f7wf…",
+     "mapped": false,
+     "w": 51582,
+     "volume": 1506,
+     "swaps": 76
+    },
+    {
+     "id": "HCQfBPfMhczUcaVjWcawmfpsiGaLbqcqp797y88BuK3b",
+     "dex": "orca",
+     "q": "71S9cppWipeUEQDFngYwxjoxB6Sz1MUqX72byLsVYJqy",
+     "label": "XSGD",
+     "mapped": true,
+     "w": 4948,
+     "volume": 2959,
+     "swaps": 92
+    },
+    {
+     "id": "EYMwW3Y7k37G9e3Hfks7KCFv8r5Sict7fBCYLz3vvusQ",
+     "dex": "orca",
+     "q": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "label": "JITOSOL",
+     "mapped": true,
+     "w": 343204,
+     "volume": 21,
+     "swaps": 30
+    },
+    {
+     "id": "75UU1q9ou5F9ur668ZivAq5XqzXETsodsqKQty1PtcU5",
+     "dex": "orca",
+     "q": "5rSP1W2Jkir4Qy1M6rEYXFFi5HgbhrkVTajimrVgpump",
+     "label": "LEGIT",
+     "mapped": true,
+     "w": 23027,
+     "volume": 93,
+     "swaps": 7
+    },
+    {
+     "id": "DP1xrkTqpyKQPT6Wy3rcoiRcyjdh99t5jq1owKqksXLC",
+     "dex": "orca",
+     "q": "susdabGDNbhrnCa6ncrYo81u4s9GM8ecK2UwMyZiq4X",
+     "label": "SUSD",
+     "mapped": true,
+     "w": 6771,
+     "volume": 79,
+     "swaps": 4
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:54:17.000Z",
+    "sha256": "cb770937cadabe16ccdd8c0ace086b635814fff461b8a3cee1540abab08e8595"
+   }
+  },
+  {
+   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "id": "tether",
+   "s": "USDT",
+   "name": "Tether",
+   "p": [
+    {
+     "id": "D2wPjZvu6pMa4zww8E8VaAKh9XrxTS5CddPrzbpLPLLs",
+     "dex": "orca",
+     "q": "7jzSFP4kp6mKmVVSf8tXwLJKr8P9xftYtvuESVTWycLL",
+     "label": "7jzSF…",
+     "mapped": false,
+     "w": 184426821300,
+     "volume": 629272,
+     "swaps": 6
+    },
+    {
+     "id": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+     "dex": "byreal",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 108764298,
+     "volume": 725430025,
+     "swaps": 69418
+    },
+    {
+     "id": "6osoDhRmPbE27EN6fS63QVpfyiXJew1KCzpt3ZmTXJ2R",
+     "dex": "raydium-clmm",
+     "q": "CUosE9MZm3DHffsoLrC3rBLcfRGfFbz6WLfMn8UVSa4u",
+     "label": "CUosE…",
+     "mapped": false,
+     "w": 90369108640,
+     "volume": 469155,
+     "swaps": 3
+    },
+    {
+     "id": "2a22SAbsT9Scvzzb5fJ2DG8eQEaKtmknbrvJiaK8GzWr",
+     "dex": "raydium-clmm",
+     "q": "5W1Jrr6YqLJfWyGaQ5V4jpSR1ZsVLVEotPBkkKMnehTv",
+     "label": "5W1Jr…",
+     "mapped": false,
+     "w": 19349192483,
+     "volume": 1020466,
+     "swaps": 372
+    },
+    {
+     "id": "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 169885360,
+     "volume": 86326598,
+     "swaps": 1933
+    },
+    {
+     "id": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+     "dex": "meteora",
+     "q": "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt",
+     "label": "ANTFUN",
+     "mapped": true,
+     "w": 800506122,
+     "volume": 17694442,
+     "swaps": 4406
+    },
+    {
+     "id": "FfEJYz4hLLFe4KyNyKYCjvfhMfbtpLH3CXpcPe8nhmfy",
+     "dex": "jup-lend-amm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 307042910,
+     "volume": 34560133,
+     "swaps": 138
+    },
+    {
+     "id": "TJUB4LVTubCpHhccmWZ44vWvchKYYt134mYrwGDgfoW",
+     "dex": "raydium-clmm",
+     "q": "BefQV7QZVhmo8RxsjHj5dsFdxmjgqjHuGepnbdGxwyqV",
+     "label": "BefQV…",
+     "mapped": false,
+     "w": 4485341114,
+     "volume": 1287511,
+     "swaps": 14
+    },
+    {
+     "id": "FpPP9PDMPSTEwpX1ykS5QEkA5MSrEuWzV55hoWG3pKoN",
+     "dex": "zerofi",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 19928069,
+     "volume": 281056673,
+     "swaps": 6222
+    },
+    {
+     "id": "4fuUiYxTQ6QCrdSq9ouBYcTM7bqSwYTSyLueGZLTy4T4",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 60855588,
+     "volume": 84630601,
+     "swaps": 1261
+    },
+    {
+     "id": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
+     "dex": "raydium-clmm",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 46755622,
+     "volume": 54670032,
+     "swaps": 74147
+    },
+    {
+     "id": "4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
+     "dex": "pancakeswap-v3-solana",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 221368776,
+     "volume": 11534056,
+     "swaps": 1081
+    },
+    {
+     "id": "CeyxydaLMWN4y5QuqH7eMJ955SNu3XiSGw7MWEC29fj8",
+     "dex": "orca",
+     "q": "7AR6ATxnnbDkiogMTKEjiNEMBPgb6q6BroFFQTzwEJEn",
+     "label": "7AR6A…",
+     "mapped": false,
+     "w": 182575550692,
+     "volume": 11238,
+     "swaps": 3
+    },
+    {
+     "id": "7XawhbbxtsRcQA8KTkHT9f9nc6d69UwqCDh6U5EEbEmX",
+     "dex": "raydium",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 72852015,
+     "volume": 21444317,
+     "swaps": 5894
+    },
+    {
+     "id": "9C6HKxDVFfDp5D2QoM9mNDbANYTRhHCVJrYAouG6koQD",
+     "dex": "raydium-clmm",
+     "q": "GZDh9WxrV99o8JjUR3X66ruuC2y6FGu8WHrZLHoY3rgq",
+     "label": "GZDh9…",
+     "mapped": false,
+     "w": 34976711364,
+     "volume": 39934,
+     "swaps": 3
+    },
+    {
+     "id": "4jB6gtBFRH6hXwktStzeoa8WVSUPdZZy2GFoPX6Gn49u",
+     "dex": "raydium-clmm",
+     "q": "3na62iQViLkj52y8GRqb4agaPP2JyoGtEgDLzKry3A7y",
+     "label": "3na62…",
+     "mapped": false,
+     "w": 5300649636,
+     "volume": 200362,
+     "swaps": 5
+    },
+    {
+     "id": "DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
+     "dex": "raydium",
+     "q": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "label": "RAY",
+     "mapped": true,
+     "w": 127499285,
+     "volume": 8146042,
+     "swaps": 2603
+    },
+    {
+     "id": "dBBA2forPsZZwDdjFWFAxGDYccCH7i6snbRFuE68aZJ",
+     "dex": "raydium-clmm",
+     "q": "BL3ckhW6kRsPo4cVr8H3nzg2Z57UhX4sCNwezfGQNJCp",
+     "label": "BL3ck…",
+     "mapped": false,
+     "w": 187030043,
+     "volume": 1990596,
+     "swaps": 16
+    },
+    {
+     "id": "CAngSupLDAtHZ6Z3SG3ePZNk4U2Bcmjf28ugjmiaNrDs",
+     "dex": "meteora",
+     "q": "3STApFSfFDiCWnfV5eimnCeoHZqmLzqu9hqcGnsZ4XoN",
+     "label": "3STAp…",
+     "mapped": false,
+     "w": 1640823731,
+     "volume": 154938,
+     "swaps": 82
+    },
+    {
+     "id": "6QMHKtrN8f6aqDphoFFcbYWAm7m2KwXyfFFRDUiA9bum",
+     "dex": "meteora",
+     "q": "AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P",
+     "label": "XAUT0",
+     "mapped": true,
+     "w": 15759603,
+     "volume": 15397869,
+     "swaps": 2752
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:54:33.000Z",
+    "sha256": "4a5fb1f0d846e9b5f6a9a3f4e3a74004cf6a4a950407a88d9d0cd15a0e2ac4b2"
+   }
+  },
+  {
+   "mint": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+   "id": "euro-coin",
+   "s": "EURC",
+   "name": "EURC",
+   "p": [
+    {
+     "id": "ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i",
+     "dex": "orca",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 45044431,
+     "volume": 191257536,
+     "swaps": 5191
+    },
+    {
+     "id": "2zVV22uNWdJNmkXpj5vCrMzwHGBoJdsyV7qACh29sK1w",
+     "dex": "raydium-clmm",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 1782387,
+     "volume": 4801042,
+     "swaps": 2118
+    },
+    {
+     "id": "3HFYxX2r2DGRLDHfTD99Fty3Y8XhE7zBosFoyvRsvrx5",
+     "dex": "meteora",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 266129,
+     "volume": 1347396,
+     "swaps": 402
+    },
+    {
+     "id": "94DwTKqjjF46GBrPx6kE8SRKbjugaWCkZeDMoku5fTKj",
+     "dex": "orca",
+     "q": "euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA",
+     "label": "EUROP",
+     "mapped": true,
+     "w": 275324,
+     "volume": 1049186,
+     "swaps": 209
+    },
+    {
+     "id": "FgH1dEvyRQoAqJjbUzzKVoM1HYdxTqPwjEF82kDH1kVe",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 3110987,
+     "volume": 33294,
+     "swaps": 31
+    },
+    {
+     "id": "EbvHdZkL8n5R9qQipCzPzYybWXQZATMnyfSkqJHXw9gU",
+     "dex": "orca",
+     "q": "So11111111111111111111111111111111111111112",
+     "label": "SOL",
+     "mapped": true,
+     "w": 126900,
+     "volume": 292694,
+     "swaps": 4163
+    },
+    {
+     "id": "J5BwKjUTKLdYQf9sexskHgHLyVWHtmG7gPxf3sGUfJLJ",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 641878,
+     "volume": 12354,
+     "swaps": 339
+    },
+    {
+     "id": "6ywSqV32KtzpxwnE5gDAzgymQ9SBN4wbzJwqAgHfwZtW",
+     "dex": "raydium-launchlab",
+     "q": "CVHwcuUJFkea7YMDchdJLAjVswb1cFPmHno8oYg3KuDW",
+     "label": "CVHwc…",
+     "mapped": false,
+     "w": 423746,
+     "volume": 8636,
+     "swaps": 4
+    },
+    {
+     "id": "7odbQ91unF5gpuqXPd5U5xEW6s9hjDjpionUbiRkfTuZ",
+     "dex": "raydium",
+     "q": "HFAqiWFZBdqHgtJvYgCwn5dzYgNrVHwmLDMC6EjYGZVw",
+     "label": "HFAqi…",
+     "mapped": false,
+     "w": 353708,
+     "volume": 8435,
+     "swaps": 7
+    },
+    {
+     "id": "BC43CMEVn7hCJEy5kZKc6Q1NkQ64pSZ1jeKgYCK9TKMD",
+     "dex": "meteora-damm-v2",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 196429,
+     "volume": 12132,
+     "swaps": 369
+    },
+    {
+     "id": "FDk5fqMwTzuiYZdKa2ZsNqsJHqCSQk73GaxUi4PMQdsi",
+     "dex": "raydium-launchlab",
+     "q": "GnG61GVKm9pv4XjBcpQgyuufq33CGgswKpkXXuSd3psd",
+     "label": "GnG61…",
+     "mapped": false,
+     "w": 1981874,
+     "volume": 248,
+     "swaps": 3
+    },
+    {
+     "id": "eiNfEkfyqs7AKHMfvGrk6wJLbvedENjAxe2nS2KU6ks",
+     "dex": "meteora-dbc",
+     "q": "87t6xBjJpdh1kKN47JK6E1a85q2JFUejk96rws1MGLMA",
+     "label": "87t6x…",
+     "mapped": false,
+     "w": 1044717,
+     "volume": 343,
+     "swaps": 1
+    },
+    {
+     "id": "9Z9W39PeFtds3w21mA6QCrJ52TvUo1pt4GSLmGhnPr7G",
+     "dex": "meteora",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 67245,
+     "volume": 4384,
+     "swaps": 70
+    },
+    {
+     "id": "J71hFW2JPHa4Zh8xVaxhnqEjTHQUyR3kB6DtKsmKxJdD",
+     "dex": "raydium",
+     "q": "3T4ZBX6amaLpSWe8MpVpgUhaniVq93ATNXcPeNzVTxJV",
+     "label": "3T4ZB…",
+     "mapped": false,
+     "w": 652095,
+     "volume": 286,
+     "swaps": 2
+    },
+    {
+     "id": "8yRMp4sDbcveTQRZUc3hewkEhbYcej1NCJBeLRmiSxr3",
+     "dex": "orca",
+     "q": "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz",
+     "label": "BAT",
+     "mapped": true,
+     "w": 44373,
+     "volume": 2759,
+     "swaps": 93
+    },
+    {
+     "id": "GPah53U8YNAMmvfUrZ7gECCfc1mEkJ8PphxhNb7hjeSg",
+     "dex": "defituna",
+     "q": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "label": "USDC",
+     "mapped": true,
+     "w": 437787,
+     "volume": 200,
+     "swaps": 25
+    },
+    {
+     "id": "CUXRBc9iztiqQRiWAVs5DFtdarxVFoM1ZrZEX2kwGAGz",
+     "dex": "orca",
+     "q": "APmLv2VarkC5yEjjutYkeK3byr9L2KwCgrVMWHWsgaG7",
+     "label": "GUANO",
+     "mapped": true,
+     "w": 47333,
+     "volume": 1633,
+     "swaps": 73
+    },
+    {
+     "id": "5rwjSdyZxwcGe2kXrW2e2R3Nrhw3uRhLTmrmzdFnd89S",
+     "dex": "stonkfun",
+     "q": "5r1pePRGEj7tSF3neHX3p7ycF1Ghxb6BiQrgKghzfncT",
+     "label": "5r1pe…",
+     "mapped": false,
+     "w": 172025,
+     "volume": 331,
+     "swaps": 1
+    },
+    {
+     "id": "5SCKBEyHLtSJ9km2UNaVki8dqx1hkh7GeLQ781hKLUAp",
+     "dex": "meteora-damm-v2",
+     "q": "GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy",
+     "label": "GAV5a…",
+     "mapped": false,
+     "w": 15187,
+     "volume": 2694,
+     "swaps": 82
+    },
+    {
+     "id": "9FNFfrCwYhCsmV81ZQ9amKRotUaJVq1Na6P3ZWJuJp9t",
+     "dex": "orca",
+     "q": "onoyC1ZjHNtT2tShqvVSg5WEcQDbu5zht6sdU9Nwjrc",
+     "label": "ONO",
+     "mapped": true,
+     "w": 36587,
+     "volume": 941,
+     "swaps": 11
+    }
+   ],
+   "rows": 20,
+   "source": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr/pools?include=base_token,quote_token,dex",
+    "date": "2026-12-12T09:54:38.000Z",
+    "sha256": "d3ce08bb38257617be4bbab1a66993d33dee236fa80b4992e87dc2b0a5a01d73"
+   }
+  }
+ ]
+}
